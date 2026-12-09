@@ -1,7 +1,6 @@
 source	target	anchor
 taxes/us-argentina-tax-treaty-investors.md	/taxes/us-mexico-tax-treaty-investors	US-Mexico Tax Treaty for Investors
 taxes/us-chile-tax-treaty-investors.md	/taxes/us-mexico-tax-treaty-investors	US-Mexico Tax Treaty for Investors
-taxes/us-bolivia-tax-treaty-investors.md	/taxes/us-ecuador-tax-treaty-investors	US-Ecuador Tax Treaty for Investors
 taxes/us-estonia-tax-treaty-investors.md	/taxes/us-sweden-tax-treaty-investors	US-Sweden Tax Treaty for Investors
 taxes/us-finland-tax-treaty-investors.md	/taxes/us-norway-tax-treaty-investors	US-Norway Tax Treaty for Investors
 us-investing/how-to-invest-in-us-stocks-from-mexico.md	/taxes/us-mexico-tax-treaty-investors	US-Mexico tax treaty guide
@@ -29,18 +28,13 @@ index-funds/accumulating-vs-distributing-etfs.md	/index-funds/ucits-vs-us-domici
 index-funds/bond-etfs-compared-bnd-agg-tlt.md	/strategies/barbell-portfolio-tqqq-core-bond-ballast	barbell portfolio guide
 index-funds/voo-vs-spy-vs-ivv-sp500-etf-comparison.md	/strategies/qqq-vs-qqqm-vs-vgt-comparison	QQQ vs QQQM comparison
 index-funds/voo-vs-spy-vs-ivv-sp500-etf-comparison.md	/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison	UCITS vs US-domiciled comparison
-retirement-pension/401k-ira-access-non-us-citizens.md	/retirement-pension/us-brokerage-account-retiring-abroad	what happens to your brokerage account when you retire abroad
-retirement-pension/us-investing-through-foreign-pension-account.md	/retirement-pension/israeli-kupat-gemel-vs-direct-us-stock-investing	Israeli Kupat Gemel guide
-retirement-pension/us-investing-through-foreign-pension-account.md	/retirement-pension/us-brokerage-account-retiring-abroad	what happens to your US brokerage account when you retire abroad
 ../pages/index-funds.astro	/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison	UCITS vs US-domiciled ETF tax treatment	class="text-accent-500 hover:underline"
 ../pages/index-funds.astro	/index-funds/building-3-fund-portfolio-international-investor	building a 3-fund portfolio	class="text-accent-500 hover:underline"
 ../pages/currency-banking.astro	/currency-banking/do-you-need-us-bank-account-to-invest	need a US bank account	class="text-accent-500 hover:underline"
-../pages/retirement-pension.astro	/retirement-pension/retirement-income-ladder-us-dividend-stocks	building a dividend income ladder	class="text-accent-500 hover:underline"
 ../pages/weekly-update.astro	/taxes/us-switzerland-tax-treaty-investors	Switzerland
 taxes/us-greece-tax-treaty-investors.md	/taxes/us-italy-tax-treaty-investors	US-Italy Tax Treaty for Investors
 taxes/us-malaysia-tax-treaty-investors.md	/taxes/us-thailand-tax-treaty-investors	US-Thailand Tax Treaty for Investors
 us-investing/how-to-invest-in-us-stocks-from-poland.md	/taxes/us-poland-tax-treaty-investors	US-Poland tax treaty guide
 taxes/us-croatia-tax-treaty-investors.md	/taxes/us-italy-tax-treaty-investors	US-Italy Tax Treaty for Investors
-taxes/us-kenya-tax-treaty-investors.md	/taxes/us-south-africa-tax-treaty-investors	US-South Africa Tax Treaty for Investors
 us-investing/how-to-invest-in-us-stocks-from-italy.md	/taxes/us-italy-tax-treaty-investors	US-Italy tax treaty guide
 us-investing/how-to-invest-in-us-stocks-from-turkey.md	/taxes/us-turkey-tax-treaty-investors	US-Turkey tax treaty guide

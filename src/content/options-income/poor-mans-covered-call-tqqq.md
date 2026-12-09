@@ -13,7 +13,7 @@ tags:
 heroImage: "/images/blog/options-income/poor-mans-covered-call-tqqq.webp"
 heroImageWidth: 840
 heroImageHeight: 560
-draft: true
+draft: false
 readingTime: "12 min read"
 featured: false
 ---
