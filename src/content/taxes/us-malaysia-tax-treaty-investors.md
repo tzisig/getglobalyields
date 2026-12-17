@@ -128,4 +128,4 @@ There is no treaty rate to solve for: US dividends take 30% and stay there. What
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [Interactive Brokers Singapore: US Stock Tax Guide](/taxes/us-singapore-tax-treaty-investors/)
-- US-Thailand Tax Treaty for Investors
+- [US-Thailand Tax Treaty for Investors](/taxes/us-thailand-tax-treaty-investors/)

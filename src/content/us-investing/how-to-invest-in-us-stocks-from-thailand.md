@@ -59,7 +59,7 @@ The US-Thailand tax treaty (1996) caps US withholding on dividends paid to Thai 
 
 The treaty stays theoretical until the form is filed. Nicha checks her first dividend statement to confirm 15%, not 30%, was withheld.
 
-For the full treaty mechanics, see our US-Thailand tax treaty guide.
+For the full treaty mechanics, see our [US-Thailand tax treaty guide](/taxes/us-thailand-tax-treaty-investors/).
 
 ---
 
