@@ -70,7 +70,7 @@ If your country of residence has a US estate tax treaty - a shorter list than in
 Generally yes - since switching involves selling the existing US-domiciled position and buying the UCITS equivalent, this typically triggers a capital gains event under your applicable tax rules, covered by this site's [taxes category](/taxes/). This transition cost needs to be weighed against the ongoing estate tax exposure reduction, not treated as costless.
 
 **Does gifting US securities during my lifetime help avoid the estate tax exposure discussed here?**
-This is a genuinely different mitigation angle worth its own dedicated treatment, covered in our gifting US securities guide - there's a real, if counterintuitive, asymmetry between US gift tax and estate tax treatment for non-resident aliens worth understanding specifically.
+This is a genuinely different mitigation angle worth its own dedicated treatment, covered in our [gifting US securities guide](/estate-planning/gifting-us-securities-foreign-investor/) - there's a real, if counterintuitive, asymmetry between US gift tax and estate tax treatment for non-resident aliens worth understanding specifically.
 
 **Is there a minimum portfolio size below which this planning isn't worth the effort?**
 Given the $60,000 threshold's low, fixed nature, even a moderately sized portfolio can benefit from at least being aware of these mitigation options - though the cost-benefit of more complex structures (trusts, entities) generally only makes sense for larger exposures, while the simpler fund-domicile-choice approach can be worth adopting even for smaller portfolios given its relatively low ongoing cost.

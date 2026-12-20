@@ -13,7 +13,7 @@ tags:
 heroImage: "/images/blog/estate-planning/gifting-us-securities-foreign-investor.webp"
 heroImageWidth: 840
 heroImageHeight: 560
-draft: true
+draft: false
 readingTime: "10 min read"
 featured: false
 ---
