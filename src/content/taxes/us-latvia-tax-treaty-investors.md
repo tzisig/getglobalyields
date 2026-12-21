@@ -1,6 +1,6 @@
 ---
 slug: us-latvia-tax-treaty-investors
-title: "US-Latvia Tax Treaty for Investors: The 25.5% Rate Explained (2026)"
+title: "US-Latvia Tax Treaty for Investors: The 25.5% Rate Explained (2027)"
 description: "US-Latvia tax treaty guide for individual investors. The 15% dividend rate, Latvia's 25.5% flat tax on capital gains (plus a 3% surcharge above EUR 200,000), and why the 0% dividend exemption doesn't straightforwardly apply to foreign dividends."
 pubDate: 2026-10-19
 updatedDate: 2026-08-27
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Latvia Tax Treaty: The 25.5% Capital Gains Rate (2026)"
+  metaTitle: "US-Latvia Tax Treaty: The 25.5% Capital Gains Rate (2027)"
   metaDescription: "15% dividend withholding, not 30%, under the US-Latvia tax treaty. Latvia's 25.5% flat tax on capital gains and why foreign dividends likely don't get the 0%."
-  ogTitle: "US-Latvia Tax Treaty: The 25.5% Capital Gains Rate (2026)"
+  ogTitle: "US-Latvia Tax Treaty: The 25.5% Capital Gains Rate (2027)"
   ogDescription: "15% dividend withholding, not 30%, under the US-Latvia tax treaty. Latvia's 25.5% flat tax on capital gains and why foreign dividends likely don't get the 0%."
   ogImage: "/images/blog/taxes/us-latvia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Latvia Tax Treaty: The 25.5% Capital Gains Rate (2026)"
+  headline: "US-Latvia Tax Treaty: The 25.5% Capital Gains Rate (2027)"
   description: "15% dividend withholding, not 30%, under the US-Latvia tax treaty. Latvia's 25.5% flat tax on capital gains and why foreign dividends likely don't get the 0%."
   author: "Tzion Sigron"
   datePublished: "2026-10-19"

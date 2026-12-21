@@ -1,6 +1,6 @@
 ---
 slug: us-switzerland-tax-treaty-investors
-title: "US-Switzerland Tax Treaty for Investors: The Cantonal Wealth Tax (2026)"
+title: "US-Switzerland Tax Treaty for Investors: The Cantonal Wealth Tax (2027)"
 description: "US-Switzerland tax treaty guide for individual investors. The 15% dividend rate, and why Switzerland's cantonal wealth tax on net worldwide assets can cost 5x more or less depending purely on which canton you live in."
 pubDate: 2026-11-10
 updatedDate: 2026-09-07
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Switzerland Tax Treaty: The Cantonal Wealth Tax (2026)"
+  metaTitle: "US-Switzerland Tax Treaty: The Cantonal Wealth Tax (2027)"
   metaDescription: "Dividend withholding drops to 15% under the US-Switzerland tax treaty. Why Switzerland's cantonal wealth tax on net worldwide assets, including US stocks."
-  ogTitle: "US-Switzerland Tax Treaty: The Cantonal Wealth Tax (2026)"
+  ogTitle: "US-Switzerland Tax Treaty: The Cantonal Wealth Tax (2027)"
   ogDescription: "Dividend withholding drops to 15% under the US-Switzerland tax treaty. Why Switzerland's cantonal wealth tax on net worldwide assets, including US stocks."
   ogImage: "/images/blog/taxes/us-switzerland-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Switzerland Tax Treaty: The Cantonal Wealth Tax (2026)"
+  headline: "US-Switzerland Tax Treaty: The Cantonal Wealth Tax (2027)"
   description: "Dividend withholding drops to 15% under the US-Switzerland tax treaty. Why Switzerland's cantonal wealth tax on net worldwide assets, including US stocks."
   author: "Tzion Sigron"
   datePublished: "2026-11-10"

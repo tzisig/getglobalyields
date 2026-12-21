@@ -1,6 +1,6 @@
 ---
 slug: invest-us-stocks-india
-title: "How to Invest in US Stocks from India (2026 Guide)"
+title: "How to Invest in US Stocks from India (2027 Guide)"
 description: "Complete guide for Indian investors: LRS rules, best platforms, tax implications, and step-by-step process to legally invest in US stocks from India."
 pubDate: 2026-05-19
 updatedDate: 2026-05-19
@@ -12,7 +12,7 @@ tags:
   - "us stocks india tax"
   - "ibkr india"
   - "india us dtaa"
-  - "investing in us from india 2026"
+  - "investing in us from india 2027"
   - "rbi lrs limit"
 heroImage: "/images/blog/us-investing/invest-us-stocks-india.webp"
 heroImageWidth: 840
@@ -38,7 +38,6 @@ schema:
       answer: "Non-US residents are subject to US estate tax on US-domiciled assets above approximately $60,000. This applies on death, not during your lifetime. For investors building large US portfolios, this is a risk worth discussing with a tax advisor. Ireland-domiciled UCITS ETFs are one approach to reduce this exposure."
     - question: "Can I invest in US stocks through a joint account?"
       answer: "Yes - but the LRS limit applies per individual, and both account holders' remittances count toward their respective limits. Joint accounts have their own compliance considerations worth verifying with your broker."
-
 ---
 
 *Updated: May 2026 - GetGlobalYields.com - Read time: ~13 min*
@@ -121,7 +120,7 @@ The best option for investors who want the full range of US markets, the lowest 
 
 The platform is complex. It is not designed for beginners. But for investors who are serious about US market access and want stocks, ETFs, options, and bonds in one place, IBKR is the benchmark.
 
-[See our full IBKR review](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+[See our full IBKR review](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
 ### Vested Finance
 
@@ -261,7 +260,7 @@ Yes - but the LRS limit applies per individual, and both account holders' remitt
 
 ## Closing the Loop on How to Invest in US Stocks from India
 
-Investing in US stocks from India is genuinely accessible in 2026. The LRS framework is well-established, the platforms have improved significantly, and the tax treatment - while more complex than domestic investing - is manageable with basic planning.
+Investing in US stocks from India is genuinely accessible in 2027. The LRS framework is well-established, the platforms have improved significantly, and the tax treatment - while more complex than domestic investing - is manageable with basic planning.
 
 The main things to get right: use the correct remittance process through an Authorised Dealer bank, file your W-8BEN before dividends start, use our [Broker Finder](/resources/broker-finder/) to compare India-friendly brokers, and review each broker's [multi-currency account](/us-investing/multi-currency-investment-accounts/) capabilities, report foreign assets every year in Schedule FA, and understand the TCS mechanism so you are not surprised by the cash flow impact of large remittances.
 

@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-thailand
-title: "How to Invest in US Stocks from Thailand (2026 Guide)"
+title: "How to Invest in US Stocks from Thailand (2027 Guide)"
 description: "How to Invest in US Stocks from Thailand: broker options, W-8BEN, the 15% treaty rate, and the remittance rule that defers tax until you bring money home."
 pubDate: 2026-08-12
 updatedDate: 2026-08-12
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Thailand"
-  - "Thailand ETF investing 2026"
+  - "Thailand ETF investing 2027"
   - "Interactive Brokers Thailand"
   - "IBKR Thailand"
   - "eToro Thailand"
@@ -27,7 +27,7 @@ Since January 1, 2024, Thailand only taxes foreign-source income - including US 
 
 This guide covers what you can buy, the treaty's 15% dividend rate, and exactly what the remittance rule means in practice.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -92,7 +92,7 @@ Form W-8BEN goes to Nicha's broker and brings her US dividend withholding down f
 
 ## Step 5: The Broker Decision in Thailand
 
-**Interactive Brokers (IBKR)** and **eToro** each accept Thai residents. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**Interactive Brokers (IBKR)** and **eToro** each accept Thai residents. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 ---
 
@@ -153,8 +153,8 @@ She lets her portfolio compound in the US account and plans to remit specific am
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_THAILAND] -->
-<!-- Anchor text: "Compare the best brokers for Thailand-based investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Thailand-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Thailand-based investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Thailand-specific page exists yet) -->
 
 ---
 

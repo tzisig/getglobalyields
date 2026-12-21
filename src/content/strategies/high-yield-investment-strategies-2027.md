@@ -1,23 +1,23 @@
 ---
-slug: high-yield-investment-strategies-2026
-title: "High-Risk High-Return Investments: Strategies for 2026"
-description: "High-risk, high-return investments for international investors: covered call ETFs, REITs, BDCs, and bonds - verified yields with tax and risk analysis 2026."
+slug: high-yield-investment-strategies-2027
+title: "High-Risk High-Return Investments: Strategies for 2027"
+description: "High-risk, high-return investments for international investors: covered call ETFs, REITs, BDCs, and bonds - verified yields with tax and risk analysis 2027."
 pubDate: 2026-05-25
 updatedDate: 2026-05-25
 author: "Tzion Sigron"
 categories: ["Strategies"]
 tags:
-  - "high yield investments 2026"
+  - "high yield investments 2027"
   - "income investing"
   - "REIT dividend yield"
   - "BDC investing"
   - "CLO ETF"
   - "covered call income"
-  - "dividend stocks 2026"
+  - "dividend stocks 2027"
   - "yield trap"
   - "passive income investing"
   - "portfolio income strategy"
-heroImage: "/images/blog/strategies/high-yield-investment-strategies-2026.webp"
+heroImage: "/images/blog/strategies/high-yield-investment-strategies-2027.webp"
 heroImageWidth: 840
 heroImageHeight: 560
 draft: false
@@ -25,8 +25,8 @@ readingTime: "15 min read"
 featured: true
 schema:
   faq:
-    - question: "What is a realistic high-yield return in 2026 without taking excessive risk?"
-      answer: "A well-diversified income portfolio in 2026 can realistically generate 5-6% blended yield using investment-grade CLO ETFs (6%), quality equity REITs (4.5-6.5%), BDCs like Main Street Capital (7.9%), and dividend growth stocks (3-5%). Yields above 7-8% require accepting meaningful credit, interest rate, or operational risk that should be understood before investing."
+    - question: "What is a realistic high-yield return in 2027 without taking excessive risk?"
+      answer: "A well-diversified income portfolio in 2027 can realistically generate 5-6% blended yield using investment-grade CLO ETFs (6%), quality equity REITs (4.5-6.5%), BDCs like Main Street Capital (7.9%), and dividend growth stocks (3-5%). Yields above 7-8% require accepting meaningful credit, interest rate, or operational risk that should be understood before investing."
     - question: "Are BDCs safe investments for income?"
       answer: "BDCs are not safe in the way that government bonds are safe. They lend to middle-market companies, many with significant debt, and their income is directly tied to floating interest rates. In a rate-cutting environment, BDC portfolio yields compress. Quality BDCs like Main Street Capital have strong track records, but \"high yield\" always reflects real risk. Size BDC positions at 5-15% of an income portfolio, not a majority."
     - question: "What is a yield trap and how do I spot one?"
@@ -37,7 +37,6 @@ schema:
       answer: "Depends on your time horizon. If you need income now - in or near retirement - a higher starting yield makes sense. If you are building income for use in 10+ years, dividend growth stocks starting at 3-4% yield growing at 6-8% annually will likely generate more income in the long run than a static 6% yield. Most income portfolios benefit from combining both."
     - question: "How does the 4.1% HYSA rate change the calculus for high-yield investing?"
       answer: "It raises the hurdle significantly. When cash paid 0.5% in 2020, a 4% REIT yield offered 3.5% above the risk-free rate. At today's 4.1% cash rate, a 4% REIT offers negative spread versus cash. The strategies that remain compelling are those offering 5%+ with specific, understandable risks. That standard eliminates a large portion of what gets marketed as \"high yield.\""
-
 ---
 
 The most dangerous number in investing is a yield that looks too good to be true - because it usually is, and by the time you find out, the damage is done.
@@ -46,7 +45,7 @@ There is a version of high-yield investing that works well and a version that de
 
 In 2026, with the Fed holding rates steady after cutting 75 basis points since late 2024, income investors are in an unusual position. Cash still pays meaningfully - the best high-yield savings accounts are offering 4.1% APY as of May 2026. Investment-grade bonds yield 4-5%. That baseline changes the calculus significantly: reaching for 10%+ yields now means taking on risks that were previously unnecessary, because the floor has risen. The question to ask before any high-yield investment is not "what is the yield?" It is "what am I being paid to accept, and is that risk worth it at this yield level?"
 
-This guide answers that question for six strategies that actually generate yield in 2026 - with verified current numbers, honest risk assessments, and a framework for building an income portfolio that does not collapse when the market gets difficult.
+This guide answers that question for six strategies that actually generate yield in 2027 - with verified current numbers, honest risk assessments, and a framework for building an income portfolio that does not collapse when the market gets difficult.
 
 ---
 
@@ -254,8 +253,8 @@ The strategies that actually work share one characteristic: the yield is compens
 
 ## Frequently Asked Questions
 
-**What is a realistic high-yield return in 2026 without taking excessive risk?**
-A well-diversified income portfolio in 2026 can realistically generate 5-6% blended yield using investment-grade CLO ETFs (6%), quality equity REITs (4.5-6.5%), BDCs like Main Street Capital (7.9%), and dividend growth stocks (3-5%). Yields above 7-8% require accepting meaningful credit, interest rate, or operational risk that should be understood before investing.
+**What is a realistic high-yield return in 2027 without taking excessive risk?**
+A well-diversified income portfolio in 2027 can realistically generate 5-6% blended yield using investment-grade CLO ETFs (6%), quality equity REITs (4.5-6.5%), BDCs like Main Street Capital (7.9%), and dividend growth stocks (3-5%). Yields above 7-8% require accepting meaningful credit, interest rate, or operational risk that should be understood before investing.
 
 **Are BDCs safe investments for income?**
 BDCs are not safe in the way that government bonds are safe. They lend to middle-market companies, many with significant debt, and their income is directly tied to floating interest rates. In a rate-cutting environment, BDC portfolio yields compress. Quality BDCs like Main Street Capital have strong track records, but "high yield" always reflects real risk. Size BDC positions at 5-15% of an income portfolio, not a majority.

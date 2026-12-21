@@ -1,6 +1,6 @@
 ---
 slug: us-paraguay-tax-treaty-investors
-title: "US-Paraguay Tax Treaty for Investors: 0% on Foreign Dividends and Gains (2026)"
+title: "US-Paraguay Tax Treaty for Investors: 0% on Foreign Dividends and Gains (2027)"
 description: "Paraguay investor guide to US stock taxation. No US-Paraguay tax treaty exists, so full 30% US dividend withholding applies. Paraguay doesn't tax foreign dividends or foreign asset gains at all for tax residents - a real driver of its residency marketing."
 pubDate: 2026-11-02
 updatedDate: 2026-08-31
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Paraguay: 0% on Foreign Dividends and Gains (2026)"
+  metaTitle: "US-Paraguay: 0% on Foreign Dividends and Gains (2027)"
   metaDescription: "There's no US-Paraguay tax treaty, so full 30% US dividend withholding applies. Paraguay doesn't tax foreign dividends or foreign asset gains at all for tax."
-  ogTitle: "US-Paraguay Tax Treaty: 0% on Foreign Dividends and Gains (2026)"
+  ogTitle: "US-Paraguay Tax Treaty: 0% on Foreign Dividends and Gains (2027)"
   ogDescription: "There's no US-Paraguay tax treaty, so full 30% US dividend withholding applies. Paraguay doesn't tax foreign dividends or foreign asset gains at all for tax."
   ogImage: "/images/blog/taxes/us-paraguay-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Paraguay Tax Treaty: 0% on Foreign Dividends and Gains (2026)"
+  headline: "US-Paraguay Tax Treaty: 0% on Foreign Dividends and Gains (2027)"
   description: "There's no US-Paraguay tax treaty, so full 30% US dividend withholding applies. Paraguay doesn't tax foreign dividends or foreign asset gains at all for tax."
   author: "Tzion Sigron"
   datePublished: "2026-11-02"
@@ -111,7 +111,7 @@ Interactive Brokers and eToro both serve Paraguayan clients.
 - [ ] Expect 30% US withholding on every dividend payment, with no treaty-based reduction available
 - [ ] Confirm your Paraguayan tax residency status is properly established before relying on the foreign-income exclusion
 - [ ] Don't expect a Paraguayan tax filing obligation on US dividend or capital gains income held personally, given the current explicit exclusion
-- [ ] Confirm current account-opening requirements with Interactive Brokers, eToro, or [XTB](/best-brokers/xtb-review-2026/) before applying
+- [ ] Confirm current account-opening requirements with Interactive Brokers, eToro, or [XTB](/best-brokers/xtb-review-2027/) before applying
 
 ---
 

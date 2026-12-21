@@ -1,13 +1,13 @@
 ---
 slug: "us-egypt-tax-treaty-investors"
-title: "US-Egypt Tax Treaty: Complete Guide for Investors (2026)"
+title: "US-Egypt Tax Treaty: Complete Guide for Investors (2027)"
 description: "How the US-Egypt tax treaty affects Egyptian residents: dividend withholding rates, capital gains treatment, and W-8BEN filing for US stock investors."
 pubDate: 2026-07-06
 updatedDate: 2026-08-04
 author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
-  - "US Egypt tax treaty 2026"
+  - "US Egypt tax treaty 2027"
   - "Egyptian investor US stocks"
   - "W-8BEN Egypt"
   - "US dividends Egypt withholding"
@@ -42,7 +42,6 @@ schema:
       answer: "Yes. Domestic dividends from EGX-listed Egyptian companies are typically subject to a 10% final withholding tax for individuals. Foreign dividends (US dividends) are included in your annual income tax return at the progressive rate, with a foreign tax credit for any treaty-rate US withholding. The effective rate may differ depending on your income bracket."
     - question: "How does the US-Egypt treaty compare to Egypt's other tax treaties?"
       answer: "Egypt has DTTs with over 50 countries, and rates vary by treaty and by the specific conditions attached (shareholding size, holding period, listed vs. unlisted). The US-Egypt treaty's 15% general portfolio dividend rate and 15% interest rate are on the higher end compared to some of Egypt's more modern treaties, reflecting the 1980 treaty's age. We have not independently verified exact rate figures for Egypt's other bilateral treaties for this comparison, so we are not citing specific numbers here - check the Deloitte International Tax Source or a current PwC/EY country guide for treaty-by-treaty rates before relying on a comparison."
-
 ---
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Top of article, before content
@@ -86,7 +85,7 @@ This applies to dividends from:
 - US-domiciled ETFs that hold US equities (e.g., SPY, VTI, QQQ)
 - US-domiciled REITs (treated under the same 15% rate for individual investors, with the caveat below)
 
-The 15% rate is achieved by filing a valid W-8BEN form with your broker. Most major brokers that accept Egyptian residents - [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), Saxo Bank, and others - apply the treaty rate automatically when a W-8BEN is on file. If you haven't opened a US-accessible account yet, see our guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/), or compare platforms in our [best brokers for international investors](/best-brokers/best-brokers-international-investors-2026/) roundup.
+The 15% rate is achieved by filing a valid W-8BEN form with your broker. Most major brokers that accept Egyptian residents - [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), Saxo Bank, and others - apply the treaty rate automatically when a W-8BEN is on file. If you haven't opened a US-accessible account yet, see our guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/), or compare platforms in our [best brokers for international investors](/best-brokers/best-brokers-international-investors-2027/) roundup.
 
 Without a W-8BEN: 30% withheld. With a valid W-8BEN: 15% withheld. The difference on a $10,000 annual dividend is **$1,500 per year** - money that is yours under the treaty but that you forfeit without the form.
 
@@ -289,7 +288,7 @@ The LOB provisions are more relevant for corporate structures, holding companies
 **Investor profile:**
 - Egyptian tax resident, Egyptian national
 - Portfolio: $100,000 in US equities and ETFs at Interactive Brokers
-- Annual dividend income: $3,000 (3% yield on a diversified portfolio - see our [best high-yield ETFs guide](/strategies/best-high-yield-etfs-2026/) for allocation ideas)
+- Annual dividend income: $3,000 (3% yield on a diversified portfolio - see our [best high-yield ETFs guide](/strategies/best-high-yield-etfs-2027/) for allocation ideas)
 - Annual interest income (US Treasury ETF): $1,000
 - Capital gain from selling positions during the year: $8,000
 - Assumes centre of commercial activity condition is met (see section above)
@@ -374,10 +373,10 @@ For a full side-by-side view across every US treaty country, our [tax map](/reso
 ## Related Guides
 
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
-- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/)
+- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/)
 - [US-Belgium Tax Treaty for Investors](/taxes/us-belgium-tax-treaty-investors/)
 - [US-Bulgaria Tax Treaty for Investors](/taxes/us-bulgaria-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
-- [How to Open a US Brokerage Account as a Non-Resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
+- [How to Open a US Brokerage Account as a Non-Resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

@@ -1,6 +1,6 @@
 ---
 slug: us-bangladesh-tax-treaty-investors
-title: "US-Bangladesh Tax Treaty for Investors: The $12,000 Question (2026)"
+title: "US-Bangladesh Tax Treaty for Investors: The $12,000 Question (2027)"
 description: "US-Bangladesh tax treaty guide for individual investors. Why portfolio dividends take 15% and not the widely-quoted 10%, Bangladesh's domestic dividend and capital gains tax, and the USD 12,000/year personal remittance quota that funds most foreign brokerage accounts."
 pubDate: 2026-10-27
 updatedDate: 2026-08-30
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Bangladesh Tax Treaty: The USD 12,000 Question (2026)"
+  metaTitle: "US-Bangladesh Tax Treaty: The USD 12,000 Question (2027)"
   metaDescription: "Individual investors get 15% on US dividends under the Bangladesh treaty, not the 10% direct-investment rate often misquoted. Plus the   2,000 remittance quota."
-  ogTitle: "US-Bangladesh Tax Treaty: The USD 12,000 Question (2026)"
+  ogTitle: "US-Bangladesh Tax Treaty: The USD 12,000 Question (2027)"
   ogDescription: "The US-Bangladesh treaty gives individual investors 15% on dividends, not the 10% direct-investment rate often misquoted. Plus the $12,000/year remittance quota."
   ogImage: "/images/blog/taxes/us-bangladesh-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Bangladesh Tax Treaty: The USD 12,000 Question (2026)"
+  headline: "US-Bangladesh Tax Treaty: The USD 12,000 Question (2027)"
   description: "The US-Bangladesh treaty gives individual investors 15% on dividends, not the 10% direct-investment rate often misquoted. Plus the $12,000/year remittance quota."
   author: "Tzion Sigron"
   datePublished: "2026-10-27"

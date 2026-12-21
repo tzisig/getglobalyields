@@ -1,6 +1,6 @@
 ---
 slug: qqq-vs-qqqm-vs-vgt-comparison
-title: "QQQ vs QQQM vs VGT: Choosing a Core Tech Holding (2026)"
+title: "QQQ vs QQQM vs VGT: Choosing a Core Tech Holding (2027)"
 description: "QQQ, QQQM and VGT give heavy tech exposure but track different indexes at different costs. Expense ratio, holdings overlap, liquidity, and which fits a core."
 pubDate: 2026-10-22
 updatedDate: 2026-08-06
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["Strategies"]
 tags:
   - "QQQ vs QQQM vs VGT"
-  - "best tech ETF comparison 2026"
+  - "best tech ETF comparison 2027"
   - "QQQM expense ratio"
 heroImage: "/images/blog/strategies/qqq-vs-qqqm-vs-vgt-comparison.webp"
 heroImageWidth: 840

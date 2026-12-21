@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-philippines
-title: "How to Invest in US Stocks from the Philippines (2026 Guide)"
+title: "How to Invest in US Stocks from the Philippines (2027 Guide)"
 description: "How to invest in US stocks from the Philippines: broker options, W-8BEN, the 25% treaty rate, and why OFWs generally owe no Philippine tax."
 pubDate: 2026-08-10
 updatedDate: 2026-08-10
@@ -9,7 +9,7 @@ categories: ["US Investing"]
 tags:
   - "invest in US stocks from Philippines"
   - "OFW invest US stocks"
-  - "Philippines ETF investing 2026"
+  - "Philippines ETF investing 2027"
   - "Interactive Brokers Philippines"
   - "IBKR Philippines"
   - "eToro Philippines"
@@ -33,14 +33,13 @@ schema:
       answer: "You are taxed on worldwide income, including US dividends and capital gains, at progressive rates up to 35% under the TRAIN Act. The 25% US withholding is creditable against this, but Philippine tax still applies on top."
     - question: "Which brokers accept Filipino investors and OFWs?"
       answer: "Interactive Brokers and eToro are both confirmed to accept Philippine residents and citizens for account opening, based on standard residency/citizenship documentation."
-
 ---
 
 The single most consequential fact in this guide is not the US treaty rate - it is whether you are a **Philippine resident** or an **OFW (Overseas Filipino Worker)**, legally classified as a non-resident citizen. That status determines whether the Philippines taxes your US investment income at all, and the answer for OFWs is more favorable than most guides make clear.
 
 This guide covers both tracks, the 25% treaty rate that applies either way, and which brokers work.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -101,7 +100,7 @@ Whether Ana is an OFW or a resident, Form W-8BEN goes to her broker and brings U
 
 ## Step 5: The Broker Decision in the Philippines
 
-**Interactive Brokers (IBKR)** and **eToro** are both confirmed to accept Philippine residents and citizens for account opening - relevant for OFWs too, since eligibility is generally based on residency/citizenship documentation rather than employment-abroad status specifically. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**Interactive Brokers (IBKR)** and **eToro** are both confirmed to accept Philippine residents and citizens for account opening - relevant for OFWs too, since eligibility is generally based on residency/citizenship documentation rather than employment-abroad status specifically. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 Confirm current account-opening requirements directly before applying.
 
@@ -164,8 +163,8 @@ She keeps documentation of her OFW status current and available, since that stat
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_PHILIPPINES] -->
-<!-- Anchor text: "Compare the best brokers for Filipino investors and OFWs in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Philippines-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Filipino investors and OFWs in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Philippines-specific page exists yet) -->
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 slug: us-pakistan-tax-treaty-investors
-title: "US-Pakistan Tax Treaty for Investors: The Real Barrier Isn't Tax (2026)"
+title: "US-Pakistan Tax Treaty for Investors: The Real Barrier Isn't Tax (2027)"
 description: "US-Pakistan tax treaty guide for individual investors. Why the 1957 treaty gives individuals no dividend reduction at all, and why State Bank of Pakistan capital controls - not the tax rate - are the real obstacle to funding a foreign brokerage account."
 pubDate: 2026-11-03
 updatedDate: 2026-09-01
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Pakistan Tax Treaty: The Real Barrier Isn't Tax (2026)"
+  metaTitle: "US-Pakistan Tax Treaty: The Real Barrier Isn't Tax (2027)"
   metaDescription: "The 1957 US-Pakistan treaty leaves individual investors at the full 30% on dividends. State Bank of Pakistan capital controls - not the tax rate"
-  ogTitle: "US-Pakistan Tax Treaty: The Real Barrier Isn't Tax (2026)"
+  ogTitle: "US-Pakistan Tax Treaty: The Real Barrier Isn't Tax (2027)"
   ogDescription: "The 1957 US-Pakistan treaty leaves individual investors at the full 30% on dividends. State Bank of Pakistan capital controls - not the tax rate"
   ogImage: "/images/blog/taxes/us-pakistan-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Pakistan Tax Treaty: The Real Barrier Isn't Tax (2026)"
+  headline: "US-Pakistan Tax Treaty: The Real Barrier Isn't Tax (2027)"
   description: "The 1957 US-Pakistan treaty leaves individual investors at the full 30% on dividends. State Bank of Pakistan capital controls - not the tax rate"
   author: "Tzion Sigron"
   datePublished: "2026-11-03"

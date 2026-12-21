@@ -12,7 +12,7 @@ tags:
   - "QYLD"
   - "dividend ETF"
   - "JEPI vs SCHD"
-  - "best dividend ETF 2026"
+  - "best dividend ETF 2027"
   - "covered call ETF"
   - "dividend ETF non-US investor"
 heroImage: "/images/blog/strategies/jepi-vs-schd-vs-qyld.webp"

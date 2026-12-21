@@ -13,7 +13,7 @@ tags:
   - "TQQQ DCA strategy"
   - "leveraged ETF hold strategy"
   - "TQQQ position sizing"
-  - "TQQQ viable strategy 2026"
+  - "TQQQ viable strategy 2027"
 heroImage: "/images/blog/strategies/tqqq-long-term-strategy-buy-and-hold.webp"
 heroImageWidth: 840
 heroImageHeight: 560
@@ -24,7 +24,7 @@ featured: false
 
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Top of article, before content
-     Recommended: Responsive AdSense display unit or broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), [Saxo](/best-brokers/saxo-bank-review-2026/))
+     Recommended: Responsive AdSense display unit or broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), [Saxo](/best-brokers/saxo-bank-review-2027/))
      Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
 This article covers how to structure, size, and hold a TQQQ position through drawdowns. For the historical data and long-term outlook, see [TQQQ Long-Term Outlook.](/strategies/tqqq-long-term-outlook/)
@@ -98,7 +98,7 @@ The prerequisite for pure buy-and-hold is not conviction about the Nasdaq. It is
 
 The most important structural modification is not exotic. It is allocating a defined percentage and rebalancing systematically to maintain it.
 
-For a comparison of TQQQ against other leveraged ETFs, see [TQQQ vs SOXL vs UPRO](/strategies/tqqq-vs-soxl-vs-upro-best-leveraged-etf-2026/). Also see [TQQQ vs QQQ](/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2026/) for the fundamental choice.
+For a comparison of TQQQ against other leveraged ETFs, see [TQQQ vs SOXL vs UPRO](/strategies/tqqq-vs-soxl-vs-upro-best-leveraged-etf-2027/). Also see [TQQQ vs QQQ](/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2027/) for the fundamental choice.
 
 The position sizing principle: allocate only the amount where a complete loss does not materially affect the financial plan. For most investors, that sits between 3% and 15% of total investable assets. An investor with $500,000 who holds $50,000 (10%) in TQQQ can absorb an 82% drawdown as a **4.1% total portfolio hit**. That is painful but holdable. The same investor with $200,000 (40%) in TQQQ absorbs the same drawdown as a **33% total portfolio loss**. That is the version that generates panic selling near lows.
 
@@ -130,7 +130,7 @@ The core mechanism: investing a fixed amount at regular intervals regardless of 
 
 The evidence on lump sum versus DCA is clear for standard equity markets: Vanguard's study of global markets from 1976 to 2022 found lump sum investing beat DCA 68% of the time after one year, because markets rise more than they fall. This applies to TQQQ in trending bull markets - a lump sum entry at the start of a rally captures more of the compounding. But TQQQ has a specific feature that tilts the comparison: the magnitude of drawdowns is so large that a mistimed lump sum entry is more damaging than for standard equity. A lump sum entry at TQQQ's late 2021 peak required holding through a 79% decline before recovering. A DCA entry starting in late 2021 and continuing through 2022 would have accumulated shares throughout the decline and recovered much faster.
 
-The practical application: use lump sum for the initial position entry when valuations are reasonable and you have conviction about the near-term environment. Use DCA for all subsequent capital additions - particularly at elevated valuations. The Nasdaq 100 PE of 36.49 (GuruFocus, May 27, 2026) sits at the 99.2nd percentile of the past decade. At that level, spreading new TQQQ contributions over 12-18 months is straightforward [risk management](/strategies/risk-management-leveraged-etf-investors-2026/), not market timing.
+The practical application: use lump sum for the initial position entry when valuations are reasonable and you have conviction about the near-term environment. Use DCA for all subsequent capital additions - particularly at elevated valuations. The Nasdaq 100 PE of 36.49 (GuruFocus, May 27, 2026) sits at the 99.2nd percentile of the past decade. At that level, spreading new TQQQ contributions over 12-18 months is straightforward [risk management](/strategies/risk-management-leveraged-etf-investors-2027/), not market timing.
 
 DCA also has a behavioral benefit that the data does not fully capture. An investor making regular monthly purchases has a different psychological relationship to a falling market than one who made a single large commitment. The monthly buyer experiences a drawdown as an opportunity to accumulate at lower prices. The lump sum buyer experiences the same drawdown as a loss. Same market, same asset, different emotional reality - and a different probability of holding through to the recovery.
 

@@ -1,6 +1,6 @@
 ---
 slug: us-lebanon-tax-treaty-investors
-title: "US-Lebanon Tax Treaty for Investors: The Banking Crisis Comes First (2026)"
+title: "US-Lebanon Tax Treaty for Investors: The Banking Crisis Comes First (2027)"
 description: "Lebanon investor guide to US stock taxation. No US-Lebanon tax treaty exists, so full 30% US dividend withholding applies. Lebanon's banking crisis - the lira down 98% since 2019, $72 billion in deposits still frozen - is the real question before tax."
 pubDate: 2026-09-24
 updatedDate: 2026-08-20
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Lebanon Tax Treaty: The Banking Crisis Comes First (2026)"
+  metaTitle: "US-Lebanon Tax Treaty: The Banking Crisis Comes First (2027)"
   metaDescription: "There is no US-Lebanon tax treaty, and US dividends are withheld at the full 30%. Lebanon's ongoing banking crisis - $72 billion in frozen deposits"
-  ogTitle: "US-Lebanon Tax Treaty: The Banking Crisis Comes First (2026)"
+  ogTitle: "US-Lebanon Tax Treaty: The Banking Crisis Comes First (2027)"
   ogDescription: "There is no US-Lebanon tax treaty, and US dividends are withheld at the full 30%. Lebanon's ongoing banking crisis - $72 billion in frozen deposits"
   ogImage: "/images/blog/taxes/us-lebanon-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Lebanon Tax Treaty: The Banking Crisis Comes First (2026)"
+  headline: "US-Lebanon Tax Treaty: The Banking Crisis Comes First (2027)"
   description: "There is no US-Lebanon tax treaty, and US dividends are withheld at the full 30%. Lebanon's ongoing banking crisis - $72 billion in frozen deposits"
   author: "Tzion Sigron"
   datePublished: "2026-09-24"
@@ -80,7 +80,7 @@ Given the scale of the banking crisis, Lebanon's specific domestic tax treatment
 
 ## Getting an Account Open from Lebanon
 
-Interactive Brokers, eToro and [XTB](/best-brokers/xtb-review-2026/) are the brokers most commonly used from Lebanon - but as emphasized throughout this guide, **whether you can actually get funds to a foreign broker is a banking-access question, not a broker-eligibility one.** Confirm the funding path with your Lebanese bank before assuming account opening alone solves the problem.
+Interactive Brokers, eToro and [XTB](/best-brokers/xtb-review-2027/) are the brokers most commonly used from Lebanon - but as emphasized throughout this guide, **whether you can actually get funds to a foreign broker is a banking-access question, not a broker-eligibility one.** Confirm the funding path with your Lebanese bank before assuming account opening alone solves the problem.
 
 ---
 

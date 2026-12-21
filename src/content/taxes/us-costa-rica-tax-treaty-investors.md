@@ -1,6 +1,6 @@
 ---
 slug: us-costa-rica-tax-treaty-investors
-title: "US-Costa Rica Tax Treaty for Investors: The Colón's 2026 Surge (2026)"
+title: "US-Costa Rica Tax Treaty for Investors: The Colón's 2026 Surge (2027)"
 description: "Costa Rica investor guide to US stock taxation. No US-Costa Rica tax treaty exists, so full 30% US dividend withholding applies. Costa Rica's territorial system exempts foreign income, and the colón just hit decade highs against the dollar."
 pubDate: 2026-09-17
 updatedDate: 2026-08-18
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Costa Rica Tax Treaty: The Colón's 2026 Surge (2026)"
+  metaTitle: "US-Costa Rica Tax Treaty: The Colón's 2026 Surge (2027)"
   metaDescription: "Without a US-Costa Rica tax treaty, dividend withholding stays at the full 30%. Costa Rica's territorial system exempts foreign income, and the colón just."
-  ogTitle: "US-Costa Rica Tax Treaty: The Colón's 2026 Surge (2026)"
+  ogTitle: "US-Costa Rica Tax Treaty: The Colón's 2026 Surge (2027)"
   ogDescription: "Without a US-Costa Rica tax treaty, dividend withholding stays at the full 30%. Costa Rica's territorial system exempts foreign income, and the colón just."
   ogImage: "/images/blog/taxes/us-costa-rica-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Costa Rica Tax Treaty: The Colón's 2026 Surge (2026)"
+  headline: "US-Costa Rica Tax Treaty: The Colón's 2026 Surge (2027)"
   description: "Without a US-Costa Rica tax treaty, dividend withholding stays at the full 30%. Costa Rica's territorial system exempts foreign income, and the colón just."
   author: "Tzion Sigron"
   datePublished: "2026-09-17"

@@ -1,6 +1,6 @@
 ---
 slug: us-venezuela-tax-treaty-investors
-title: "US-Venezuela Tax Treaty for Investors: A Treaty That Still Exists (2026)"
+title: "US-Venezuela Tax Treaty for Investors: A Treaty That Still Exists (2027)"
 description: "Venezuela investor guide to US stock taxation. The US-Venezuela tax treaty caps dividends at 15% and remains formally active - but targeted OFAC sanctions and a fast-changing post-Maduro political situation make practical broker access genuinely uncertain."
 pubDate: 2026-11-05
 updatedDate: 2026-09-02
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Venezuela Tax Treaty: A Treaty That Still Exists (2026)"
+  metaTitle: "US-Venezuela Tax Treaty: A Treaty That Still Exists (2027)"
   metaDescription: "The US-Venezuela tax treaty caps dividends at 15% and remains formally active - but targeted OFAC sanctions and a fast-changing political situation affect."
-  ogTitle: "US-Venezuela Tax Treaty: A Treaty That Still Exists (2026)"
+  ogTitle: "US-Venezuela Tax Treaty: A Treaty That Still Exists (2027)"
   ogDescription: "The US-Venezuela tax treaty caps dividends at 15% and remains formally active - but targeted OFAC sanctions and a fast-changing political situation affect."
   ogImage: "/images/blog/taxes/us-venezuela-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Venezuela Tax Treaty: A Treaty That Still Exists (2026)"
+  headline: "US-Venezuela Tax Treaty: A Treaty That Still Exists (2027)"
   description: "The US-Venezuela tax treaty caps dividends at 15% and remains formally active - but targeted OFAC sanctions and a fast-changing political situation affect."
   author: "Tzion Sigron"
   datePublished: "2026-11-05"

@@ -1,6 +1,6 @@
 ---
 slug: us-tunisia-tax-treaty-investors
-title: "US-Tunisia Tax Treaty for Investors: The Unusually High 20% Rate (2026)"
+title: "US-Tunisia Tax Treaty for Investors: The Unusually High 20% Rate (2027)"
 description: "US-Tunisia tax treaty guide for individual investors. Why the treaty caps portfolio dividends at 20%, not the usual 15% - and a 2026 Finance Law reform that eases foreign currency account rules for Tunisian residents."
 pubDate: 2026-09-30
 updatedDate: 2026-08-24
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Tunisia Tax Treaty: The Unusually High 20% Rate (2026)"
+  metaTitle: "US-Tunisia Tax Treaty: The Unusually High 20% Rate (2027)"
   metaDescription: "The US-Tunisia tax treaty caps portfolio dividends at 20%, not the usual 15%. A 2026 Finance Law reform eases foreign currency account rules for Tunisian."
-  ogTitle: "US-Tunisia Tax Treaty: The Unusually High 20% Rate (2026)"
+  ogTitle: "US-Tunisia Tax Treaty: The Unusually High 20% Rate (2027)"
   ogDescription: "The US-Tunisia tax treaty caps portfolio dividends at 20%, not the usual 15%. A 2026 Finance Law reform eases foreign currency account rules for Tunisian."
   ogImage: "/images/blog/taxes/us-tunisia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Tunisia Tax Treaty: The Unusually High 20% Rate (2026)"
+  headline: "US-Tunisia Tax Treaty: The Unusually High 20% Rate (2027)"
   description: "The US-Tunisia tax treaty caps portfolio dividends at 20%, not the usual 15%. A 2026 Finance Law reform eases foreign currency account rules for Tunisian."
   author: "Tzion Sigron"
   datePublished: "2026-09-30"

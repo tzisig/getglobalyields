@@ -1,6 +1,6 @@
 ---
 slug: us-cyprus-tax-treaty-investors
-title: "US-Cyprus Tax Treaty for Investors: The Non-Dom 0% Story (2026)"
+title: "US-Cyprus Tax Treaty for Investors: The Non-Dom 0% Story (2027)"
 description: "US-Cyprus tax treaty guide for individual investors. The 15% dividend rate, Cyprus's 0% capital gains tax on shares, and how non-domiciled tax residency can bring dividend and interest tax to 0% for up to 17 years."
 pubDate: 2026-09-13
 updatedDate: 2026-08-16
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Cyprus Tax Treaty: The Non-Dom 0% Story (2026)"
+  metaTitle: "US-Cyprus Tax Treaty: The Non-Dom 0% Story (2027)"
   metaDescription: "How the US-Cyprus treaty gets dividend withholding down to 15%. Cyprus's 0% capital gains tax on shares and how non-dom status can bring dividend tax to 0%."
-  ogTitle: "US-Cyprus Tax Treaty: The Non-Dom 0% Story (2026)"
+  ogTitle: "US-Cyprus Tax Treaty: The Non-Dom 0% Story (2027)"
   ogDescription: "How the US-Cyprus treaty gets dividend withholding down to 15%. Cyprus's 0% capital gains tax on shares and how non-dom status can bring dividend tax to 0%."
   ogImage: "/images/blog/taxes/us-cyprus-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Cyprus Tax Treaty: The Non-Dom 0% Story (2026)"
+  headline: "US-Cyprus Tax Treaty: The Non-Dom 0% Story (2027)"
   description: "How the US-Cyprus treaty gets dividend withholding down to 15%. Cyprus's 0% capital gains tax on shares and how non-dom status can bring dividend tax to 0%."
   author: "Tzion Sigron"
   datePublished: "2026-09-13"

@@ -36,14 +36,13 @@ schema:
       answer: "Volatility decay hurts the long TQQQ position over time in choppy markets. If TQQQ's underlying index moves sideways but with high daily volatility, the ETF can lose value even as the index ends flat. The covered call premium does not offset this structural drag. It is one reason why holding TQQQ long-term as a covered call platform - rather than a tactical position - requires careful consideration."
     - question: "Can I use this strategy in a retirement account (IRA)?"
       answer: "Covered calls are permitted in IRAs at most major brokers. The tax treatment differs: gains in a traditional IRA are tax-deferred and taxed at ordinary income rates on withdrawal; gains in a Roth IRA are tax-free on qualified withdrawal. However, many retirement account holders should consider whether TQQQ is appropriate for retirement assets given its drawdown potential - that question is separate from and more fundamental than the covered call mechanics."
-
 ---
 
 > **Important:** This guide covers an advanced options strategy on a 3x leveraged ETF. Both components - covered calls and leveraged ETFs - carry significant risk individually. Combined, the risks multiply. This article is educational, not financial advice. Read the risk sections fully before considering any trade.
 
 Selling covered calls on TQQQ generates some of the highest option premiums available in the ETF universe. That is not an accident. TQQQ's implied volatility consistently runs at roughly three times that of QQQ, which means option sellers collect far more premium than they would from any non-leveraged equivalent. On paper, it looks like an income machine.
 
-The reality is more complicated. TQQQ is already a complex instrument before a single option enters the picture. Its 3x daily leverage, daily rebalancing mechanism, and well-documented [volatility decay](/strategies/risk-management-leveraged-etf-investors-2026/) mean that the underlying asset behaves differently from any stock or standard ETF you might typically write calls against. The high premium you collect reflects real risk. This guide explains both sides of that equation clearly.
+The reality is more complicated. TQQQ is already a complex instrument before a single option enters the picture. Its 3x daily leverage, daily rebalancing mechanism, and well-documented [volatility decay](/strategies/risk-management-leveraged-etf-investors-2027/) mean that the underlying asset behaves differently from any stock or standard ETF you might typically write calls against. The high premium you collect reflects real risk. This guide explains both sides of that equation clearly.
 
 ---
 
@@ -90,7 +89,7 @@ Three outcomes are possible at expiration:
 
 **TQQQ rises above $80:** Your shares are called away at $80. Your total proceeds are $8,000 (shares) + $250 (premium) = $8,250 on an original $7,500 investment - a 10% gain. The downside: if TQQQ rose to $90, you do not participate in that additional $10 of upside per share.
 
-**TQQQ falls significantly:** The option expires worthless (you keep the premium), but your shares are worth substantially less. A $250 premium provides very limited protection against TQQQ's potential drawdowns. See [Risk Management for Leveraged ETFs](/strategies/risk-management-leveraged-etf-investors-2026/) for position sizing and stop-loss frameworks.
+**TQQQ falls significantly:** The option expires worthless (you keep the premium), but your shares are worth substantially less. A $250 premium provides very limited protection against TQQQ's potential drawdowns. See [Risk Management for Leveraged ETFs](/strategies/risk-management-leveraged-etf-investors-2027/) for position sizing and stop-loss frameworks.
 
 ---
 
@@ -203,7 +202,7 @@ TQQQ's implied volatility is not stable. It can jump from 50% to 90%+ during mar
 | Premium as buffer vs. drawdown | Very limited | Limited | Limited |
 | Complexity of management | High | Moderate | Low |
 
-The higher premium on TQQQ is compensation for higher risk, not a free lunch. QQQ and SPY covered calls generate less income but on a far more stable underlying. For most investors, covered calls on QQQ or SPY provide a cleaner income profile with substantially less downside exposure. For selecting a broker that supports this strategy, see our [Interactive Brokers review](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) or [tastytrade review](/best-brokers/tastytrade-review-2026/).
+The higher premium on TQQQ is compensation for higher risk, not a free lunch. QQQ and SPY covered calls generate less income but on a far more stable underlying. For most investors, covered calls on QQQ or SPY provide a cleaner income profile with substantially less downside exposure. For selecting a broker that supports this strategy, see our [Interactive Brokers review](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) or [tastytrade review](/best-brokers/tastytrade-review-2027/).
 
 ---
 
@@ -268,8 +267,8 @@ The premium is high for a reason.
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: OPTIONS_BROKER_COMPARISON] -->
-<!-- Anchor text: "Looking for a broker with strong options tools and competitive commissions? See our picks for the best options brokers in 2026." -->
-<!-- Link to: /best-brokers/best-options-brokers-international-traders-2026/ -->
+<!-- Anchor text: "Looking for a broker with strong options tools and competitive commissions? See our picks for the best options brokers in 2027." -->
+<!-- Link to: /best-brokers/best-options-brokers-international-traders-2027/ -->
 
 ---
 

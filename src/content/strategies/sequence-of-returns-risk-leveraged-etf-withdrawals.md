@@ -32,7 +32,7 @@ During the accumulation phase - contributing regularly, no withdrawals - the ord
 
 ## Why Leveraged ETFs Amplify This Risk Specifically
 
-**Higher volatility means larger, more frequent sequence-risk events.** TQQQ's 3x leverage produces meaningfully larger drawdowns than the underlying Nasdaq-100 during down periods - covered throughout this site's [risk management](/strategies/risk-management-leveraged-etf-investors-2026/) and [long-term outlook](/strategies/tqqq-long-term-outlook/) content. A -30% Nasdaq-100 year can translate to a substantially larger TQQQ decline in the same period, which means the sequence-risk scenario described above is both more likely to occur and more severe when it does, for a portfolio holding TQQQ during withdrawals.
+**Higher volatility means larger, more frequent sequence-risk events.** TQQQ's 3x leverage produces meaningfully larger drawdowns than the underlying Nasdaq-100 during down periods - covered throughout this site's [risk management](/strategies/risk-management-leveraged-etf-investors-2027/) and [long-term outlook](/strategies/tqqq-long-term-outlook/) content. A -30% Nasdaq-100 year can translate to a substantially larger TQQQ decline in the same period, which means the sequence-risk scenario described above is both more likely to occur and more severe when it does, for a portfolio holding TQQQ during withdrawals.
 
 **Volatility decay compounds with sequence risk rather than being a separate, unrelated issue.** A choppy, volatile period - even one that isn't a clear directional crash - already erodes TQQQ's value relative to a simple 3x multiple of the index, due to the daily-rebalancing decay mechanics covered in our [rebalancing and decay guide](/strategies/leveraged-etf-rebalancing-reduce-decay/). During a withdrawal phase, this decay reduces the capital base at the same time withdrawals are also reducing it, a genuinely compounding double drag that doesn't apply to the accumulation phase in the same way.
 
@@ -98,6 +98,6 @@ Sequence of returns risk is a real, well-documented phenomenon in withdrawal pla
 
 ## Related Guides
 
-- [Risk Management for Leveraged ETF Investors](/strategies/risk-management-leveraged-etf-investors-2026/)
+- [Risk Management for Leveraged ETF Investors](/strategies/risk-management-leveraged-etf-investors-2027/)
 - [Building a Barbell Portfolio: TQQQ Core Plus Bond Ballast](/strategies/barbell-portfolio-tqqq-core-bond-ballast/)
 - [Currency Risk vs Market Risk for International Investors](/currency-banking/currency-risk-vs-market-risk-international-investors/)

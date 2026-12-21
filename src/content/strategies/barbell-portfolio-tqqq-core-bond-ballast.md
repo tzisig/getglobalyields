@@ -32,7 +32,7 @@ A barbell portfolio explicitly rejects the idea that a portfolio should sit at a
 
 ## Applying This With TQQQ
 
-**The aggressive leg:** TQQQ, given its 3x leveraged exposure to the Nasdaq-100 and the significant volatility and drawdown history covered throughout this site's [TQQQ long-term outlook](/strategies/tqqq-long-term-outlook/) and [risk management](/strategies/risk-management-leveraged-etf-investors-2026/) content.
+**The aggressive leg:** TQQQ, given its 3x leveraged exposure to the Nasdaq-100 and the significant volatility and drawdown history covered throughout this site's [TQQQ long-term outlook](/strategies/tqqq-long-term-outlook/) and [risk management](/strategies/risk-management-leveraged-etf-investors-2027/) content.
 
 **The conservative leg:** short and intermediate-duration US Treasury bonds or Treasury ETFs, chosen specifically for their genuine safety and liquidity characteristics rather than for yield - the point of this leg is capital preservation and reliability, not return generation. The specific duration trade-off between different Treasury fund options is covered in more depth in our [bond ETF comparison](/index-funds/bond-etfs-compared-bnd-agg-tlt/), which specifically flags TLT's longer duration as a poor fit for a genuine stability role compared to shorter-duration alternatives.
 
@@ -64,7 +64,7 @@ A barbell portfolio explicitly rejects the idea that a portfolio should sit at a
 
 ## Rebalancing Considerations
 
-Because TQQQ's volatility is so much higher than the bond leg's, the portfolio's actual allocation percentages drift meaningfully faster than a standard 60/40 portfolio would - a strong TQQQ rally can push the aggressive leg well above its target percentage within weeks, not years. This makes rebalancing discipline - covered in detail in our [leveraged ETF rebalancing guide](/strategies/leveraged-etf-rebalancing-strategy-2026/) - more operationally important for a barbell structure than for a more moderate portfolio, both to lock in gains from a TQQQ rally and to avoid letting the aggressive leg's allocation creep beyond what the barbell's risk design intended.
+Because TQQQ's volatility is so much higher than the bond leg's, the portfolio's actual allocation percentages drift meaningfully faster than a standard 60/40 portfolio would - a strong TQQQ rally can push the aggressive leg well above its target percentage within weeks, not years. This makes rebalancing discipline - covered in detail in our [leveraged ETF rebalancing guide](/strategies/leveraged-etf-rebalancing-strategy-2027/) - more operationally important for a barbell structure than for a more moderate portfolio, both to lock in gains from a TQQQ rally and to avoid letting the aggressive leg's allocation creep beyond what the barbell's risk design intended.
 
 ---
 
@@ -107,4 +107,4 @@ A barbell portfolio with TQQQ as the aggressive leg is a deliberate, disciplined
 
 - [TQQQ Long-Term Outlook: Bull & Bear Scenarios](/strategies/tqqq-long-term-outlook/)
 - [Bond ETFs for International Investors: BND, AGG, and TLT Compared](/index-funds/bond-etfs-compared-bnd-agg-tlt/)
-- [TQQQ Rebalancing Strategy](/strategies/leveraged-etf-rebalancing-strategy-2026/)
+- [TQQQ Rebalancing Strategy](/strategies/leveraged-etf-rebalancing-strategy-2027/)

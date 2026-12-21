@@ -24,7 +24,7 @@ seo:
   twitterCard: "summary_large_image"
 ---
 
-This site's [225-day moving average strategy](/strategies/tqqq-qqq-225-day-moving-average-strategy/) and [risk management](/strategies/risk-management-leveraged-etf-investors-2026/) content cover technical exit signals - rules-based approaches for deciding when to reduce a TQQQ position based on price action. This article covers a different question entirely: how to plan de-risking around a **known, dated life event** - a home down payment, a career transition, retirement - where the calendar, not the chart, is what actually matters.
+This site's [225-day moving average strategy](/strategies/tqqq-qqq-225-day-moving-average-strategy/) and [risk management](/strategies/risk-management-leveraged-etf-investors-2027/) content cover technical exit signals - rules-based approaches for deciding when to reduce a TQQQ position based on price action. This article covers a different question entirely: how to plan de-risking around a **known, dated life event** - a home down payment, a career transition, retirement - where the calendar, not the chart, is what actually matters.
 
 ---
 
@@ -36,7 +36,7 @@ A technical exit strategy answers "does current price action suggest reducing ri
 
 ## The Core Principle: Time Horizon Should Drive De-Risking, Not Just Price Action
 
-**The closer a known expense or life event gets, the less appropriate a volatile, leveraged position becomes for the funds earmarked toward it** - independent of whether TQQQ's price trend currently looks favorable or unfavorable. This is standard financial planning logic applied specifically to leveraged ETFs, where the volatility that makes the position risky at any given moment is structurally higher than for an unleveraged equivalent, covered throughout this site's [risk management content](/strategies/risk-management-leveraged-etf-investors-2026/).
+**The closer a known expense or life event gets, the less appropriate a volatile, leveraged position becomes for the funds earmarked toward it** - independent of whether TQQQ's price trend currently looks favorable or unfavorable. This is standard financial planning logic applied specifically to leveraged ETFs, where the volatility that makes the position risky at any given moment is structurally higher than for an unleveraged equivalent, covered throughout this site's [risk management content](/strategies/risk-management-leveraged-etf-investors-2027/).
 
 **A practical timeline-based framework:**
 
@@ -112,6 +112,6 @@ Technical exit signals and life-event-driven de-risking answer different questio
 
 ## Related Guides
 
-- [Risk Management for Leveraged ETF Investors](/strategies/risk-management-leveraged-etf-investors-2026/)
+- [Risk Management for Leveraged ETF Investors](/strategies/risk-management-leveraged-etf-investors-2027/)
 - [Sequence of Returns Risk in the Withdrawal Phase](/strategies/sequence-of-returns-risk-leveraged-etf-withdrawals/)
 - [Repatriating US Investment Gains: What to Consider](/currency-banking/repatriating-us-investment-gains-home-currency/)

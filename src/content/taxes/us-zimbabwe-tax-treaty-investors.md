@@ -1,6 +1,6 @@
 ---
 slug: us-zimbabwe-tax-treaty-investors
-title: "US-Zimbabwe Tax Treaty for Investors: After the ZiG Turnaround (2026)"
+title: "US-Zimbabwe Tax Treaty for Investors: After the ZiG Turnaround (2027)"
 description: "Zimbabwe investor guide to US stock taxation. No US-Zimbabwe tax treaty exists, so full 30% US dividend withholding applies. The gold-backed ZiG currency has stabilized inflation to single digits for the first time since 1997, but targeted US sanctions create real banking friction."
 pubDate: 2026-10-13
 updatedDate: 2026-08-26
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Zimbabwe Tax Treaty: After the ZiG Turnaround (2026)"
+  metaTitle: "US-Zimbabwe Tax Treaty: After the ZiG Turnaround (2027)"
   metaDescription: "No US-Zimbabwe tax treaty exists, so US dividends are withheld at the full 30%. The gold-backed ZiG has stabilized inflation, but targeted US sanctions."
-  ogTitle: "US-Zimbabwe Tax Treaty: After the ZiG Turnaround (2026)"
+  ogTitle: "US-Zimbabwe Tax Treaty: After the ZiG Turnaround (2027)"
   ogDescription: "No US-Zimbabwe tax treaty exists, so US dividends are withheld at the full 30%. The gold-backed ZiG has stabilized inflation, but targeted US sanctions."
   ogImage: "/images/blog/taxes/us-zimbabwe-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Zimbabwe Tax Treaty: After the ZiG Turnaround (2026)"
+  headline: "US-Zimbabwe Tax Treaty: After the ZiG Turnaround (2027)"
   description: "No US-Zimbabwe tax treaty exists, so US dividends are withheld at the full 30%. The gold-backed ZiG has stabilized inflation, but targeted US sanctions."
   author: "Tzion Sigron"
   datePublished: "2026-10-13"

@@ -1,13 +1,13 @@
 ---
 slug: us-uk-tax-treaty-investors
-title: "Tax on US Stocks in the UK: Investor Tax Treaty 2026"
+title: "Tax on US Stocks in the UK: Investor Tax Treaty 2027"
 description: "Tax on US stocks in the UK: US-UK tax treaty guide for individual investors. Withholding rates on dividends, ISA vs SIPP treatment, and W-8BEN filing."
 pubDate: 2026-05-24
 updatedDate: 2026-08-04
 author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
-  - "US UK tax treaty 2026"
+  - "US UK tax treaty 2027"
   - "UK investor US stocks"
   - "W-8BEN UK"
   - "SIPP US dividends withholding"
@@ -23,15 +23,15 @@ draft: false
 readingTime: "16 min read"
 featured: true
 seo:
-  metaTitle: "Tax on US Stocks in the UK: Investor Tax Treaty 2026"
+  metaTitle: "Tax on US Stocks in the UK: Investor Tax Treaty 2027"
   metaDescription: "Tax on US stocks in the UK: US-UK tax treaty guide for individual investors. Withholding rates on dividends, ISA vs SIPP treatment, and W-8BEN filing."
-  ogTitle: "Tax on US Stocks in the UK: Investor Tax Treaty 2026"
+  ogTitle: "Tax on US Stocks in the UK: Investor Tax Treaty 2027"
   ogDescription: "Tax on US stocks in the UK: US-UK tax treaty guide for individual investors. Withholding rates on dividends, ISA vs SIPP treatment, and W-8BEN filing."
   ogImage: "/images/blog/taxes/us-uk-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Tax on US Stocks in the UK: Investor Tax Treaty 2026"
+  headline: "Tax on US Stocks in the UK: Investor Tax Treaty 2027"
   description: "Tax on US stocks in the UK: US-UK tax treaty guide for individual investors. Withholding rates on dividends, ISA vs SIPP treatment, and W-8BEN filing."
   author: "Tzion Sigron"
   datePublished: "2026-05-24"
@@ -52,7 +52,7 @@ That is the most actionable part of the US-UK tax treaty for most UK investors, 
 
 The US-UK tax treaty caps dividend withholding at 15% for portfolio investors. That is the rate you pay on US dividends in a standard taxable account and inside an ISA. What most UK investors do not know is that qualifying UK pension schemes - including SIPPs - receive a further exemption, dropping the rate to zero.
 
-This is confirmed in Article 10(3) of the treaty, which exempts pension schemes from withholding. [AJ Bell](/best-brokers/best-brokers-international-investors-2026/), the UK's major self-invested pension provider, states this explicitly: "A form is not required to buy and sell US investments in your AJ Bell SIPP, or to benefit from the 0% [withholding tax](/taxes/taxes-us-dividends-foreign-investors/) rate for qualifying pension schemes... US investments are automatically exempt from withholding tax."
+This is confirmed in Article 10(3) of the treaty, which exempts pension schemes from withholding. [AJ Bell](/best-brokers/best-brokers-international-investors-2027/), the UK's major self-invested pension provider, states this explicitly: "A form is not required to buy and sell US investments in your AJ Bell SIPP, or to benefit from the 0% [withholding tax](/taxes/taxes-us-dividends-foreign-investors/) rate for qualifying pension schemes... US investments are automatically exempt from withholding tax."
 
 Hargreaves Lansdown operates the same way. A qualifying SIPP with either provider receives US dividends on individual US stocks with no US withholding deducted at source.
 
@@ -67,7 +67,7 @@ A UK investor holding $100,000 in US dividend stocks yielding 2% annually:
 
 That is $300 per year on a $100,000 portfolio - purely from account choice, not investment selection. On a £500,000 portfolio, it is £1,500 per year that either stays in the pension or goes to the IRS. Compounded over a 20-year accumulation period, the difference is substantial.
 
-**The critical caveat on ETFs:** The 0% pension exemption applies to direct individual US stock holdings where the SIPP is the registered beneficial owner on record with the IRS. It does not flow through to ETFs. If you hold an [Irish-domiciled ETF](/strategies/best-high-yield-etfs-2026/) (CSPX, VUSA) inside a SIPP, the fund itself pays 15% US withholding at the fund level before the dividends ever reach you - and the pension wrapper provides no benefit at that layer. The 0% rate only works with individual US stocks held directly.
+**The critical caveat on ETFs:** The 0% pension exemption applies to direct individual US stock holdings where the SIPP is the registered beneficial owner on record with the IRS. It does not flow through to ETFs. If you hold an [Irish-domiciled ETF](/strategies/best-high-yield-etfs-2027/) (CSPX, VUSA) inside a SIPP, the fund itself pays 15% US withholding at the fund level before the dividends ever reach you - and the pension wrapper provides no benefit at that layer. The 0% rate only works with individual US stocks held directly.
 
 **Not all SIPP providers deliver the 0% rate.** The pension exemption requires the provider to have registered their SIPP with the IRS as a qualifying pension scheme and to have set up the correct withholding arrangements. AJ Bell and Hargreaves Lansdown both confirm they do this. InvestEngine's community forum shows investors asking whether InvestEngine handles US withholding reclaim for their SIPP - the answer from the platform was not a clear confirmation. Before opening a SIPP specifically to hold US individual stocks, verify in writing whether your provider delivers 0% withholding on US dividends.
 
@@ -311,7 +311,7 @@ Getting the treaty rate right is only the first step. These tools help you optim
 
 - **[Tax Map](/resources/tax-map/)** - Compare the US-UK treaty rates against other countries and income types at a glance.
 - **[Broker Finder](/resources/broker-finder/)** - Find UK-compatible brokers that handle W-8BEN correctly, including SIPP providers that deliver the 0% rate.
-- **[Broker Fee Calculator](/resources/broker-calculator/)** - See how Halifax, AJ Bell, Hargreaves Lansdown, and [IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) compare on total cost for US stock investors.
+- **[Broker Fee Calculator](/resources/broker-calculator/)** - See how Halifax, AJ Bell, Hargreaves Lansdown, and [IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) compare on total cost for US stock investors.
 - **[Investment Calculators](/resources/calculators/)** - Model the long-term impact of the ISA vs SIPP withholding difference on your own portfolio.
 - **[Investor Profiles](/resources/investor-profiles/)** - See how other UK-based investors structure their US holdings across ISAs, SIPPs, and taxable accounts.
 - **[Weekly Update](/weekly-update/)** - Stay current on treaty, HMRC, and broker rule changes affecting UK investors.
@@ -339,5 +339,5 @@ The March 2025 HMRC position on US pension lump sums remains the most significan
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
-- [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2026/)
+- [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2027/)
 - [US-Germany Tax Treaty for Investors](/taxes/us-germany-tax-treaty-investors/)

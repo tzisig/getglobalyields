@@ -1,6 +1,6 @@
 ---
 slug: invest-us-stocks-uk
-title: "Tax on US Stocks as a UK Investor: Complete Guide 2026"
+title: "Tax on US Stocks as a UK Investor: Complete Guide 2027"
 description: "Tax on US stocks for UK investors: ISA vs SIPP vs GIA, withholding tax, CGT rates, W-8BEN, best brokers, and the ISA mistake most investors make."
 pubDate: 2026-05-19
 updatedDate: 2026-05-19
@@ -38,7 +38,6 @@ schema:
       answer: "It depends on the account and the strategy. In an ISA, both face 15% withholding at some level, but accumulating UCITS ETFs eliminate dividend distributions entirely. In a GIA, accumulating UCITS ETFs do not avoid UK dividend tax - you still owe tax annually on excess reportable income (ERI), whether distributed or not. In a SIPP, US-listed ETFs benefit from 0% withholding. The right answer varies by account type and tax situation."
     - question: "What is the US estate tax risk for UK investors?"
       answer: "Non-US residents holding US-domiciled assets above approximately $60,000 are subject to US estate tax at rates up to 40%. Ireland-domiciled UCITS ETFs are not subject to this. For investors building large US equity positions, this is worth specific planning."
-
 ---
 
 *Updated: May 2026 - GetGlobalYields.com - Read time: ~12 min*
@@ -139,7 +138,7 @@ IBKR offers an ISA in the UK with a £3 monthly fee (waived if you pay at least 
 
 For options trading, bonds, and anything beyond basic stocks and ETFs, IBKR has no serious competition in the UK market.
 
-[See our full IBKR review](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+[See our full IBKR review](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
 ### Trading 212
 
@@ -176,7 +175,7 @@ The ISA withholding trap. As covered above - 15% US withholding on dividends ins
 
 ---
 
-## Tax: The Full Picture for UK Investors in 2026
+## Tax: The Full Picture for UK Investors in 2027
 
 ### Dividends
 

@@ -44,7 +44,7 @@ schema:
       - question: "What happens if I don't file the W-8BEN?"
         answer: "Without a valid W-8BEN, the IRS applies a flat 30% withholding on all dividends and interest. No treaty benefits are applied, permanently reducing your returns."
       - question: "How long is the W-8BEN valid?"
-        answer: "The W-8BEN is valid for 3 full calendar years plus the current year. For example, if signed in 2026, it is valid until December 31, 2029. After expiration, your broker typically reverts to 30% withholding."
+        answer: "The W-8BEN is valid for 3 full calendar years plus the current year. For example, if signed in 2027, it is valid until December 31, 2030. After expiration, your broker typically reverts to 30% withholding."
       - question: "Does the W-8BEN affect capital gains tax?"
         answer: "No. The W-8BEN covers dividends and interest only. For most non-US investors, US capital gains tax is generally 0% and capital gains are taxed in your home country."
       - question: "What withholding rate do Israeli investors get with W-8BEN?"
@@ -55,7 +55,7 @@ schema:
 ---
 If you invest in US stocks or ETFs as a non-US resident, one form directly determines how much of your returns you actually keep: the W-8BEN.
 
-Without it, the IRS withholds 30% of your dividends and certain types of interest. With it, and with the correct tax treaty applied, that rate drops to 15% for most countries and 25% for [Israeli](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/) investors.
+Without it, the IRS withholds 30% of your dividends and certain types of interest. With it, and with the correct tax treaty applied, that rate drops to 15% for most countries and 25% for [Israeli](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/) investors.
 
 Over time, that difference compounds into thousands of dollars.
 
@@ -96,7 +96,7 @@ Assume:
 
 Difference vs no form:
 
-- [Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/): +$200/year
+- [Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/): +$200/year
 - [UK](/taxes/us-uk-tax-treaty-investors/)/EU: +$600/year
 
 Over 10+ years, this becomes a meaningful drag on performance.
@@ -109,7 +109,7 @@ You need this form if:
 - You invest in US stocks, ETFs, or bonds
 - You receive (or expect to receive) dividends or interest
 
-This applies to almost all international investors using brokers like [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), [tastytrade](/best-brokers/tastytrade-review-2026/), [Firstrade](/best-brokers/firstrade-review-2026/), and Schwab International.
+This applies to almost all international investors using brokers like [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), [tastytrade](/best-brokers/tastytrade-review-2027/), [Firstrade](/best-brokers/firstrade-review-2027/), and Schwab International.
 
 Who does not need it:
 
@@ -117,7 +117,7 @@ Who does not need it:
 - US tax residents use W-9
 - Entities (companies, trusts) use W-8BEN-E
 
-## Tax Treaty Rates (2026)
+## Tax Treaty Rates (2027)
 
 | Country | Default | Treaty Rate |
 | --- | --- | --- |
@@ -229,7 +229,7 @@ Sign and date.
 
 The W-8BEN is valid for 3 full calendar years plus the current year.
 
-Example: signed in 2026, valid until Dec 31, 2029.
+Example: signed in 2027, valid until Dec 31, 2030.
 
 After expiration, your broker typically reverts to 30% withholding.
 
@@ -268,7 +268,7 @@ Growth strategies (for example, QQQ / [TQQQ](/taxes/tqqq-tax-international-inves
 
 - Lower dividend impact
 - More return from capital appreciation
-- Compare the full picture in [TQQQ vs QQQ: Which Is Right for You](/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2026/)
+- Compare the full picture in [TQQQ vs QQQ: Which Is Right for You](/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2027/)
 
 Options strategies:
 
@@ -287,7 +287,7 @@ What to look for:
 - Accurate Form 1042-S reporting
 - Proper income classification
 
-Many international investors prefer Interactive Brokers because the W-8BEN flow is integrated end-to-end. Other brokers popular with international investors include [Saxo Bank](/best-brokers/saxo-bank-review-2026/), [eToro](/best-brokers/etoro-review-2026/), and [XTB](/best-brokers/xtb-review-2026/) - check how each handles treaty documentation before committing.
+Many international investors prefer Interactive Brokers because the W-8BEN flow is integrated end-to-end. Other brokers popular with international investors include [Saxo Bank](/best-brokers/saxo-bank-review-2027/), [eToro](/best-brokers/etoro-review-2027/), and [XTB](/best-brokers/xtb-review-2027/) - check how each handles treaty documentation before committing.
 
 Also read:
 
@@ -346,6 +346,6 @@ Next steps:
 
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
-- [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2026/)
-- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/)
+- [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2027/)
+- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/)
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)

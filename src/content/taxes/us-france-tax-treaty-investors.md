@@ -1,6 +1,6 @@
 ---
 slug: us-france-tax-treaty-investors
-title: "US-France Tax Treaty for Investors: Why the PEA Can't Hold US Stocks (2026)"
+title: "US-France Tax Treaty for Investors: Why the PEA Can't Hold US Stocks (2027)"
 description: "US-France tax treaty guide for individual investors. The 15% dividend withholding rate, why the PEA can't hold direct US stocks, the 30% PFU flat tax, and Interactive Brokers/eToro access for French residents."
 pubDate: 2026-08-10
 updatedDate: 2026-08-10
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-France Tax Treaty: The PEA Can't Hold US Stocks (2026)"
+  metaTitle: "US-France Tax Treaty: The PEA Can't Hold US Stocks (2027)"
   metaDescription: "The treaty rate on US dividends for France residents is 15%. Why the PEA excludes direct US stocks, the 30% PFU flat tax, and IBKR/eToro access."
-  ogTitle: "US-France Tax Treaty: The PEA Can't Hold US Stocks (2026)"
+  ogTitle: "US-France Tax Treaty: The PEA Can't Hold US Stocks (2027)"
   ogDescription: "The treaty rate on US dividends for France residents is 15%. Why the PEA excludes direct US stocks, the 30% PFU flat tax, and IBKR/eToro access."
   ogImage: "/images/blog/taxes/us-france-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-France Tax Treaty: The PEA Can't Hold US Stocks (2026)"
+  headline: "US-France Tax Treaty: The PEA Can't Hold US Stocks (2027)"
   description: "The treaty rate on US dividends for France residents is 15%. Why the PEA excludes direct US stocks, the 30% PFU flat tax, and IBKR/eToro access."
   author: "Tzion Sigron"
   datePublished: "2026-08-10"

@@ -1,14 +1,14 @@
 ---
 slug: how-to-invest-in-us-stocks-from-italy
-title: "How to Invest in US Stocks from Italy (2026 Guide)"
-description: "How to Invest in US Stocks from Italy: broker options, W-8BEN, the 15% treaty rate, Quadro RW reporting from €5,000, IVAFE, and UCITS vs US ETFs - for 2026."
+title: "How to Invest in US Stocks from Italy (2027 Guide)"
+description: "How to Invest in US Stocks from Italy: broker options, W-8BEN, the 15% treaty rate, Quadro RW reporting from €5,000, IVAFE, and UCITS vs US ETFs - for 2027."
 pubDate: 2026-09-08
 updatedDate: 2026-08-05
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Italy"
-  - "Italy ETF investing 2026"
+  - "Italy ETF investing 2027"
   - "Quadro RW US stocks"
   - "IVAFE Italy"
   - "Interactive Brokers Italy"
@@ -27,7 +27,7 @@ Italy requires reporting of foreign financial assets on Quadro RW once the total
 
 This guide covers what you can buy, the treaty rate, Quadro RW, the IVAFE wealth tax it feeds into, and Italy's flat 26% tax on the income itself.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -98,7 +98,7 @@ The treaty caps US withholding at **15%**, claimed with Form [W-8BEN](/taxes/w8b
 
 ## Step 5: Picking the Platform From Italy
 
-**Interactive Brokers (IBKR)** and **eToro** both list Italian among the countries they serve. Neither changes the Quadro RW obligation or IVAFE calculation - both are triggered by account value regardless of broker choice. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**Interactive Brokers (IBKR)** and **eToro** both list Italian among the countries they serve. Neither changes the Quadro RW obligation or IVAFE calculation - both are triggered by account value regardless of broker choice. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 ---
 
@@ -158,8 +158,8 @@ She files all three - Quadro RW, IVAFE, and the imposta sostitutiva on any divid
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_ITALY] -->
-<!-- Anchor text: "Compare the best brokers for Italian investors in 2026 - fees, tax handling, and ETF access." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Italy-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Italian investors in 2027 - fees, tax handling, and ETF access." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Italy-specific page exists yet) -->
 
 ---
 

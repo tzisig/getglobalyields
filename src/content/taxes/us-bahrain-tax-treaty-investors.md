@@ -1,6 +1,6 @@
 ---
 slug: us-bahrain-tax-treaty-investors
-title: "US-Bahrain Tax Treaty for Investors: No Treaty, No FX Risk (2026)"
+title: "US-Bahrain Tax Treaty for Investors: No Treaty, No FX Risk (2027)"
 description: "Bahrain investor guide to US stock taxation. No US-Bahrain tax treaty exists, so full 30% US dividend withholding applies - but Bahrain charges 0% personal tax, and its dinar's 1980 USD peg means near-zero currency risk funding a US brokerage account."
 pubDate: 2026-08-04
 updatedDate: 2026-08-16
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Bahrain Tax Treaty: No Treaty, No FX Risk (2026)"
+  metaTitle: "US-Bahrain Tax Treaty: No Treaty, No FX Risk (2027)"
   metaDescription: "Absent a US-Bahrain tax treaty, every US dividend is withheld at 30%. Bahrain charges 0% personal tax, and its 1980 USD peg means near-zero currency risk."
-  ogTitle: "US-Bahrain Tax Treaty: No Treaty, No FX Risk (2026)"
+  ogTitle: "US-Bahrain Tax Treaty: No Treaty, No FX Risk (2027)"
   ogDescription: "Absent a US-Bahrain tax treaty, every US dividend is withheld at 30%. Bahrain charges 0% personal tax, and its 1980 USD peg means near-zero currency risk."
   ogImage: "/images/blog/taxes/us-bahrain-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Bahrain Tax Treaty: No Treaty, No FX Risk (2026)"
+  headline: "US-Bahrain Tax Treaty: No Treaty, No FX Risk (2027)"
   description: "Absent a US-Bahrain tax treaty, every US dividend is withheld at 30%. Bahrain charges 0% personal tax, and its 1980 USD peg means near-zero currency risk."
   author: "Tzion Sigron"
   datePublished: "2026-08-04"

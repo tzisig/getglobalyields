@@ -1,6 +1,6 @@
 ---
 slug: wheel-strategy-tqqq
-title: "Wheeling TQQQ: Wheel Strategy Step-by-Step Guide (2026)"
+title: "Wheeling TQQQ: Wheel Strategy Step-by-Step Guide (2027)"
 description: "How to run the Wheel Strategy on TQQQ as a non-US investor. Cash-secured puts, covered calls, assignment handling, and the real risks of wheeling a 3x ETF."
 pubDate: 2026-05-24
 updatedDate: 2026-05-24
@@ -13,7 +13,7 @@ tags:
   - "TQQQ options"
   - "wheel strategy leveraged ETF"
   - "TQQQ vs QQQ wheel"
-  - "options income strategy 2026"
+  - "options income strategy 2027"
 heroImage: "/images/blog/options-income/wheel-strategy-tqqq.webp"
 heroImageWidth: 840
 heroImageHeight: 560
@@ -169,7 +169,7 @@ Here's how the three compare as wheel candidates:
 
 The premium difference between TQQQ and QQQ is real - roughly 2x-3x. The drawdown difference is also real: 81.66% versus 32.6%. The premium compensates for exactly the risk that makes holding through assignment dangerous.
 
-QQQ offers a middle path: better premiums than SPY, lower volatility than TQQQ, and an underlying you can rationally hold through a bear market. The Nasdaq-100 has recovered from every drawdown in its history. TQQQ has too - but the path back is far steeper due to compounding. For options-friendly brokers that support the Wheel, compare [tastytrade](/best-brokers/tastytrade-review-2026/) and [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/).
+QQQ offers a middle path: better premiums than SPY, lower volatility than TQQQ, and an underlying you can rationally hold through a bear market. The Nasdaq-100 has recovered from every drawdown in its history. TQQQ has too - but the path back is far steeper due to compounding. For options-friendly brokers that support the Wheel, compare [tastytrade](/best-brokers/tastytrade-review-2027/) and [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/).
 
 ---
 
@@ -179,7 +179,7 @@ There is one narrow scenario where TQQQ has a role: using a very small position 
 
 Some traders run what amounts to a TQQQ put-selling program with no intention of accepting assignment - they roll aggressively to avoid taking shares, treating it purely as a premium-collection vehicle with a hard exit rule. If TQQQ drops past a defined threshold, they close the position at a loss rather than take assignment.
 
-This is not the wheel strategy as commonly described. It's short volatility trading using TQQQ's options with tight [risk management](/strategies/risk-management-leveraged-etf-investors-2026/). If that distinction makes sense to you, you probably already know whether it fits your approach. If it doesn't - this is not the entry point.
+This is not the wheel strategy as commonly described. It's short volatility trading using TQQQ's options with tight [risk management](/strategies/risk-management-leveraged-etf-investors-2027/). If that distinction makes sense to you, you probably already know whether it fits your approach. If it doesn't - this is not the entry point.
 
 The broader point: TQQQ can be a reasonable tool for experienced options traders with defined risk parameters. It is a poor vehicle for the classic wheel strategy as typically described to retail investors.
 

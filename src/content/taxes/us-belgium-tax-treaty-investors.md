@@ -1,18 +1,18 @@
 ---
 slug: us-belgium-tax-treaty-investors
-title: "Belgium USA Tax Treaty Guide for Belgian Investors (2026)"
+title: "Belgium USA Tax Treaty Guide for Belgian Investors (2027)"
 description: "US-Belgium tax treaty guide for individual investors. Dividend withholding rates, Belgium's new 10% capital gains tax and its August 31, 2026 opt-out deadline, the 833 euro dividend exemption, précompte mobilier, and W-8BEN filing."
 pubDate: 2026-06-01
 updatedDate: 2026-08-04
 author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
-  - "US Belgium tax treaty 2026"
+  - "US Belgium tax treaty 2027"
   - "Belgian investor US stocks"
   - "W-8BEN Belgium"
   - "précompte mobilier US dividends"
   - "double taxation Belgium US"
-  - "Belgium capital gains tax 2026"
+  - "Belgium capital gains tax 2027"
   - "US dividends Belgium tax"
   - "roerende voorheffing"
 heroImage: "/images/blog/taxes/us-belgium-tax-treaty-investors.webp"
@@ -22,15 +22,15 @@ draft: false
 readingTime: "16 min read"
 featured: true
 seo:
-  metaTitle: "Belgium USA Tax Treaty Guide for Belgian Investors (2026)"
+  metaTitle: "Belgium USA Tax Treaty Guide for Belgian Investors (2027)"
   metaDescription: "How the Belgium USA tax treaty and 2026 capital gains tax affect Belgian investors - the August 31 opt-out deadline, W-8BEN, and précompte mobilier."
-  ogTitle: "Belgium USA Tax Treaty Guide for Belgian Investors (2026)"
+  ogTitle: "Belgium USA Tax Treaty Guide for Belgian Investors (2027)"
   ogDescription: "How the Belgium USA tax treaty and 2026 capital gains tax affect Belgian investors - the August 31 opt-out deadline, W-8BEN, and précompte mobilier."
   ogImage: "/images/blog/taxes/us-belgium-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Belgium USA Tax Treaty Guide for Belgian Investors (2026)"
+  headline: "Belgium USA Tax Treaty Guide for Belgian Investors (2027)"
   description: "How the Belgium USA tax treaty and 2026 capital gains tax affect Belgian investors - the August 31 opt-out deadline, W-8BEN, and précompte mobilier."
   author: "Tzion Sigron"
   datePublished: "2026-06-01"
@@ -120,7 +120,7 @@ The current US-Belgium treaty is the *Convention Between the Government of the U
 
 **Source:** US-Belgium Income Tax Convention (November 27, 2006); US Senate Executive Report 110-2; IRS Publication 515 (2026).
 
-Interest at 0% and pension fund dividends at 0% are the treaty's most favorable features - matching the US-UK and US-Germany treaties and better than the [US-Canada treaty](/taxes/us-canada-tax-treaty-investors-2026/)'s RRSP mechanism, which caps rather than eliminates withholding. The 0% pension rate applies to qualifying Belgian pension entities (OFPs, IBPs, and similar regulated vehicles) as beneficial owners - not to an individual's personal brokerage account, which gets the standard 15% portfolio rate.
+Interest at 0% and pension fund dividends at 0% are the treaty's most favorable features - matching the US-UK and US-Germany treaties and better than the [US-Canada treaty](/taxes/us-canada-tax-treaty-investors-2027/)'s RRSP mechanism, which caps rather than eliminates withholding. The 0% pension rate applies to qualifying Belgian pension entities (OFPs, IBPs, and similar regulated vehicles) as beneficial owners - not to an individual's personal brokerage account, which gets the standard 15% portfolio rate.
 
 Article 13 gives Belgium exclusive taxing rights over capital gains from selling US securities - no US withholding applies at the point of sale, which is exactly why the new domestic 10% CGT described above, not the treaty, is what actually determines the tax on those gains.
 
@@ -154,9 +154,9 @@ Because dividends face this 30% combined rate while accumulating ETFs defer that
 
 Belgian brokers vary in how they handle Form [W-8BEN](/taxes/w8ben-form-non-us-investors/):
 
-- **[Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/):** collected at account opening; reliable at applying the reduced rate.
+- **[Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/):** collected at account opening; reliable at applying the reduced rate.
 - **Bolero (KBC):** required for US equity trading, submitted during account registration.
-- **[Saxo Bank](/best-brokers/saxo-bank-review-2026/) Belgium:** completed at onboarding for US market access.
+- **[Saxo Bank](/best-brokers/saxo-bank-review-2027/) Belgium:** completed at onboarding for US market access.
 - **Keytrade Bank:** required for US stocks, submitted at account setup.
 - **Degiro:** process varies - verify directly that the form is on file by checking dividend statements.
 

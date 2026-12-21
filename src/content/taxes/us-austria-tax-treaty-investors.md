@@ -1,13 +1,13 @@
 ---
 slug: us-austria-tax-treaty-investors
-title: "US-Austria Tax Treaty: Complete Guide for Investors (2026)"
+title: "US-Austria Tax Treaty: Complete Guide for Investors (2027)"
 description: "How the US-Austria tax treaty affects Austrian investors - withholding rates, REIT treatment, Pensionskasse benefits, and W-8BEN filing."
 pubDate: 2026-05-31
 updatedDate: 2026-08-04
 author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
-  - "US Austria tax treaty 2026"
+  - "US Austria tax treaty 2027"
   - "Austrian investor US stocks"
   - "W-8BEN Austria"
   - "US dividends Austria withholding"
@@ -40,13 +40,12 @@ schema:
       answer: "According to PWC's Austria Tax Summary (2026), the treaty is currently under revision negotiations. Changes could affect withholding rates and provisions in future years. Consult a current source or tax advisor before making significant decisions based on the current treaty rates."
     - question: "How does Austria's treaty compare to other major US treaties?"
       answer: "Austria's 15% portfolio dividend rate and 0% interest rate match the US-UK treaty and are more favorable than the US-Australia treaty's 10% interest withholding. It is less favorable than the US-China treaty, which offers a flat 10% dividend rate, but Austria's KESt credit system and Pensionskasse exemption give it structural advantages China's domestic tax treatment does not match. For a similar Central European comparison, the US-Canada treaty and its RRSP provisions take a different approach entirely."
-
 ---
 
 
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Top of article, before content
-     Recommended: Responsive AdSense display unit or broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/))
+     Recommended: Responsive AdSense display unit or broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/))
      Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
 If you live in Austria and invest in US stocks, ETFs, or REITs, the tax treaty between the United States and Austria directly determines how much of your [investment income](/taxes/taxes-us-dividends-foreign-investors/) you actually keep. The treaty sets the maximum withholding rates the US can apply to your income at source - and it is significantly better than the 30% default that applies without a valid [W-8BEN](/taxes/w8ben-form-non-us-investors/) on file.
@@ -80,7 +79,7 @@ The Convention between the United States and the Republic of Austria for the Avo
 
 For individual investors holding less than 10% of a US company's voting stock - which describes virtually every retail investor - the treaty caps US withholding on dividends at **15%**, down from the 30% default.
 
-This applies to dividends from US corporations including dividend-paying stocks and ETFs that hold US equities. The 15% rate is achieved by filing a valid W-8BEN form with your broker. Most major brokers operating in Austria - [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), Trading 212, Lightyear, and others - apply the treaty rate automatically when a W-8BEN is on file. If you haven't opened a US-accessible account yet, see our guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/), or compare platforms in our [best brokers for international investors](/best-brokers/best-brokers-international-investors-2026/) roundup.
+This applies to dividends from US corporations including dividend-paying stocks and ETFs that hold US equities. The 15% rate is achieved by filing a valid W-8BEN form with your broker. Most major brokers operating in Austria - [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), Trading 212, Lightyear, and others - apply the treaty rate automatically when a W-8BEN is on file. If you haven't opened a US-accessible account yet, see our guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/), or compare platforms in our [best brokers for international investors](/best-brokers/best-brokers-international-investors-2027/) roundup.
 
 Without a W-8BEN: 30% withheld. With a valid W-8BEN: 15% withheld. The difference on a €10,000 annual dividend is €1,500 per year - money that is yours under the treaty but that you forfeit without the form. On top of withholding, converting between EUR and USD adds its own cost layer; see our [multi-currency accounts guide](/us-investing/multi-currency-investment-accounts/) for how to minimize it.
 
@@ -151,7 +150,7 @@ The 15% treaty rate applies. REIT ordinary dividends are capped at 15% withholdi
 **Investor holding 10% or more of a REIT:**
 No treaty reduction applies. The full 30% withholding rate applies to REIT dividends.
 
-For retail investors - holding a few hundred or thousand shares of Realty Income or VNQ in a personal account - you are well below 10% ownership and the 15% rate applies. The 10%+ threshold is irrelevant for individual portfolio investors. If you're weighing REITs against ordinary dividend stocks for an Austrian portfolio, see our [REITs vs dividend stocks comparison](/strategies/reits-vs-dividend-stocks/) and our [best high-yield ETFs guide](/strategies/best-high-yield-etfs-2026/).
+For retail investors - holding a few hundred or thousand shares of Realty Income or VNQ in a personal account - you are well below 10% ownership and the 15% rate applies. The 10%+ threshold is irrelevant for individual portfolio investors. If you're weighing REITs against ordinary dividend stocks for an Austrian portfolio, see our [REITs vs dividend stocks comparison](/strategies/reits-vs-dividend-stocks/) and our [best high-yield ETFs guide](/strategies/best-high-yield-etfs-2027/).
 
 **What this means in practice:**
 
@@ -316,7 +315,7 @@ If you invest in US markets through Irish-domiciled UCITS ETFs (e.g., iShares Co
 According to PWC's Austria Tax Summary (2026), the treaty is currently under revision negotiations. Changes could affect withholding rates and provisions in future years. Consult a current source or tax advisor before making significant decisions based on the current treaty rates.
 
 **How does Austria's treaty compare to other major US treaties?**
-Austria's 15% portfolio dividend rate and 0% interest rate match the [US-UK treaty](/taxes/us-uk-tax-treaty-investors/) and are more favorable than the [US-Australia treaty](/taxes/us-australia-tax-treaty-investors/)'s 10% interest withholding. It is less favorable than the [US-China treaty](/taxes/us-china-tax-treaty-investors/), which offers a flat 10% dividend rate, but Austria's KESt credit system and Pensionskasse exemption give it structural advantages China's domestic tax treatment does not match. For a similar Central European comparison, the [US-Canada treaty](/taxes/us-canada-tax-treaty-investors-2026/) and its RRSP provisions take a different approach entirely.
+Austria's 15% portfolio dividend rate and 0% interest rate match the [US-UK treaty](/taxes/us-uk-tax-treaty-investors/) and are more favorable than the [US-Australia treaty](/taxes/us-australia-tax-treaty-investors/)'s 10% interest withholding. It is less favorable than the [US-China treaty](/taxes/us-china-tax-treaty-investors/), which offers a flat 10% dividend rate, but Austria's KESt credit system and Pensionskasse exemption give it structural advantages China's domestic tax treatment does not match. For a similar Central European comparison, the [US-Canada treaty](/taxes/us-canada-tax-treaty-investors-2027/) and its RRSP provisions take a different approach entirely.
 
 ---
 
@@ -346,4 +345,4 @@ For a full side-by-side view across every US treaty country, the [tax map](/reso
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
 - [US-Germany Tax Treaty for Investors](/taxes/us-germany-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

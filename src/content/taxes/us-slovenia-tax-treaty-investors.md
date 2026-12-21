@@ -1,6 +1,6 @@
 ---
 slug: us-slovenia-tax-treaty-investors
-title: "US-Slovenia Tax Treaty for Investors: The 15-Year Staircase (2026)"
+title: "US-Slovenia Tax Treaty for Investors: The 15-Year Staircase (2027)"
 description: "US-Slovenia tax treaty guide for individual investors. The 15% dividend rate, and Slovenia's declining capital gains rate - 25% under 5 years, down to 0% after 15 years of holding the same US stock."
 pubDate: 2026-11-09
 updatedDate: 2026-09-06
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Slovenia: The 15-Year Capital Gains Staircase (2026)"
+  metaTitle: "US-Slovenia: The 15-Year Capital Gains Staircase (2027)"
   metaDescription: "US-Slovenia: a 15% treaty rate on dividends instead of the 30% default. Slovenia's declining capital gains rate - 25% under 5 years, down to 0% after 15."
-  ogTitle: "US-Slovenia Tax Treaty: The 15-Year Capital Gains Staircase (2026)"
+  ogTitle: "US-Slovenia Tax Treaty: The 15-Year Capital Gains Staircase (2027)"
   ogDescription: "US-Slovenia: a 15% treaty rate on dividends instead of the 30% default. Slovenia's declining capital gains rate - 25% under 5 years, down to 0% after 15."
   ogImage: "/images/blog/taxes/us-slovenia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Slovenia Tax Treaty: The 15-Year Capital Gains Staircase (2026)"
+  headline: "US-Slovenia Tax Treaty: The 15-Year Capital Gains Staircase (2027)"
   description: "US-Slovenia: a 15% treaty rate on dividends instead of the 30% default. Slovenia's declining capital gains rate - 25% under 5 years, down to 0% after 15."
   author: "Tzion Sigron"
   datePublished: "2026-11-09"

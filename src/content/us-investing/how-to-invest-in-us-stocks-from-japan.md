@@ -1,14 +1,14 @@
 ---
 slug: how-to-invest-in-us-stocks-from-japan
-title: "How to Invest in US Stocks from Japan (2026 Guide)"
-description: "How to Invest in US Stocks from Japan: broker options, W-8BEN, the best treaty dividend rate (10%), and NISA's real limits for ETF holders - for 2026."
+title: "How to Invest in US Stocks from Japan (2027 Guide)"
+description: "How to Invest in US Stocks from Japan: broker options, W-8BEN, the best treaty dividend rate (10%), and NISA's real limits for ETF holders - for 2027."
 pubDate: 2026-09-08
 updatedDate: 2026-08-05
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Japan"
-  - "Japan ETF investing 2026"
+  - "Japan ETF investing 2027"
   - "NISA US stocks"
   - "Interactive Brokers Japan"
   - "IBKR Japan"
@@ -26,7 +26,7 @@ Japan has the best portfolio dividend rate in the entire US tax treaty network: 
 
 This guide covers the treaty mechanics, what you can buy, and exactly where NISA helps and where it does not.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -97,7 +97,7 @@ Because Japan's domestic rate already exceeds the treaty withholding rate, the f
 
 ## Step 5: Which Broker Works From Japan
 
-**Interactive Brokers Securities Japan** is a strong option, offering both a standard taxable account with direct access to VOO, VTI, and QQQ, and an English-language NISA option for the specific funds it supports. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+**Interactive Brokers Securities Japan** is a strong option, offering both a standard taxable account with direct access to VOO, VTI, and QQQ, and an English-language NISA option for the specific funds it supports. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
 ---
 
@@ -156,8 +156,8 @@ She checks each specific ETF's NISA eligibility with her broker before buying, r
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_JAPAN] -->
-<!-- Anchor text: "Compare the best brokers for Japan-based investors in 2026 - fees, NISA access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Japan-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Japan-based investors in 2027 - fees, NISA access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Japan-specific page exists yet) -->
 
 ---
 

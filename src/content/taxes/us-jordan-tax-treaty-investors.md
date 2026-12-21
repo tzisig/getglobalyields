@@ -1,6 +1,6 @@
 ---
 slug: us-jordan-tax-treaty-investors
-title: "US-Jordan Tax Treaty for Investors: No Treaty, No Domestic Tax Either (2026)"
+title: "US-Jordan Tax Treaty for Investors: No Treaty, No Domestic Tax Either (2027)"
 description: "Jordan investor guide to US stock taxation. No US-Jordan tax treaty exists, so full 30% US dividend withholding applies. Jordan's territorial system generally doesn't tax foreign dividends or capital gains for individuals either."
 pubDate: 2026-09-22
 updatedDate: 2026-08-19
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Jordan: No Treaty, No Domestic Tax Either (2026)"
+  metaTitle: "US-Jordan: No Treaty, No Domestic Tax Either (2027)"
   metaDescription: "No US-Jordan tax treaty exists, so US dividends are withheld at the full 30%. Jordan's territorial system generally doesn't tax foreign dividends or capital."
-  ogTitle: "US-Jordan Tax Treaty: No Treaty, No Domestic Tax Either (2026)"
+  ogTitle: "US-Jordan Tax Treaty: No Treaty, No Domestic Tax Either (2027)"
   ogDescription: "No US-Jordan tax treaty exists, so US dividends are withheld at the full 30%. Jordan's territorial system generally doesn't tax foreign dividends or capital."
   ogImage: "/images/blog/taxes/us-jordan-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Jordan Tax Treaty: No Treaty, No Domestic Tax Either (2026)"
+  headline: "US-Jordan Tax Treaty: No Treaty, No Domestic Tax Either (2027)"
   description: "No US-Jordan tax treaty exists, so US dividends are withheld at the full 30%. Jordan's territorial system generally doesn't tax foreign dividends or capital."
   author: "Tzion Sigron"
   datePublished: "2026-09-22"

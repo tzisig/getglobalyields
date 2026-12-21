@@ -1,6 +1,6 @@
 ---
 slug: us-malaysia-tax-treaty-investors
-title: "US-Malaysia Tax Treaty: There Isn't One - and the FSI Exemption Matters More (2026)"
+title: "US-Malaysia Tax Treaty: There Isn't One - and the FSI Exemption Matters More (2027)"
 description: "There is no US-Malaysia income tax treaty, so US dividends take the full 30%. What actually matters is Malaysia's Foreign-Sourced Income exemption (extended to 2036), which can mean US dividends and capital gains face no Malaysian tax at all when remitted."
 pubDate: 2026-09-06
 updatedDate: 2026-08-11
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Malaysia: No Treaty, and the FSI Exemption (2026)"
+  metaTitle: "US-Malaysia: No Treaty, and the FSI Exemption (2027)"
   metaDescription: "No US-Malaysia treaty exists, so dividends take the full 30%. Malaysia's Foreign-Sourced Income exemption (extended to 2036) is what actually saves you tax."
-  ogTitle: "US-Malaysia Tax Treaty: There Is No Treaty - FSI Exemption Explained (2026)"
+  ogTitle: "US-Malaysia Tax Treaty: There Is No Treaty - FSI Exemption Explained (2027)"
   ogDescription: "No US-Malaysia treaty exists, so dividends take the full 30%. Malaysia's Foreign-Sourced Income exemption (extended to 2036) is what actually saves you tax."
   ogImage: "/images/blog/taxes/us-malaysia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Malaysia Tax Treaty: There Is No Treaty - FSI Exemption Explained (2026)"
+  headline: "US-Malaysia Tax Treaty: There Is No Treaty - FSI Exemption Explained (2027)"
   description: "No US-Malaysia treaty exists, so dividends take the full 30%. Malaysia's Foreign-Sourced Income exemption (extended to 2036) is what actually saves you tax."
   author: "Tzion Sigron"
   datePublished: "2026-09-06"

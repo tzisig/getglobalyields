@@ -1,6 +1,6 @@
 ---
 slug: iron-condors-tqqq-strategy-guide
-title: "Iron Condors on TQQQ: Strategy Guide (2026)"
+title: "Iron Condors on TQQQ: Strategy Guide (2027)"
 description: "Iron condors profit from TQQQ staying in a range - the opposite of most leveraged-ETF bets. The four legs, why TQQQ makes this harder, and the real risk."
 pubDate: 2026-09-29
 updatedDate: 2026-08-06

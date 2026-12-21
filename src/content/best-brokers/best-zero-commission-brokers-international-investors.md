@@ -1,6 +1,6 @@
 ---
 slug: best-zero-commission-brokers-international-investors
-title: "Best Zero-Commission Brokers Abroad (2026)"
+title: "Best Zero-Commission Brokers Abroad (2027)"
 description: "Zero commission rarely means zero cost. XTB, eToro, and IBKR Lite trade free, but FX spreads and thresholds decide the real cost - with worked numbers."
 pubDate: 2026-09-28
 updatedDate: 2026-08-06
@@ -24,7 +24,7 @@ featured: false
 
 ## XTB - Zero Commission Up to a Monthly Threshold
 
-[XTB](/best-brokers/xtb-review-2026/) offers 0% commission on real stocks and ETFs up to €100,000 in monthly trading volume, with automatic interest paid on uninvested cash balances (rates vary by currency). Above the threshold, standard commission rates apply, a detail easy to overlook if you're only reading the headline pricing.
+[XTB](/best-brokers/xtb-review-2027/) offers 0% commission on real stocks and ETFs up to €100,000 in monthly trading volume, with automatic interest paid on uninvested cash balances (rates vary by currency). Above the threshold, standard commission rates apply, a detail easy to overlook if you're only reading the headline pricing.
 
 **The real cost to know about:** a 0.5% FX conversion fee on cross-currency trades. For an investor regularly converting a non-USD, non-EUR currency to buy US stocks, this fee is the actual cost center, not the headline "zero commission" claim - a $2,000 conversion at 0.5% costs $10, a real, recurring cost on every single funding transaction even though the trade itself carries no explicit commission.
 
@@ -109,6 +109,6 @@ Every broker in this comparison genuinely offers $0 explicit commission on at le
 
 ## Related Guides
 
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
-- [Interactive Brokers Review 2026](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
+- [Interactive Brokers Review 2027](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 - [How to Avoid Double Currency Conversion Fees](/currency-banking/avoiding-double-currency-conversion-fees/)

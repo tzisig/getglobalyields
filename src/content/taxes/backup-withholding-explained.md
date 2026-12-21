@@ -1,6 +1,6 @@
 ---
 slug: backup-withholding-explained
-title: "Backup Withholding Explained: 24% and Why It's Worse (2026)"
+title: "Backup Withholding Explained: 24% and Why It's Worse (2027)"
 description: "Backup withholding is a separate, harsher regime from ordinary NRA dividend withholding - and unlike the 30% default, it can apply to the full proceeds of a stock sale, not just dividends. What triggers it and how W-8BEN prevents it entirely."
 pubDate: 2026-09-15
 updatedDate: 2026-08-05
@@ -17,15 +17,15 @@ draft: false
 readingTime: "8 min read"
 featured: false
 seo:
-  metaTitle: "Backup Withholding Explained: 24% and Why It's Worse (2026)"
+  metaTitle: "Backup Withholding Explained: 24% and Why It's Worse (2027)"
   metaDescription: "Backup withholding is a harsher regime than ordinary dividend withholding - it can hit the full proceeds of a stock sale, not just dividends."
-  ogTitle: "Backup Withholding Explained: 24% and Why It's Worse (2026)"
+  ogTitle: "Backup Withholding Explained: 24% and Why It's Worse (2027)"
   ogDescription: "Backup withholding is a harsher regime than ordinary dividend withholding - it can hit the full proceeds of a stock sale, not just dividends."
   ogImage: "/images/blog/taxes/backup-withholding-explained.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Backup Withholding Explained: 24% and Why It's Worse (2026)"
+  headline: "Backup Withholding Explained: 24% and Why It's Worse (2027)"
   description: "Backup withholding is a harsher regime than ordinary dividend withholding - it can hit the full proceeds of a stock sale, not just dividends."
   author: "Tzion Sigron"
   datePublished: "2026-09-15"

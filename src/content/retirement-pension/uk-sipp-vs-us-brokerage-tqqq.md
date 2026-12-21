@@ -103,5 +103,5 @@ A SIPP's UK tax advantages are real and don't require giving up US treaty-rate d
 ## Related Guides
 
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
 - [What Happens to Your US Brokerage Account When You Retire Abroad](/retirement-pension/us-brokerage-account-retiring-abroad/)

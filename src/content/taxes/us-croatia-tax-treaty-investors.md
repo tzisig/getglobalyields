@@ -1,6 +1,6 @@
 ---
 slug: us-croatia-tax-treaty-investors
-title: "US-Croatia Tax Treaty: Signed 2022, Still Not in Force (2026)"
+title: "US-Croatia Tax Treaty: Signed 2022, Still Not in Force (2027)"
 description: "The US and Croatia signed their first-ever income tax treaty in December 2022. Croatia approved ratification on July 30, 2026, but the treaty still isn't in force - the 30% US default still applies. What changes once it is, and IBKR/eToro access."
 pubDate: 2026-09-09
 updatedDate: 2026-08-13
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Croatia Tax Treaty: Signed 2022, Not Yet in Force (2026)"
+  metaTitle: "US-Croatia Tax Treaty: Signed 2022, Not Yet in Force (2027)"
   metaDescription: "The first-ever US-Croatia tax treaty was signed in 2022. Croatia approved ratification July 30, 2026, but it's not yet in force"
-  ogTitle: "US-Croatia Tax Treaty: Signed 2022, Not Yet in Force (2026)"
+  ogTitle: "US-Croatia Tax Treaty: Signed 2022, Not Yet in Force (2027)"
   ogDescription: "The first-ever US-Croatia tax treaty was signed in 2022. Croatia approved ratification July 30, 2026, but it's not yet in force"
   ogImage: "/images/blog/taxes/us-croatia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Croatia Tax Treaty: Signed 2022, Not Yet in Force (2026)"
+  headline: "US-Croatia Tax Treaty: Signed 2022, Not Yet in Force (2027)"
   description: "The first-ever US-Croatia tax treaty was signed in 2022. Croatia approved ratification July 30, 2026, but it's not yet in force"
   author: "Tzion Sigron"
   datePublished: "2026-09-09"

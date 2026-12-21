@@ -17,15 +17,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Options Trading Tax Treatment for Non-US Residents (2026)"
+  metaTitle: "Options Trading Tax Treatment for Non-US Residents (2027)"
   metaDescription: "Options premium income is generally treated as capital gain for non-US investors, not FDAP income subject to withholding."
-  ogTitle: "Options Trading Tax Treatment for Non-US Residents (2026)"
+  ogTitle: "Options Trading Tax Treatment for Non-US Residents (2027)"
   ogDescription: "Options premium income is generally treated as capital gain for non-US investors, not FDAP income subject to withholding."
   ogImage: "/images/blog/taxes/options-trading-tax-treatment-non-us-residents.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Options Trading Tax Treatment for Non-US Residents (2026)"
+  headline: "Options Trading Tax Treatment for Non-US Residents (2027)"
   description: "Options premium income is generally treated as capital gain for non-US investors, not FDAP income subject to withholding."
   author: "Tzion Sigron"
   datePublished: "2026-09-22"

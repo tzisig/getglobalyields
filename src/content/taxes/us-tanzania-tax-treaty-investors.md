@@ -1,6 +1,6 @@
 ---
 slug: us-tanzania-tax-treaty-investors
-title: "US-Tanzania Tax Treaty for Investors: The 30% Capital Gains Rate (2026)"
+title: "US-Tanzania Tax Treaty for Investors: The 30% Capital Gains Rate (2027)"
 description: "Tanzania investor guide to US stock taxation. No US-Tanzania tax treaty exists, so full 30% US dividend withholding applies. Tanzania taxes capital gains as ordinary business income at 30%, with a foreign tax credit capped at the Tanzanian rate."
 pubDate: 2026-09-29
 updatedDate: 2026-08-23
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Tanzania Tax Treaty: The 30% Capital Gains Rate (2026)"
+  metaTitle: "US-Tanzania Tax Treaty: The 30% Capital Gains Rate (2027)"
   metaDescription: "There's no US-Tanzania tax treaty, so full 30% US dividend withholding applies. Tanzania taxes capital gains as ordinary business income at 30%."
-  ogTitle: "US-Tanzania Tax Treaty: The 30% Capital Gains Rate (2026)"
+  ogTitle: "US-Tanzania Tax Treaty: The 30% Capital Gains Rate (2027)"
   ogDescription: "There's no US-Tanzania tax treaty, so full 30% US dividend withholding applies. Tanzania taxes capital gains as ordinary business income at 30%."
   ogImage: "/images/blog/taxes/us-tanzania-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Tanzania Tax Treaty: The 30% Capital Gains Rate (2026)"
+  headline: "US-Tanzania Tax Treaty: The 30% Capital Gains Rate (2027)"
   description: "There's no US-Tanzania tax treaty, so full 30% US dividend withholding applies. Tanzania taxes capital gains as ordinary business income at 30%."
   author: "Tzion Sigron"
   datePublished: "2026-09-29"

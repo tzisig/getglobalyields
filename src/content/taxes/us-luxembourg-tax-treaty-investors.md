@@ -1,6 +1,6 @@
 ---
 slug: us-luxembourg-tax-treaty-investors
-title: "US-Luxembourg Tax Treaty for Investors: The 6-Month Exemption (2026)"
+title: "US-Luxembourg Tax Treaty for Investors: The 6-Month Exemption (2027)"
 description: "US-Luxembourg tax treaty guide for individual investors. The 15% dividend rate, and why holding US stocks past 6 months makes the capital gain fully exempt from Luxembourg tax - versus up to 45.78% if sold within 6 months."
 pubDate: 2026-11-01
 updatedDate: 2026-08-31
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Luxembourg Tax Treaty: The 6-Month Exemption (2026)"
+  metaTitle: "US-Luxembourg Tax Treaty: The 6-Month Exemption (2027)"
   metaDescription: "The US-Luxembourg tax treaty reduces dividend withholding to 15%. Why holding US stocks past 6 months makes the gain fully exempt from Luxembourg tax"
-  ogTitle: "US-Luxembourg Tax Treaty: The 6-Month Exemption (2026)"
+  ogTitle: "US-Luxembourg Tax Treaty: The 6-Month Exemption (2027)"
   ogDescription: "The US-Luxembourg tax treaty reduces dividend withholding to 15%. Why holding US stocks past 6 months makes the gain fully exempt from Luxembourg tax"
   ogImage: "/images/blog/taxes/us-luxembourg-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Luxembourg Tax Treaty: The 6-Month Exemption (2026)"
+  headline: "US-Luxembourg Tax Treaty: The 6-Month Exemption (2027)"
   description: "The US-Luxembourg tax treaty reduces dividend withholding to 15%. Why holding US stocks past 6 months makes the gain fully exempt from Luxembourg tax"
   author: "Tzion Sigron"
   datePublished: "2026-11-01"

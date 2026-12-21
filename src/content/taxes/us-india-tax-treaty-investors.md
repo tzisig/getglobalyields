@@ -1,6 +1,6 @@
 ---
 slug: us-india-tax-treaty-investors
-title: "US-India Tax Treaty for Investors: Resident, NRI, and DTAA Rules (2026)"
+title: "US-India Tax Treaty for Investors: Resident, NRI, and DTAA Rules (2027)"
 description: "US-India tax treaty guide for investors. The 25% dividend withholding rate, why US stocks count as 'unlisted shares' for Indian capital gains, LRS limits for residents, NRI treatment, and Form 67 foreign tax credit filing."
 pubDate: 2026-08-04
 updatedDate: 2026-08-04
@@ -20,15 +20,15 @@ draft: false
 readingTime: "13 min read"
 featured: false
 seo:
-  metaTitle: "US-India Tax Treaty: DTAA for Resident & NRI (2026)"
+  metaTitle: "US-India Tax Treaty: DTAA for Resident & NRI (2027)"
   metaDescription: "How the US-India tax treaty (DTAA) affects Indian residents and NRIs: the 25% dividend rate, LRS limits, and how India taxes US capital gains."
-  ogTitle: "US-India Tax Treaty: DTAA for Resident & NRI (2026)"
+  ogTitle: "US-India Tax Treaty: DTAA for Resident & NRI (2027)"
   ogDescription: "How the US-India tax treaty (DTAA) affects Indian residents and NRIs: the 25% dividend rate, LRS limits, and how India taxes US capital gains."
   ogImage: "/images/blog/taxes/us-india-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-India Tax Treaty: DTAA for Resident & NRI (2026)"
+  headline: "US-India Tax Treaty: DTAA for Resident & NRI (2027)"
   description: "How the US-India tax treaty (DTAA) affects Indian residents and NRIs: the 25% dividend rate, LRS limits, and how India taxes US capital gains."
   author: "Tzion Sigron"
   datePublished: "2026-08-04"
@@ -171,6 +171,6 @@ The DTAA itself is a single, fixed number - 25% on dividends, claimed with a W-8
 
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
-- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/)
+- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/)
 - [US-China Tax Treaty for Investors](/taxes/us-china-tax-treaty-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

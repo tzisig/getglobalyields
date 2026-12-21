@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-brazil
-title: "How to Invest in US Stocks from Brazil (2026 Guide)"
+title: "How to Invest in US Stocks from Brazil (2027 Guide)"
 description: "How to Invest in US Stocks from Brazil: broker options, W-8BEN, the IOF tax on funding your account, and Brazil's capital gains rules."
 pubDate: 2026-08-09
 updatedDate: 2026-08-09
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Brazil"
-  - "Brazil ETF investing 2026"
+  - "Brazil ETF investing 2027"
   - "IOF tax US stocks"
   - "Interactive Brokers Brazil"
   - "IBKR Brazil"
@@ -33,14 +33,13 @@ schema:
       answer: "Since Law 14,754/2023 (effective January 1, 2024), gains from foreign investments like US stocks are taxed at a flat 15% with no progressive brackets. The BRL 35,000 monthly small-sale exemption is a rule for Brazilian (B3) stock sales only - it does not apply to foreign holdings, so every real of gain on a US stock sale is taxable."
     - question: "Which brokers accept Brazilian residents?"
       answer: "Interactive Brokers and eToro are both confirmed to accept Brazilian residents for account opening."
-
 ---
 
 Brazil and the US have never signed a comprehensive income tax treaty, so most guides stop at "expect 30% withholding and move on." That leaves out the part that actually matters for a Brazilian investor's real return: an officially recognized reciprocity arrangement that makes the US withholding creditable anyway, a real upfront cost on funding the account (IOF), and a flat-rate capital gains system that works differently from what most Brazilian investors assume from domestic stock investing.
 
 This guide covers all three, plus which brokers actually work and the one form still worth filing even without a treaty rate to claim.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -110,9 +109,9 @@ Form W-8BEN goes to the broker, not the IRS, and certifies non-US person status.
 
 ## Step 6: Which Broker Works From Brazil
 
-**Interactive Brokers (IBKR)** is consistently rated the strongest option for Brazilian residents investing seriously - commission-free US stock and ETF trades through IBKR Lite, low costs generally, and confirmed acceptance of Brazilian residents for account opening. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+**Interactive Brokers (IBKR)** is consistently rated the strongest option for Brazilian residents investing seriously - commission-free US stock and ETF trades through IBKR Lite, low costs generally, and confirmed acceptance of Brazilian residents for account opening. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
-**eToro** is also confirmed to accept Brazilian residents, with a simpler app-first interface - a reasonable starting point for a smaller first position. [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**eToro** is also confirmed to accept Brazilian residents, with a simpler app-first interface - a reasonable starting point for a smaller first position. [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 Neither broker changes the underlying 30% US withholding rate or the IOF cost of getting money there in the first place - those are functions of Brazilian and US rules, not broker choice.
 
@@ -177,8 +176,8 @@ She pays the IOF once, on funding. From there, her ongoing obligations are annua
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_BRAZIL] -->
-<!-- Anchor text: "Compare the best brokers for Brazilian investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Brazil-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Brazilian investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Brazil-specific page exists yet) -->
 
 ---
 

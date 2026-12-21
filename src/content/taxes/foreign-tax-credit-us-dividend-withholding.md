@@ -1,6 +1,6 @@
 ---
 slug: foreign-tax-credit-us-dividend-withholding
-title: "How the Foreign Tax Credit Works for US Withholding (2026)"
+title: "How the Foreign Tax Credit Works for US Withholding (2027)"
 description: "Nearly every country guide on this site mentions a foreign tax credit for US withholding. Here's the actual mechanism behind that sentence - how it's calculated, why it's capped, and when it doesn't fully offset what you paid the IRS."
 pubDate: 2026-09-16
 updatedDate: 2026-08-05
@@ -17,15 +17,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "How the Foreign Tax Credit Works for US Withholding (2026)"
+  metaTitle: "How the Foreign Tax Credit Works for US Withholding (2027)"
   metaDescription: "The mechanism behind the foreign tax credit for US dividend withholding - how it's calculated, why it's capped, and when it doesn't fully offset what you."
-  ogTitle: "How the Foreign Tax Credit Works for US Withholding (2026)"
+  ogTitle: "How the Foreign Tax Credit Works for US Withholding (2027)"
   ogDescription: "The mechanism behind the foreign tax credit for US dividend withholding - how it's calculated, why it's capped, and when it doesn't fully offset what you."
   ogImage: "/images/blog/taxes/foreign-tax-credit-us-dividend-withholding.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "How the Foreign Tax Credit Works for US Withholding (2026)"
+  headline: "How the Foreign Tax Credit Works for US Withholding (2027)"
   description: "The mechanism behind the foreign tax credit for US dividend withholding - how it's calculated, why it's capped, and when it doesn't fully offset what you."
   author: "Tzion Sigron"
   datePublished: "2026-09-16"

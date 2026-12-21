@@ -1,13 +1,13 @@
 ---
 slug: us-czech-republic-tax-treaty-investors
-title: "US-Czech Republic Tax Treaty for Investors: The 3-Year Exemption (2026)"
+title: "US-Czech Republic Tax Treaty for Investors: The 3-Year Exemption (2027)"
 description: "US-Czech Republic tax treaty guide for individual investors. Withholding rates on dividends, the 3-year capital gains exemption (unlimited from 2026), W-8BEN filing, and how Czech tax law interacts with US rules explained."
 pubDate: 2026-06-16
 updatedDate: 2026-08-04
 author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
-  - "US Czech Republic tax treaty 2026"
+  - "US Czech Republic tax treaty 2027"
   - "Czech investor US stocks"
   - "W-8BEN Czech Republic"
   - "Czech capital gains exemption 3 years"
@@ -22,15 +22,15 @@ draft: false
 readingTime: "14 min read"
 featured: true
 seo:
-  metaTitle: "US-Czech Republic Tax Treaty for Investors (2026)"
+  metaTitle: "US-Czech Republic Tax Treaty for Investors (2027)"
   metaDescription: "How the US-Czech Republic tax treaty affects Czech residents investing in US markets. The 15% dividend rate, W-8BEN, and the 3-year capital gains exemption."
-  ogTitle: "US-Czech Republic Tax Treaty for Investors (2026)"
+  ogTitle: "US-Czech Republic Tax Treaty for Investors (2027)"
   ogDescription: "How the US-Czech Republic tax treaty affects Czech residents investing in US markets. The 15% dividend rate, W-8BEN, and the 3-year capital gains exemption."
   ogImage: "/images/blog/taxes/us-czech-republic-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Czech Republic Tax Treaty for Investors (2026)"
+  headline: "US-Czech Republic Tax Treaty for Investors (2027)"
   description: "How the US-Czech Republic tax treaty affects Czech residents investing in US markets. The 15% dividend rate, W-8BEN, and the 3-year capital gains exemption."
   author: "Tzion Sigron"
   datePublished: "2026-06-16"
@@ -41,7 +41,7 @@ schema:
 
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Top of article, before content
-     Recommended: Responsive AdSense display unit or broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/))
+     Recommended: Responsive AdSense display unit or broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/))
      Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
 Of every country covered in this treaty series, the Czech Republic is the one where the treaty itself is the smaller story. The US-Czech treaty delivers a standard 15% dividend rate - nothing unusual by European standards. What sets the Czech Republic apart is domestic law sitting on top of it: hold a security for three years, and as of January 1, 2026, the gain is exempt from Czech tax with **no cap on the amount**. The CZK 40 million annual ceiling that limited this exemption in 2025 has been abolished for securities.
@@ -161,7 +161,7 @@ The CZK 1,762,812 threshold equals 36 times the 2026 average monthly wage figure
 
 Claiming the 15% treaty rate requires Form [W-8BEN](/taxes/w8ben-form-non-us-investors/), filed with the broker or custodian - not the IRS.
 
-For Czech residents opening an account with [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), W-8BEN is collected at account opening, with Czech tax residency confirmed in the "Contract Benefits Qualifications" section during the application. If a broker hasn't been chosen yet, the [broker finder](/resources/broker-finder/) tool and the guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/) cover the setup process.
+For Czech residents opening an account with [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), W-8BEN is collected at account opening, with Czech tax residency confirmed in the "Contract Benefits Qualifications" section during the application. If a broker hasn't been chosen yet, the [broker finder](/resources/broker-finder/) tool and the guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/) cover the setup process.
 
 **Verification:** check dividend statements. A 15% deduction confirms the treaty rate is active; 30% means the form is missing or has lapsed.
 
@@ -233,7 +233,7 @@ Each item below folds in the mistake it's meant to prevent - these are the error
 
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Before conclusion
-     Recommended: Broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), Saxo) or responsive AdSense unit
+     Recommended: Broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), Saxo) or responsive AdSense unit
      Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
 ---

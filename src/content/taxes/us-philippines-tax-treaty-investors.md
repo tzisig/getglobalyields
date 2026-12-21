@@ -1,6 +1,6 @@
 ---
 slug: us-philippines-tax-treaty-investors
-title: "US-Philippines Tax Treaty: Resident and OFW Rules for Investors (2026)"
+title: "US-Philippines Tax Treaty: Resident and OFW Rules for Investors (2027)"
 description: "US-Philippines tax treaty guide for investors. The 25% dividend withholding rate, why OFWs (non-resident citizens) generally owe no Philippine tax on US investment income at all, W-8BEN filing, and Interactive Brokers/eToro access."
 pubDate: 2026-09-09
 updatedDate: 2026-08-13
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Philippines Treaty: Resident vs OFW Rules (2026)"
+  metaTitle: "US-Philippines Treaty: Resident vs OFW Rules (2027)"
   metaDescription: "How the US-Philippines tax treaty affects resident and OFW investors differently. The 25% dividend rate, why OFWs generally owe no Philippine tax on US."
-  ogTitle: "US-Philippines Tax Treaty Guide: Resident vs OFW Rules (2026)"
+  ogTitle: "US-Philippines Tax Treaty Guide: Resident vs OFW Rules (2027)"
   ogDescription: "How the US-Philippines tax treaty affects resident and OFW investors differently. The 25% dividend rate, why OFWs generally owe no Philippine tax on US."
   ogImage: "/images/blog/taxes/us-philippines-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Philippines Tax Treaty Guide: Resident vs OFW Rules (2026)"
+  headline: "US-Philippines Tax Treaty Guide: Resident vs OFW Rules (2027)"
   description: "How the US-Philippines tax treaty affects resident and OFW investors differently. The 25% dividend rate, why OFWs generally owe no Philippine tax on US."
   author: "Tzion Sigron"
   datePublished: "2026-09-09"
@@ -135,4 +135,4 @@ The treaty rate - 25% on dividends, claimed with W-8BEN - is the same for every 
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-India Tax Treaty for Investors](/taxes/us-india-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

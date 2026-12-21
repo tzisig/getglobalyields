@@ -1,6 +1,6 @@
 ---
 slug: pfic-rules-international-investors
-title: "Passive Foreign Investment Company (PFIC) Rules 2026"
+title: "Passive Foreign Investment Company (PFIC) Rules 2027"
 description: "PFIC rules can trigger punishing US taxes on foreign mutual funds and ETFs. Learn what qualifies as a PFIC and how to avoid the tax trap."
 pubDate: 2026-04-01
 updatedDate: 2026-08-04
@@ -18,9 +18,9 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "Passive Foreign Investment Company (PFIC) Rules 2026"
+  metaTitle: "Passive Foreign Investment Company (PFIC) Rules 2027"
   metaDescription: "Passive foreign investment company rules trigger punishing US taxes on foreign mutual funds and ETFs. Learn what qualifies as a PFIC and how to avoid the trap."
-  ogTitle: "Passive Foreign Investment Company (PFIC) Rules 2026"
+  ogTitle: "Passive Foreign Investment Company (PFIC) Rules 2027"
   ogDescription: "Passive foreign investment company rules trigger punishing US taxes on foreign mutual funds and ETFs. Learn what qualifies as a PFIC and how to avoid the trap."
   ogImage: "/images/blog/taxes/pfic-rules-international-investors.webp"
   twitterCard: "summary_large_image"
@@ -37,7 +37,7 @@ schema:
     - question: "Is there a minimum holding before PFIC rules apply?"
       answer: "The PFIC classification itself has no minimum - even a $1 position in a qualifying fund is technically a PFIC. Form 8621's Part I reporting has a narrow exception below $25,000 ($50,000 joint) in total PFIC stock value, but it doesn't apply if you received a distribution or sold during the year, so most investors end up filing regardless. The penalties for not filing when required can exceed the value of a small holding."
   type: "article"
-  headline: "PFIC Rules Explained for International Investors (2026)"
+  headline: "PFIC Rules Explained for International Investors (2027)"
   description: "What is a PFIC and why does it matter? Learn the passive foreign investment company rules, tax implications, and how to avoid costly IRS penalties."
   author: "Tzion Sigron"
   datePublished: "2026-04-01"
@@ -117,11 +117,11 @@ The honest answer: mostly people who didn't know the rules existed. Here are the
 
 ### Israeli Investors
 
-Israelis who hold Keren Hishtalmut funds, [Israeli](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/) mutual funds (kranot ne'emanut), or local ETFs are almost certainly holding PFICs if they're US persons - meaning US citizens, green card holders, or certain long-term residents. Israel's investment vehicles are foreign corporations that invest passively. They qualify as PFICs almost automatically.
+Israelis who hold Keren Hishtalmut funds, [Israeli](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/) mutual funds (kranot ne'emanut), or local ETFs are almost certainly holding PFICs if they're US persons - meaning US citizens, green card holders, or certain long-term residents. Israel's investment vehicles are foreign corporations that invest passively. They qualify as PFICs almost automatically.
 
 ### Canadian Investors
 
-Canadian mutual funds and [Canadian](/taxes/us-canada-tax-treaty-investors-2026/) ETFs are PFICs for US persons living in Canada or with US tax obligations. This catches a lot of people - especially dual citizens who thought their TFSA or RRSP accounts were protected. (Spoiler: some of them aren't, depending on treaty elections.)
+Canadian mutual funds and [Canadian](/taxes/us-canada-tax-treaty-investors-2027/) ETFs are PFICs for US persons living in Canada or with US tax obligations. This catches a lot of people - especially dual citizens who thought their TFSA or RRSP accounts were protected. (Spoiler: some of them aren't, depending on treaty elections.)
 
 ### Australian Investors
 
@@ -139,7 +139,7 @@ The simplest way to avoid PFIC problems is to invest in US-listed funds instead 
 
 ### 1. Use US-Listed ETFs Through IBKR
 
-[Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) accepts investors from 200+ countries and gives international clients access to the same US-listed ETFs available to American investors. Buying VTI, VOO, or QQQ through IBKR instead of a local equivalent eliminates the PFIC issue entirely. These are US-domiciled funds - not foreign corporations - so the PFIC rules don't apply. For a full comparison of brokers that support international investors, see the [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/) guide.
+[Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) accepts investors from 200+ countries and gives international clients access to the same US-listed ETFs available to American investors. Buying VTI, VOO, or QQQ through IBKR instead of a local equivalent eliminates the PFIC issue entirely. These are US-domiciled funds - not foreign corporations - so the PFIC rules don't apply. For a full comparison of brokers that support international investors, see the [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/) guide.
 
 ### 2. Avoid Foreign Mutual Funds and ETFs
 
@@ -226,7 +226,7 @@ If you are reviewing your fund holdings or considering switching to US-listed al
 
 PFIC rules exist specifically to discourage US persons from investing in foreign passive vehicles. The tax treatment is punitive by design.
 
-The cleanest solution for most international investors: open an account with a broker that accepts non-US clients (Interactive Brokers is the standard choice), and invest in US-listed ETFs instead of local alternatives. For a comparison of the top options, see our [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/) guide and use the [Broker Fee Calculator](/resources/broker-calculator/) to compare real costs.
+The cleanest solution for most international investors: open an account with a broker that accepts non-US clients (Interactive Brokers is the standard choice), and invest in US-listed ETFs instead of local alternatives. For a comparison of the top options, see our [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/) guide and use the [Broker Fee Calculator](/resources/broker-calculator/) to compare real costs.
 
 If you already hold PFICs, get professional advice before exiting - the right sequence matters. And file Form 8621 for every year you held them, going back to the first year of ownership.
 
@@ -238,9 +238,9 @@ If you already hold PFICs, get professional advice before exiting - the right se
 
 ## Related Guides
 
-- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/)
-- [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2026/)
+- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/)
+- [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2027/)
 - [US-Australia Tax Treaty for Investors](/taxes/us-australia-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

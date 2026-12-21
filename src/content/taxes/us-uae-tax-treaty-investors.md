@@ -1,6 +1,6 @@
 ---
 slug: us-uae-tax-treaty-investors
-title: "Interactive Brokers UAE: US Stock Tax Guide for Dubai & UAE Residents (2026)"
+title: "Interactive Brokers UAE: US Stock Tax Guide for Dubai & UAE Residents (2027)"
 description: "US-UAE has no tax treaty; dividends are withheld at 30% with no relief. But the UAE has no personal income, capital gains, or dividend tax of its own - here's the full picture, plus how Interactive Brokers and eToro handle UAE residents."
 pubDate: 2026-09-17
 updatedDate: 2026-08-17
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers UAE: US Stock Tax Guide (2026)"
+  metaTitle: "Interactive Brokers UAE: US Stock Tax Guide (2027)"
   metaDescription: "US-UAE: no tax treaty, so the full 30% dividend withholding applies. But the UAE has no personal income or capital gains tax."
-  ogTitle: "Interactive Brokers UAE: US Stock Tax Guide for Dubai Residents (2026)"
+  ogTitle: "Interactive Brokers UAE: US Stock Tax Guide for Dubai Residents (2027)"
   ogDescription: "US-UAE: no tax treaty, so the full 30% dividend withholding applies. But the UAE has no personal income or capital gains tax."
   ogImage: "/images/blog/taxes/us-uae-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers UAE: US Stock Tax Guide for Dubai Residents (2026)"
+  headline: "Interactive Brokers UAE: US Stock Tax Guide for Dubai Residents (2027)"
   description: "US-UAE: no tax treaty, so the full 30% dividend withholding applies. But the UAE has no personal income or capital gains tax."
   author: "Tzion Sigron"
   datePublished: "2026-09-17"
@@ -115,6 +115,6 @@ The lack of a US-UAE tax treaty caps out at a fixed, real cost: 30% withholding 
 
 - [Interactive Brokers Singapore: US Stock Tax Guide](/taxes/us-singapore-tax-treaty-investors/)
 - [Investing in US Stocks from Uganda](/taxes/us-uganda-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)

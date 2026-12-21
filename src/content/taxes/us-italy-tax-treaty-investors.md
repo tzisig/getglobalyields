@@ -1,6 +1,6 @@
 ---
 slug: us-italy-tax-treaty-investors
-title: "US-Italy Tax Treaty for Investors: IVAFE and Quadro RW Explained (2026)"
+title: "US-Italy Tax Treaty for Investors: IVAFE and Quadro RW Explained (2027)"
 description: "US-Italy tax treaty guide for individual investors. The 15% dividend rate, Italy's flat 26% imposta sostitutiva on dividends and capital gains, the IVAFE wealth tax on foreign accounts, and Quadro RW reporting that applies to securities from the first euro with no de minimis."
 pubDate: 2026-10-06
 updatedDate: 2026-08-25
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Italy Tax Treaty: IVAFE and Quadro RW Explained (2026)"
+  metaTitle: "US-Italy Tax Treaty: IVAFE and Quadro RW Explained (2027)"
   metaDescription: "How the US-Italy tax treaty caps dividend withholding at 15%. Italy's 26% flat tax on dividends and gains, the IVAFE wealth tax, and Quadro RW reporting."
-  ogTitle: "US-Italy Tax Treaty: IVAFE and Quadro RW Explained (2026)"
+  ogTitle: "US-Italy Tax Treaty: IVAFE and Quadro RW Explained (2027)"
   ogDescription: "How the US-Italy tax treaty caps dividend withholding at 15%. Italy's 26% flat tax on dividends and gains, the IVAFE wealth tax, and Quadro RW reporting."
   ogImage: "/images/blog/taxes/us-italy-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Italy Tax Treaty: IVAFE and Quadro RW Explained (2026)"
+  headline: "US-Italy Tax Treaty: IVAFE and Quadro RW Explained (2027)"
   description: "How the US-Italy tax treaty caps dividend withholding at 15%. Italy's 26% flat tax on dividends and gains, the IVAFE wealth tax, and Quadro RW reporting."
   author: "Tzion Sigron"
   datePublished: "2026-10-06"

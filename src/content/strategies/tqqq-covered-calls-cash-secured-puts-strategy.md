@@ -35,7 +35,6 @@ schema:
       answer: "Roll a covered call when: the position can be rolled for a net credit, and the new strike is genuinely above where you expect TQQQ to trade by the new expiration. Accept assignment when: rolling requires a net debit, or the position has moved so far ITM that extending it is chasing a losing battle. For cash-secured puts: accept assignment and transition to covered calls rather than rolling down for a net debit in most cases. The clean transition to Phase 2 of the Wheel is usually more efficient than paying to delay the inevitable."
     - question: "How are TQQQ options premiums taxed outside the US?"
       answer: "It varies significantly. In Germany, premium income is taxed at 26.375% (Abgeltungsteuer) with no partial exemption - systematic monthly programs may be reclassified as trading income at higher rates. In the UK, premiums fall under CGT at 18-24% above the annual exemption, but HMRC may reclassify frequent activity as trading income. In Australia, options premium is generally assessable income at marginal rates, not capital gain. In Canada, systematic options programs are typically treated as business income at full marginal rates. Confirm the classification with a qualified tax advisor in your jurisdiction before starting - the difference between capital gains and income treatment can be 10-20 percentage points of effective tax rate."
-
 ---
 
 
@@ -388,7 +387,7 @@ The strategy worked. Not because he picked perfect strikes. Because he understoo
 
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Before conclusion
-     Recommended: Broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), [Saxo](/best-brokers/saxo-bank-review-2026/)) or responsive AdSense unit
+     Recommended: Broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), [Saxo](/best-brokers/saxo-bank-review-2027/)) or responsive AdSense unit
      Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
 ---
@@ -401,8 +400,8 @@ The strategy worked. Not because he picked perfect strikes. Because he understoo
 
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Broker CTA section
-     Anchor text: "Looking for a broker with strong options tools? See our picks for the best options brokers in 2026."
-     Link to: /best-brokers/best-options-brokers-international-traders-2026/
+     Anchor text: "Looking for a broker with strong options tools? See our picks for the best options brokers in 2027."
+     Link to: /best-brokers/best-options-brokers-international-traders-2027/
      Replace this comment block with your affiliate banner HTML -->
 
 ---

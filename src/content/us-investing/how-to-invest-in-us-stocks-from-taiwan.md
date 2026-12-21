@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-taiwan
-title: "How to Invest in US Stocks from Taiwan (2026 Guide)"
+title: "How to Invest in US Stocks from Taiwan (2027 Guide)"
 description: "How to Invest in US Stocks from Taiwan: why there's no tax treaty (a diplomatic-recognition issue), the pending H.R. 33 bill, and the 30% withholding reality."
 pubDate: 2026-09-15
 updatedDate: 2026-08-05
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Taiwan"
-  - "Taiwan ETF investing 2026"
+  - "Taiwan ETF investing 2027"
   - "H.R. 33 Taiwan"
   - "Interactive Brokers Taiwan"
   - "IBKR Taiwan"
@@ -27,7 +27,7 @@ Taiwan is the largest US trading partner with no income tax treaty - not because
 
 This guide covers that reality, the pending legislation that would change it, and what you can buy in the meantime.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -79,7 +79,7 @@ Without treaty-like relief in force, dividends from US stocks are withheld at th
 
 ## Step 4: Picking the Platform From Taiwan
 
-Taiwanese residents are eligible at both **Interactive Brokers (IBKR)** and **eToro**. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+Taiwanese residents are eligible at both **Interactive Brokers (IBKR)** and **eToro**. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 ---
 
@@ -136,8 +136,8 @@ He bookmarks the status of H.R. 33 and plans to revisit his withholding expectat
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_TAIWAN] -->
-<!-- Anchor text: "Compare the best brokers for Taiwanese investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Taiwan-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Taiwanese investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Taiwan-specific page exists yet) -->
 
 ---
 

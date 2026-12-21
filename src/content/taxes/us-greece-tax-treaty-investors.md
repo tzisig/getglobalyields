@@ -1,6 +1,6 @@
 ---
 slug: us-greece-tax-treaty-investors
-title: "US-Greece Tax Treaty for Investors: A 1950 Treaty's Limits (2026)"
+title: "US-Greece Tax Treaty for Investors: A 1950 Treaty's Limits (2027)"
 description: "The US-Greece tax treaty dates to 1950 and lacks the standard dividend-reduction provisions of modern US treaties. Sources genuinely disagree on the exact individual withholding rate - here's what's confirmed and what to verify directly."
 pubDate: 2026-09-03
 updatedDate: 2026-08-11
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Greece Tax Treaty: A 1950 Treaty's Real Limits (2026)"
+  metaTitle: "US-Greece Tax Treaty: A 1950 Treaty's Real Limits (2027)"
   metaDescription: "The US-Greece tax treaty dates to 1950 and lacks standard modern dividend provisions. What's confirmed, what sources disagree on, and how to verify your."
-  ogTitle: "US-Greece Tax Treaty: A 1950 Treaty's Real Limits (2026)"
+  ogTitle: "US-Greece Tax Treaty: A 1950 Treaty's Real Limits (2027)"
   ogDescription: "The US-Greece tax treaty dates to 1950 and lacks standard modern dividend provisions. What's confirmed, what sources disagree on, and how to verify your."
   ogImage: "/images/blog/taxes/us-greece-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Greece Tax Treaty: A 1950 Treaty's Real Limits (2026)"
+  headline: "US-Greece Tax Treaty: A 1950 Treaty's Real Limits (2027)"
   description: "The US-Greece tax treaty dates to 1950 and lacks standard modern dividend provisions. What's confirmed, what sources disagree on, and how to verify your."
   author: "Tzion Sigron"
   datePublished: "2026-09-03"
@@ -52,13 +52,6 @@ The US-Greece income tax treaty was signed in Athens on **February 20, 1950** - 
 **Where sources conflict:** some tax reference sources describe the treaty as providing no dividend withholding reduction at all, meaning the standard 30% US non-treaty default would apply regardless of the treaty's existence. Others describe a 25% cap for individual/portfolio recipients, with a lower 15% rate available only for a corporate recipient controlling at least 50% of the paying company's voting power - a threshold structured differently, and pitched at a different ownership level, than the 10% thresholds common elsewhere. A third description characterizes the dividends article as narrowly focused on exempting Greek corporations from US tax rather than setting a general reduced individual rate at all.
 
 **What this means practically:** this guide cannot tell you with confidence whether to expect 30%, 25%, or something else on your dividend statement based on published secondary sources alone - they don't agree. **The single most reliable way to know your actual rate is to check your broker's dividend statement directly** after filing W-8BEN and citing the treaty, and if the number looks unclear or inconsistent with what you expected, ask your broker's tax documentation team or a cross-border tax advisor to confirm which provision of the 1950 treaty they're applying and why.
-
----
-
-<!-- ADSENSE / AFFILIATE PLACEHOLDER
-     Position: Mid-article, after treaty ambiguity section
-     Recommended: Contextual AdSense unit or broker comparison affiliate
-     Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
 ---
 
@@ -87,13 +80,6 @@ Interactive Brokers and eToro both serve Greek clients. Eligibility by country s
 
 ---
 
-<!-- ADSENSE / AFFILIATE PLACEHOLDER
-     Position: Before conclusion
-     Recommended: Broker affiliate banner or responsive AdSense unit
-     Replace this comment block with your AdSense tag or affiliate banner HTML -->
-
----
-
 ## The Greece Position, Condensed
 
 Greece's tax relationship with the US is unusual among the countries in this series: the treaty is real but is 75 years old, unmodernized, and structured in a way that leaves genuine disagreement among current secondary sources about the exact dividend rate an individual investor should expect. Rather than repeat an unverified number with false confidence, the practical approach is to file W-8BEN, check the actual rate on your dividend statement, and follow up with your broker or a tax advisor if it doesn't match a rate you can independently confirm from the treaty text itself.
@@ -109,5 +95,7 @@ Greece's tax relationship with the US is unusual among the countries in this ser
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
+
 - [US-Italy Tax Treaty for Investors](/taxes/us-italy-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

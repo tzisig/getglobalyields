@@ -1,6 +1,6 @@
 ---
 slug: us-peru-tax-treaty-investors
-title: "US-Peru Tax Treaty for Investors: No Treaty, Progressive Rates (2026)"
+title: "US-Peru Tax Treaty for Investors: No Treaty, Progressive Rates (2027)"
 description: "Peru investor guide to US stock taxation. US dividends are withheld at the full 30% - no US-Peru tax treaty reduces it. Peru taxes foreign dividends and capital gains as ordinary income at progressive rates up to 30%."
 pubDate: 2026-11-04
 updatedDate: 2026-09-01
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Peru: No Treaty, Progressive Rates to 30% (2026)"
+  metaTitle: "US-Peru: No Treaty, Progressive Rates to 30% (2027)"
   metaDescription: "There's no US-Peru tax treaty, so full 30% US dividend withholding applies. Peru taxes foreign dividends and capital gains as ordinary income at progressive."
-  ogTitle: "US-Peru Tax Treaty: No Treaty, Progressive Rates to 30% (2026)"
+  ogTitle: "US-Peru Tax Treaty: No Treaty, Progressive Rates to 30% (2027)"
   ogDescription: "There's no US-Peru tax treaty, so full 30% US dividend withholding applies. Peru taxes foreign dividends and capital gains as ordinary income at progressive."
   ogImage: "/images/blog/taxes/us-peru-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Peru Tax Treaty: No Treaty, Progressive Rates to 30% (2026)"
+  headline: "US-Peru Tax Treaty: No Treaty, Progressive Rates to 30% (2027)"
   description: "There's no US-Peru tax treaty, so full 30% US dividend withholding applies. Peru taxes foreign dividends and capital gains as ordinary income at progressive."
   author: "Tzion Sigron"
   datePublished: "2026-11-04"

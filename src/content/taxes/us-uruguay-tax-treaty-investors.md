@@ -1,6 +1,6 @@
 ---
 slug: us-uruguay-tax-treaty-investors
-title: "US-Uruguay Tax Treaty for Investors: The 2026 Capital Gains Change (2026)"
+title: "US-Uruguay Tax Treaty for Investors: The 2026 Capital Gains Change (2027)"
 description: "Uruguay investor guide to US stock taxation. No US-Uruguay tax treaty exists, so full 30% US dividend withholding applies. A 2026 reform newly brings foreign capital gains from selling US stocks into Uruguay's 12% IRPF for the first time."
 pubDate: 2026-11-04
 updatedDate: 2026-09-02
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Uruguay Tax Treaty: The 2026 Capital Gains Change (2026)"
+  metaTitle: "US-Uruguay Tax Treaty: The 2026 Capital Gains Change (2027)"
   metaDescription: "US-Uruguay: no tax treaty, so the full 30% dividend withholding applies. A 2026 reform newly brings foreign capital gains from US stocks into Uruguay's 12%."
-  ogTitle: "US-Uruguay Tax Treaty: The 2026 Capital Gains Change (2026)"
+  ogTitle: "US-Uruguay Tax Treaty: The 2026 Capital Gains Change (2027)"
   ogDescription: "US-Uruguay: no tax treaty, so the full 30% dividend withholding applies. A 2026 reform newly brings foreign capital gains from US stocks into Uruguay's 12%."
   ogImage: "/images/blog/taxes/us-uruguay-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Uruguay Tax Treaty: The 2026 Capital Gains Change (2026)"
+  headline: "US-Uruguay Tax Treaty: The 2026 Capital Gains Change (2027)"
   description: "US-Uruguay: no tax treaty, so the full 30% dividend withholding applies. A 2026 reform newly brings foreign capital gains from US stocks into Uruguay's 12%."
   author: "Tzion Sigron"
   datePublished: "2026-11-04"

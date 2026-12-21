@@ -1,6 +1,6 @@
 ---
 slug: us-estonia-tax-treaty-investors
-title: "US-Estonia Tax Treaty for Investors: The Investment Account Trap (2026)"
+title: "US-Estonia Tax Treaty for Investors: The Investment Account Trap (2027)"
 description: "US-Estonia tax treaty guide for individual investors. The 15% dividend rate, and why the popular investeerimiskonto tax-deferral account may not credit US withholding at withdrawal - a real double-taxation risk on US stocks specifically."
 pubDate: 2026-08-04
 updatedDate: 2026-08-04
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Estonia Tax Treaty: The Investment Account Trap (2026)"
+  metaTitle: "US-Estonia Tax Treaty: The Investment Account Trap (2027)"
   metaDescription: "The US-Estonia tax treaty caps dividend withholding at 15%. Why the investeerimiskonto tax-deferral account may not credit that withholding at withdrawal."
-  ogTitle: "US-Estonia Tax Treaty: The Investment Account Trap (2026)"
+  ogTitle: "US-Estonia Tax Treaty: The Investment Account Trap (2027)"
   ogDescription: "The US-Estonia tax treaty caps dividend withholding at 15%. Why the investeerimiskonto tax-deferral account may not credit that withholding at withdrawal."
   ogImage: "/images/blog/taxes/us-estonia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Estonia Tax Treaty: The Investment Account Trap (2026)"
+  headline: "US-Estonia Tax Treaty: The Investment Account Trap (2027)"
   description: "The US-Estonia tax treaty caps dividend withholding at 15%. Why the investeerimiskonto tax-deferral account may not credit that withholding at withdrawal."
   author: "Tzion Sigron"
   datePublished: "2026-08-04"

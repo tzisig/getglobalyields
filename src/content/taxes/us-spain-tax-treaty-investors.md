@@ -1,6 +1,6 @@
 ---
 slug: us-spain-tax-treaty-investors
-title: "US-Spain Tax Treaty for Investors: Modelo 720 Explained (2026)"
+title: "US-Spain Tax Treaty for Investors: Modelo 720 Explained (2027)"
 description: "US-Spain tax treaty guide for individual investors. The 15% dividend rate under the 2019 Protocol, why a US brokerage account over EUR 50,000 requires filing Modelo 720, and Spain's progressive savings income tax scale."
 pubDate: 2026-11-09
 updatedDate: 2026-09-07
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Spain Tax Treaty: Modelo 720 and US Stocks (2026)"
+  metaTitle: "US-Spain Tax Treaty: Modelo 720 and US Stocks (2027)"
   metaDescription: "A US-Spain tax treaty caps dividend withholding at 15%. Why a US brokerage account over EUR 50,000 requires filing Modelo 720, and Spain's savings income tax."
-  ogTitle: "US-Spain Tax Treaty: Modelo 720 Explained for US Stocks (2026)"
+  ogTitle: "US-Spain Tax Treaty: Modelo 720 Explained for US Stocks (2027)"
   ogDescription: "A US-Spain tax treaty caps dividend withholding at 15%. Why a US brokerage account over EUR 50,000 requires filing Modelo 720, and Spain's savings income tax."
   ogImage: "/images/blog/taxes/us-spain-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Spain Tax Treaty: Modelo 720 Explained for US Stocks (2026)"
+  headline: "US-Spain Tax Treaty: Modelo 720 Explained for US Stocks (2027)"
   description: "A US-Spain tax treaty caps dividend withholding at 15%. Why a US brokerage account over EUR 50,000 requires filing Modelo 720, and Spain's savings income tax."
   author: "Tzion Sigron"
   datePublished: "2026-11-09"

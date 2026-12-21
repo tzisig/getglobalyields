@@ -1,6 +1,6 @@
 ---
 slug: us-japan-tax-treaty-investors
-title: "US-Japan Tax Treaty for Investors: The Network's Best 10% Rate (2026)"
+title: "US-Japan Tax Treaty for Investors: The Network's Best 10% Rate (2027)"
 description: "US-Japan tax treaty guide for individual investors. The best portfolio dividend rate in the US treaty network (10%), the 0% interest rate, NISA's tax-free treatment and its US-ETF access limits, and W-8BEN filing."
 pubDate: 2026-08-11
 updatedDate: 2026-08-11
@@ -19,15 +19,15 @@ draft: false
 readingTime: "12 min read"
 featured: false
 seo:
-  metaTitle: "US-Japan Tax Treaty Guide: 10% Dividend Rate (2026)"
+  metaTitle: "US-Japan Tax Treaty Guide: 10% Dividend Rate (2027)"
   metaDescription: "The US-Japan tax treaty delivers the best portfolio dividend rate in the network: 10%. NISA's tax-free treatment, its US-ETF limits, and W-8BEN filing."
-  ogTitle: "US-Japan Tax Treaty Guide: 10% Dividend Rate (2026)"
+  ogTitle: "US-Japan Tax Treaty Guide: 10% Dividend Rate (2027)"
   ogDescription: "The US-Japan tax treaty delivers the best portfolio dividend rate in the network: 10%. NISA's tax-free treatment, its US-ETF limits, and W-8BEN filing."
   ogImage: "/images/blog/taxes/us-japan-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Japan Tax Treaty Guide: 10% Dividend Rate (2026)"
+  headline: "US-Japan Tax Treaty Guide: 10% Dividend Rate (2027)"
   description: "The US-Japan tax treaty delivers the best portfolio dividend rate in the network: 10%. NISA's tax-free treatment, its US-ETF limits, and W-8BEN filing."
   author: "Tzion Sigron"
   datePublished: "2026-08-11"

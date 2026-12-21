@@ -1,6 +1,6 @@
 ---
 slug: us-ecuador-tax-treaty-investors
-title: "US-Ecuador Tax Treaty for Investors: Zero Currency Conversion (2026)"
+title: "US-Ecuador Tax Treaty for Investors: Zero Currency Conversion (2027)"
 description: "Ecuador investor guide to US stock taxation. No US-Ecuador tax treaty exists, so full 30% US dividend withholding applies. Ecuador's full dollarization since 2000 means no currency conversion at all when funding a US brokerage account."
 pubDate: 2026-09-27
 updatedDate: 2026-08-23
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Ecuador Tax Treaty: Zero Currency Conversion (2026)"
+  metaTitle: "US-Ecuador Tax Treaty: Zero Currency Conversion (2027)"
   metaDescription: "There's no US-Ecuador tax treaty, so full 30% US dividend withholding applies. Ecuador's full dollarization since 2000 means no currency conversion needed."
-  ogTitle: "US-Ecuador Tax Treaty: Zero Currency Conversion (2026)"
+  ogTitle: "US-Ecuador Tax Treaty: Zero Currency Conversion (2027)"
   ogDescription: "There's no US-Ecuador tax treaty, so full 30% US dividend withholding applies. Ecuador's full dollarization since 2000 means no currency conversion needed."
   ogImage: "/images/blog/taxes/us-ecuador-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Ecuador Tax Treaty: Zero Currency Conversion (2026)"
+  headline: "US-Ecuador Tax Treaty: Zero Currency Conversion (2027)"
   description: "There's no US-Ecuador tax treaty, so full 30% US dividend withholding applies. Ecuador's full dollarization since 2000 means no currency conversion needed."
   author: "Tzion Sigron"
   datePublished: "2026-09-27"

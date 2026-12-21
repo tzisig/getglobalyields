@@ -1,21 +1,21 @@
 ---
-slug: inflation-proof-investments-2026
-title: "Inflation-Proof Investing Strategy: What Works 2026"
-description: "Inflation-proof investing 2026: which assets actually protect non-US investors - gold, TIPS, real estate, dividend growers, and commodities, data-driven."
+slug: inflation-proof-investments-2027
+title: "Inflation-Proof Investing Strategy: What Works 2027"
+description: "Inflation-proof investing 2027: which assets actually protect non-US investors - gold, TIPS, real estate, dividend growers, and commodities, data-driven."
 pubDate: 2026-05-26
 updatedDate: 2026-05-26
 author: "Tzion Sigron"
 categories: ["Strategies"]
 tags:
   - "Inflation-Proof Investments"
-  - "TIPS 2026"
-  - "I bonds 2026"
+  - "TIPS 2027"
+  - "I bonds 2027"
   - "gold inflation hedge"
   - "commodities inflation"
   - "inflation hedge portfolio"
   - "real assets investing"
   - "infrastructure stocks inflation"
-heroImage: "/images/blog/strategies/inflation-proof-investments-2026.webp"
+heroImage: "/images/blog/strategies/inflation-proof-investments-2027.webp"
 heroImageWidth: 840
 heroImageHeight: 560
 draft: false
@@ -113,7 +113,7 @@ These real yields are considerably lower than the 1.65% available on UK index-li
 
 **Two structural points to understand before investing.** First, Germany stopped issuing new inflation-linked bonds in November 2023 and will not reopen existing series. The four current issues will trade until maturity, but the market will not grow, and secondary market liquidity is already thin. Second, the 10-year Bund nominal yield reached approximately 3.05–3.20% in May 2026 - its highest level since 2011 - implying market-priced eurozone inflation expectations of roughly 2.3–2.5% at the 10-year horizon, above the ECB's 2% target.
 
-**Access for non-US investors:** Direct bond purchase through [IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) or [Saxo](/best-brokers/saxo-bank-review-2026/) is the cleanest route for large allocations. For smaller allocations or broader eurozone inflation-linked exposure, Amundi Euro Government Inflation-Linked Bond UCITS ETF (LYQ7, LU1650491282, accumulating) and its distributing share class (LU1650491795) both trade on Xetra and are confirmed active as of May 2026. These funds hold a basket of eurozone inflation-linked sovereigns, not just German Bunds.
+**Access for non-US investors:** Direct bond purchase through [IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) or [Saxo](/best-brokers/saxo-bank-review-2027/) is the cleanest route for large allocations. For smaller allocations or broader eurozone inflation-linked exposure, Amundi Euro Government Inflation-Linked Bond UCITS ETF (LYQ7, LU1650491282, accumulating) and its distributing share class (LU1650491795) both trade on Xetra and are confirmed active as of May 2026. These funds hold a basket of eurozone inflation-linked sovereigns, not just German Bunds.
 
 *Sources: Deutsche Finanzagentur annual report 2024; ECB/Bank of Greece Inflation Monitor (Feb 10, 2026); Trading Economics (May 26, 2026).*
 

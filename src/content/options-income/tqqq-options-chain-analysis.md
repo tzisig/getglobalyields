@@ -42,7 +42,7 @@ This guide is about that gap - what every number in TQQQ's options chain actuall
 
 Before looking at any specific Greek, one structural fact shapes everything: TQQQ resets its leverage daily.
 
-Every trading day, ProShares rebalances TQQQ to maintain 3x exposure to the Nasdaq-100's daily return. That rebalancing creates [volatility decay](/strategies/risk-management-leveraged-etf-investors-2026/) (also called beta slippage) - the gradual erosion of value in choppy markets that occurs independent of the Nasdaq-100's direction. On a day when the Nasdaq falls 5% and rises 5.26% the next, the index is flat. TQQQ is not. The daily reset means TQQQ ends slightly below where it started.
+Every trading day, ProShares rebalances TQQQ to maintain 3x exposure to the Nasdaq-100's daily return. That rebalancing creates [volatility decay](/strategies/risk-management-leveraged-etf-investors-2027/) (also called beta slippage) - the gradual erosion of value in choppy markets that occurs independent of the Nasdaq-100's direction. On a day when the Nasdaq falls 5% and rises 5.26% the next, the index is flat. TQQQ is not. The daily reset means TQQQ ends slightly below where it started.
 
 This matters for options analysis because:
 
@@ -203,7 +203,7 @@ Reading TQQQ's chain correctly means understanding that every number - IV, delta
 
 For free, daily data: **Barchart.com** gives you a volatility and Greeks table by expiration without an account. **Market Chameleon** goes deeper - IV history, IV percentile by strike, and historical IV comparisons that let you see how today's pricing compares to the same strike 6 months ago.
 
-For more analytical depth: **ApexVol** covers IV rank, GEX levels, and a full volatility lab. The free tier is limited but useful for orientation; the paid tier is worth it if you're trading TQQQ options with any regularity. If you're already an [IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) client, Trader Workstation has term structure visualization and Greeks analytics built in - no additional subscription needed.
+For more analytical depth: **ApexVol** covers IV rank, GEX levels, and a full volatility lab. The free tier is limited but useful for orientation; the paid tier is worth it if you're trading TQQQ options with any regularity. If you're already an [IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) client, Trader Workstation has term structure visualization and Greeks analytics built in - no additional subscription needed.
 
 For historical backtesting of TQQQ options performance under different IV regimes, ORATS and OptionMetrics have the most complete datasets. Both are institutional-grade subscriptions - worth it for systematic traders, overkill for most retail accounts.
 

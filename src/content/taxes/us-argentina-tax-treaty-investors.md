@@ -1,6 +1,6 @@
 ---
 slug: us-argentina-tax-treaty-investors
-title: "Investing in US Stocks from Argentina: No Treaty, Currency Matters (2026)"
+title: "Investing in US Stocks from Argentina: No Treaty, Currency Matters (2027)"
 description: "Without a US-Argentina tax treaty, dividend withholding stays at the full 30%. How Argentina taxes capital gains on foreign-currency securities at 15%, and Interactive Brokers/eToro access for Argentine residents."
 pubDate: 2026-08-05
 updatedDate: 2026-08-05
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers Argentina: US Stock Tax Guide (2026)"
+  metaTitle: "Interactive Brokers Argentina: US Stock Tax Guide (2027)"
   metaDescription: "No US-Argentina tax treaty means 30% dividend withholding, no reduction. How Argentina taxes foreign-currency capital gains at 15%, plus IBKR/eToro access."
-  ogTitle: "Interactive Brokers Argentina: US Stock Tax Guide (2026)"
+  ogTitle: "Interactive Brokers Argentina: US Stock Tax Guide (2027)"
   ogDescription: "No US-Argentina tax treaty means 30% dividend withholding, no reduction. How Argentina taxes foreign-currency capital gains at 15%, plus IBKR/eToro access."
   ogImage: "/images/blog/taxes/us-argentina-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers Argentina: US Stock Tax Guide (2026)"
+  headline: "Interactive Brokers Argentina: US Stock Tax Guide (2027)"
   description: "No US-Argentina tax treaty means 30% dividend withholding, no reduction. How Argentina taxes foreign-currency capital gains at 15%, plus IBKR/eToro access."
   author: "Tzion Sigron"
   datePublished: "2026-08-05"
@@ -134,5 +134,5 @@ No treaty means the 30% US withholding on dividends is fixed - there's no form t
 - [Investing in US Stocks from Brazil](/taxes/us-brazil-tax-treaty-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - US-Mexico Tax Treaty for Investors
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)

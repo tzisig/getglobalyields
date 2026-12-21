@@ -1,6 +1,6 @@
 ---
 slug: us-qatar-tax-treaty-investors
-title: "US-Qatar Tax Treaty for Investors: The Territorial Tax Question (2026)"
+title: "US-Qatar Tax Treaty for Investors: The Territorial Tax Question (2027)"
 description: "Qatar investor guide to US stock taxation. No US-Qatar tax treaty exists, so full 30% US dividend withholding applies. Qatar's territorial tax system generally exempts a personal investor's foreign capital gains and interest, though dividend treatment needs confirming."
 pubDate: 2026-09-08
 updatedDate: 2026-08-12
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Qatar Tax Treaty: The Territorial Tax Question (2026)"
+  metaTitle: "US-Qatar Tax Treaty: The Territorial Tax Question (2027)"
   metaDescription: "No US-Qatar tax treaty exists, so US dividends are withheld at the full 30%. Qatar's territorial system generally exempts a personal investor's foreign."
-  ogTitle: "US-Qatar Tax Treaty: The Territorial Tax Question (2026)"
+  ogTitle: "US-Qatar Tax Treaty: The Territorial Tax Question (2027)"
   ogDescription: "No US-Qatar tax treaty exists, so US dividends are withheld at the full 30%. Qatar's territorial system generally exempts a personal investor's foreign."
   ogImage: "/images/blog/taxes/us-qatar-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Qatar Tax Treaty: The Territorial Tax Question (2026)"
+  headline: "US-Qatar Tax Treaty: The Territorial Tax Question (2027)"
   description: "No US-Qatar tax treaty exists, so US dividends are withheld at the full 30%. Qatar's territorial system generally exempts a personal investor's foreign."
   author: "Tzion Sigron"
   datePublished: "2026-09-08"

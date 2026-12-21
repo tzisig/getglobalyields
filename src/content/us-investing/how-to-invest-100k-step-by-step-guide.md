@@ -1,19 +1,19 @@
 ---
 slug: how-to-invest-100k-step-by-step-guide
 title: "Learn to Invest $100K: Step-by-Step Allocation Guide"
-description: "Learn how to invest $100k as a non-US investor in 2026. Asset allocation frameworks, broker selection, tax-efficient structures, and common mistakes to avoid."
+description: "Learn how to invest $100k as a non-US investor in 2027. Asset allocation frameworks, broker selection, tax-efficient structures, and common mistakes to avoid."
 pubDate: 2026-05-20
 updatedDate: 2026-05-20
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "how to invest 100k"
-  - "100k investment guide 2026"
+  - "100k investment guide 2027"
   - "portfolio allocation"
   - "index fund portfolio"
   - "tax advantaged accounts"
-  - "401k 2026 limits"
-  - "roth ira 2026"
+  - "401k 2027 limits"
+  - "roth ira 2027"
   - "three fund portfolio"
   - "VWCE"
   - "international investor portfolio"
@@ -37,7 +37,6 @@ schema:
       answer: "Most fee-only fiduciary advisors work with clients at this level. If your situation is straightforward, a one-time financial plan (typically $1,500-$3,000) may serve you better than an ongoing advisory relationship. Ongoing fees of 1% annually on $100,000 amount to $1,000 per year, every year, compounding against your returns. Know what you are paying for."
     - question: "How is this different for someone close to retirement?"
       answer: "Significantly different. Sequence of returns risk - the danger that a major decline in the years just before or after retirement permanently impairs your portfolio - changes the calculus on allocation. If you are within five to seven years of stopping work, you should be shifting meaningfully toward bonds and cash to protect what you have built, not chasing higher equity returns. The accumulation math and the distribution math are not the same problem."
-
 ---
 
 Most guides on this topic are written for one type of person: an American in their 30s with a 401(k) and a Vanguard account. If that is you, there is plenty of useful information here. But a large share of people with $100,000 to invest are not that person. They live in London, Singapore, Toronto, Dubai, or São Paulo. They do not have access to a 401(k). Their tax rules are different. Their broker options are different. And most guides leave them with a framework that simply does not apply.
@@ -167,7 +166,7 @@ VWCE is the single most widely held ETF among European retail investors doing pa
 
 IWDA covers only developed markets. If you want emerging market exposure separately - which gives you control over the allocation - pair IWDA with EIMI. For most investors, VWCE is cleaner.
 
-**Broker matters here.** Most local brokers in smaller markets do not provide access to these ETFs or charge fees that undermine the cost advantage. [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) (IBKR) is the most widely used platform among serious international retail investors - global market access, strong regulatory standing, and competitive costs at this portfolio size. Saxo Bank is worth considering for investors who want a more full-service experience and are comfortable with slightly higher fees. [See our full comparison of the best brokers for international investors →]
+**Broker matters here.** Most local brokers in smaller markets do not provide access to these ETFs or charge fees that undermine the cost advantage. [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) (IBKR) is the most widely used platform among serious international retail investors - global market access, strong regulatory standing, and competitive costs at this portfolio size. Saxo Bank is worth considering for investors who want a more full-service experience and are comfortable with slightly higher fees. [See our full comparison of the best brokers for international investors →]
 
 ---
 
@@ -256,8 +255,8 @@ That is what investing $100,000 well actually looks like.
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE] -->
-<!-- Anchor text: "Ready to invest? See our picks for the best brokers for international investors in 2026." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ -->
+<!-- Anchor text: "Ready to invest? See our picks for the best brokers for international investors in 2027." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ -->
 
 ---
 

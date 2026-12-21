@@ -1,6 +1,6 @@
 ---
 slug: us-lithuania-tax-treaty-investors
-title: "US-Lithuania Tax Treaty for Investors: No Holding-Period Relief (2026)"
+title: "US-Lithuania Tax Treaty for Investors: No Holding-Period Relief (2027)"
 description: "US-Lithuania tax treaty guide for individual investors. The 15% dividend rate, how the 2026 progressive rates up to 32% hit short-held US stock gains, and the five-year rule that keeps long-held shares at a flat 15%."
 pubDate: 2026-10-28
 updatedDate: 2026-08-30
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Lithuania Tax Treaty: No Holding-Period Relief (2026)"
+  metaTitle: "US-Lithuania Tax Treaty: No Holding-Period Relief (2027)"
   metaDescription: "The treaty rate on US dividends for Lithuania residents is 15%. Gains on US stocks held under five years can reach 32%; hold five years and it stays 15%."
-  ogTitle: "US-Lithuania Tax Treaty: No Holding-Period Relief (2026)"
+  ogTitle: "US-Lithuania Tax Treaty: No Holding-Period Relief (2027)"
   ogDescription: "The treaty rate on US dividends for Lithuania residents is 15%. Gains on US stocks held under five years can reach 32%; hold five years and it stays 15%."
   ogImage: "/images/blog/taxes/us-lithuania-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Lithuania Tax Treaty: No Holding-Period Relief (2026)"
+  headline: "US-Lithuania Tax Treaty: No Holding-Period Relief (2027)"
   description: "The treaty rate on US dividends for Lithuania residents is 15%. Gains on US stocks held under five years can reach 32%; hold five years and it stays 15%."
   author: "Tzion Sigron"
   datePublished: "2026-10-28"

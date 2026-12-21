@@ -24,7 +24,7 @@ Every country-specific guide on this site's [taxes category](/taxes/) covers inc
 
 ## The Countries With US Estate Tax Treaties
 
-As of 2026 the US maintains standalone estate (and in some cases gift) tax treaties with a short list of countries: **Australia, Austria, Denmark, Finland, France, Germany, Greece, Ireland, Italy, Japan, the Netherlands, Norway, South Africa, Switzerland, and the United Kingdom.**
+As of 2027 the US maintains standalone estate (and in some cases gift) tax treaties with a short list of countries: **Australia, Austria, Denmark, Finland, France, Germany, Greece, Ireland, Italy, Japan, the Netherlands, Norway, South Africa, Switzerland, and the United Kingdom.**
 
 **Two entries commonly listed here do not belong, and getting them wrong is expensive:**
 

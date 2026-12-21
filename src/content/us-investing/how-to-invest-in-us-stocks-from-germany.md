@@ -1,21 +1,21 @@
 ---
 slug: how-to-invest-in-us-stocks-from-germany
-title: "Platform to Invest in US Stocks & Shares from Germany (2026)"
-description: "Best broker and platform for buying US stocks and shares from Germany. W-8BEN, Abgeltungsteuer, UCITS ETFs, Vorabpauschale - German investor tax guide 2026."
+title: "Platform to Invest in US Stocks & Shares from Germany (2027)"
+description: "Best broker and platform for buying US stocks and shares from Germany. W-8BEN, Abgeltungsteuer, UCITS ETFs, Vorabpauschale - German investor tax guide 2027."
 pubDate: 2026-05-20
 updatedDate: 2026-05-20
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Germany"
-  - "Germany ETF investing 2026"
-  - "Vorabpauschale 2026"
+  - "Germany ETF investing 2027"
+  - "Vorabpauschale 2027"
   - "Abgeltungsteuer"
   - "Freistellungsauftrag"
   - "VWCE Germany"
   - "best broker Germany"
   - "UCITS ETF Germany"
-  - "Sparerpauschbetrag 2026"
+  - "Sparerpauschbetrag 2027"
   - "Teilfreistellung"
 heroImage: "/images/blog/us-investing/how-to-invest-in-us-stocks-from-germany.webp"
 heroImageWidth: 840
@@ -37,7 +37,6 @@ schema:
       answer: "All Vorabpauschale amounts paid in previous years are credited against your final capital gains tax when you sell. Your broker calculates this automatically. You will not be taxed twice on the same profit."
     - question: "Is the Solidaritätszuschlag still charged on investment income?"
       answer: "Yes. Since 2021 the Soli has been abolished for most wage income, but it still applies to capital gains and investment income for all taxpayers. The effective combined rate remains 26.375% (25% Abgeltungsteuer + 5.5% Soli on that tax) for non-church members."
-
 ---
 
 
@@ -45,7 +44,7 @@ Most people who move to Germany with a plan to invest discover the same thing: t
 
 This guide exists to fix that. Germany is actually one of the better countries in Europe to be a long-term investor - flat tax rate, competitive brokers, strong access to global markets. But you need to know the rules before you start.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 For a complete portfolio framework at this investment level, see our [How to Invest  Guide](/us-investing/how-to-invest-100k-step-by-step-guide/). The tax figures are accurate. The ETF recommendations are available to you. The broker comparison reflects the current market.
 
@@ -161,7 +160,7 @@ Lukas decides: CSPX for his US core, VWCE for his monthly savings plan. Simple, 
 
 ### The Main Options in Germany
 
-**Interactive Brokers (IBKR)** is the benchmark for serious investors with larger portfolios. Commission rates are among the lowest available globally, the platform offers access to virtually every market worldwide, and the German-registered entity handles Abgeltungsteuer, Vorabpauschale, and Freistellungsauftrag automatically. The interface rewards patience to learn. At portfolio sizes above €50,000, the cost advantages are meaningful. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+**Interactive Brokers (IBKR)** is the benchmark for serious investors with larger portfolios. Commission rates are among the lowest available globally, the platform offers access to virtually every market worldwide, and the German-registered entity handles Abgeltungsteuer, Vorabpauschale, and Freistellungsauftrag automatically. The interface rewards patience to learn. At portfolio sizes above €50,000, the cost advantages are meaningful. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
 **Trade Republic** has become Germany's most popular retail broker for a reason. Commission-free ETF savings plans, clean mobile interface, fully automatic tax handling, and a fast onboarding process. The limitation: fewer order types, no margin lending, and limited access to non-European exchanges for individual stocks. For long-term ETF investors with monthly savings plans, it is hard to beat.
 

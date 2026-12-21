@@ -1,6 +1,6 @@
 ---
 slug: us-ireland-tax-treaty-investors
-title: "US-Ireland Tax Treaty for Investors: Exit Tax vs CGT Explained (2026)"
+title: "US-Ireland Tax Treaty for Investors: Exit Tax vs CGT Explained (2027)"
 description: "US-Ireland tax treaty guide for individual investors. The 15% dividend rate, why direct US stocks and US-listed ETFs can avoid Ireland's 38% exit tax and 8-year deemed disposal rule that applies to Irish/EU funds, and Interactive Brokers access."
 pubDate: 2026-09-28
 updatedDate: 2026-08-23
@@ -19,15 +19,15 @@ draft: false
 readingTime: "11 min read"
 featured: false
 seo:
-  metaTitle: "US-Ireland Tax Treaty: Exit Tax vs CGT for US Stocks (2026)"
+  metaTitle: "US-Ireland Tax Treaty: Exit Tax vs CGT for US Stocks (2027)"
   metaDescription: "The US-Ireland tax treaty reduces dividend withholding to 15%. Why direct US stocks and US-listed ETFs can avoid Ireland's 38% exit tax and 8-year deemed."
-  ogTitle: "US-Ireland Tax Treaty: Exit Tax vs CGT for US Stocks (2026)"
+  ogTitle: "US-Ireland Tax Treaty: Exit Tax vs CGT for US Stocks (2027)"
   ogDescription: "The US-Ireland tax treaty reduces dividend withholding to 15%. Why direct US stocks and US-listed ETFs can avoid Ireland's 38% exit tax and 8-year deemed."
   ogImage: "/images/blog/taxes/us-ireland-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Ireland Tax Treaty: Exit Tax vs CGT for US Stocks (2026)"
+  headline: "US-Ireland Tax Treaty: Exit Tax vs CGT for US Stocks (2027)"
   description: "The US-Ireland tax treaty reduces dividend withholding to 15%. Why direct US stocks and US-listed ETFs can avoid Ireland's 38% exit tax and 8-year deemed."
   author: "Tzion Sigron"
   datePublished: "2026-09-28"

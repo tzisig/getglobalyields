@@ -1,6 +1,6 @@
 ---
 slug: us-south-korea-tax-treaty-investors
-title: "US-South Korea Tax Treaty for Investors: The 22% Overseas Stock Tax (2026)"
+title: "US-South Korea Tax Treaty for Investors: The 22% Overseas Stock Tax (2027)"
 description: "US-South Korea tax treaty guide for individual investors. The 15% dividend rate, Korea's 22% flat capital gains tax on overseas stocks above a KRW 2.5 million exemption, the 2026 repatriation incentive, and Interactive Brokers/eToro access."
 pubDate: 2026-09-21
 updatedDate: 2026-08-18
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-South Korea: The 22% Overseas Stock Tax (2026)"
+  metaTitle: "US-South Korea: The 22% Overseas Stock Tax (2027)"
   metaDescription: "Under the US-South Korea tax treaty, dividends are withheld at 15% rather than 30%. Korea's 22% flat capital gains tax on overseas stocks, the KRW 2.5M."
-  ogTitle: "US-South Korea Tax Treaty: 22% Overseas Stock Tax Explained (2026)"
+  ogTitle: "US-South Korea Tax Treaty: 22% Overseas Stock Tax Explained (2027)"
   ogDescription: "Under the US-South Korea tax treaty, dividends are withheld at 15% rather than 30%. Korea's 22% flat capital gains tax on overseas stocks, the KRW 2.5M."
   ogImage: "/images/blog/taxes/us-south-korea-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-South Korea Tax Treaty: 22% Overseas Stock Tax Explained (2026)"
+  headline: "US-South Korea Tax Treaty: 22% Overseas Stock Tax Explained (2027)"
   description: "Under the US-South Korea tax treaty, dividends are withheld at 15% rather than 30%. Korea's 22% flat capital gains tax on overseas stocks, the KRW 2.5M."
   author: "Tzion Sigron"
   datePublished: "2026-09-21"

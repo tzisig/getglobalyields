@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>בריף פרויקט</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=Assistant:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --paper: #f2f0e8;
+    --paper-raised: #fbfaf6;
+    --ink: #1c2128;
+    --ink-soft: #363c46;
+    --muted: #6b7280;
+    --line: rgba(28, 33, 40, 0.14);
+    --line-strong: rgba(28, 33, 40, 0.28);
+    --accent: #a8642a;
+    --accent-ink: #6b3f19;
+    --accent-2: #46606f;
+    --accent-2-soft: #dde6e9;
+    --accent-soft: #f0dfc9;
+    --field-bg: #ffffff;
+    --shadow: 0 1px 2px rgba(28, 33, 40, 0.06);
+    --radius: 3px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #15181d;
+      --paper-raised: #1b1f25;
+      --ink: #e9e6dd;
+      --ink-soft: #c7c3b8;
+      --muted: #8b9199;
+      --line: rgba(233, 230, 221, 0.14);
+      --line-strong: rgba(233, 230, 221, 0.26);
+      --accent: #d69a5c;
+      --accent-ink: #f0c896;
+      --accent-2: #8fb2c2;
+      --accent-2-soft: #202a2e;
+      --accent-soft: #2c2216;
+      --field-bg: #1e2228;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper: #15181d;
+    --paper-raised: #1b1f25;
+    --ink: #e9e6dd;
+    --ink-soft: #c7c3b8;
+    --muted: #8b9199;
+    --line: rgba(233, 230, 221, 0.14);
+    --line-strong: rgba(233, 230, 221, 0.26);
+    --accent: #d69a5c;
+    --accent-ink: #f0c896;
+    --accent-2: #8fb2c2;
+    --accent-2-soft: #202a2e;
+    --accent-soft: #2c2216;
+    --field-bg: #1e2228;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    direction: rtl;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Assistant', 'IBM Plex Sans Hebrew', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection { background: var(--accent-soft); color: var(--accent-ink); }
+
+  a { color: var(--accent-ink); }
+
+  .doc {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 28px 120px;
+  }
+
+  /* ---------- Cover ---------- */
+  .cover {
+    padding: 64px 0 40px;
+    border-bottom: 1px solid var(--line-strong);
+    margin-bottom: 12px;
+  }
+
+  .cover-mark {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 28px;
+    direction: ltr;
+    text-align: right;
+  }
+
+  .cover-mark span { direction: rtl; }
+
+  .cover h1 {
+    font-family: 'IBM Plex Sans Hebrew', sans-serif;
+    font-weight: 700;
+    font-size: clamp(34px, 5vw, 48px);
+    line-height: 1.15;
+    margin: 0 0 14px;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+
+  .cover p.lede {
+    font-size: 17px;
+    color: var(--ink-soft);
+    max-width: 60ch;
+    margin: 0 0 28px;
+  }
+
+  .cover-meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+  }
+
+  .cover-meta .field { margin: 0; }
+  .cover-meta label { font-size: 11px; }
+
+  /* ---------- Table of contents / nav ---------- */
+  .toc {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 20px 0 32px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 8px;
+  }
+
+  .toc a {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    text-decoration: none;
+    color: var(--ink-soft);
+    background: var(--paper-raised);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 6px 11px;
+    transition: border-color .15s ease, color .15s ease;
+  }
+
+  .toc a:hover { border-color: var(--accent); color: var(--accent-ink); }
+
+  .toc a.landing-link { border-color: var(--accent-2); color: var(--accent-2); }
+
+  /* ---------- Part header ---------- */
+  .part {
+    padding-top: 56px;
+  }
+
+  .part-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 6px;
+  }
+
+  .part-tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    border: 1px solid currentColor;
+    border-radius: var(--radius);
+    padding: 3px 8px;
+    direction: ltr;
+  }
+
+  .part.landing .part-tag { color: var(--accent-2); }
+
+  .part-header h2 {
+    font-family: 'IBM Plex Sans Hebrew', sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  .part-intro {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 62ch;
+    margin: 10px 0 36px;
+  }
+
+  /* ---------- Section ---------- */
+  .section {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 24px;
+    padding: 32px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .section:first-of-type { border-top: none; }
+
+  .section-code {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    padding-top: 4px;
+    position: relative;
+    direction: ltr;
+    text-align: left;
+  }
+
+  .section-code::after {
+    content: "";
+    position: absolute;
+    top: 22px;
+    right: 50%;
+    width: 1px;
+    height: calc(100% - 10px);
+    background: var(--line);
+  }
+
+  .section-body h3 {
+    font-family: 'IBM Plex Sans Hebrew', sans-serif;
+    font-weight: 600;
+    font-size: 19px;
+    margin: 0 0 4px;
+  }
+
+  .section-note {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0 0 20px;
+    max-width: 58ch;
+  }
+
+  /* ---------- Fields ---------- */
+  .field-grid {
+    display: grid;
+    gap: 18px;
+  }
+
+  .field-grid.cols-2 { grid-template-columns: 1fr 1fr; }
+
+  @media (max-width: 620px) {
+    .field-grid.cols-2 { grid-template-columns: 1fr; }
+    .section { grid-template-columns: 40px 1fr; gap: 14px; }
+    .cover-meta { grid-template-columns: 1fr; }
+  }
+
+  .field { margin-bottom: 2px; }
+
+  .field label {
+    display: block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    color: var(--ink-soft);
+    margin-bottom: 7px;
+  }
+
+  .field label .req {
+    color: var(--accent);
+    margin-inline-start: 3px;
+  }
+
+  .field label .hint {
+    display: block;
+    font-family: 'Assistant', sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: normal;
+    margin-top: 3px;
+    font-weight: 400;
+  }
+
+  input[type="text"], textarea {
+    width: 100%;
+    background: var(--field-bg);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    color: var(--ink);
+    font-family: 'Assistant', sans-serif;
+    font-size: 15px;
+    padding: 10px 12px;
+    box-shadow: var(--shadow);
+  }
+
+  input[type="text"]:focus, textarea:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+
+  textarea { resize: vertical; min-height: 44px; line-height: 1.55; }
+
+  .check-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px 20px;
+  }
+
+  @media (max-width: 620px) { .check-grid { grid-template-columns: 1fr; } }
+
+  .check {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 15px;
+    color: var(--ink-soft);
+  }
+
+  .check input[type="checkbox"] {
+    margin-top: 4px;
+    width: 16px;
+    height: 16px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .part.landing .field:focus-within label,
+  .part.landing input:focus,
+  .part.landing textarea:focus { outline-color: var(--accent-2); }
+
+  .part.landing .check input[type="checkbox"] { accent-color: var(--accent-2); }
+
+  /* ---------- Footer ---------- */
+  .doc-footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line-strong);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.03em;
+  }
+
+  a.top-link { color: var(--muted); text-decoration: none; }
+  a.top-link:hover { color: var(--accent-ink); }
+
+  @media print {
+    body { background: #fff; color: #000; }
+    .toc, .doc-footer a.top-link { display: none; }
+    .section { break-inside: avoid; }
+    input, textarea { box-shadow: none; border-color: #999; }
+  }
+</style>
+</head>
+<body>
+
+<div class="doc">
+
+  <div class="cover">
+    <div class="cover-mark">
+      <span>מסמך איפיון · גרסה 01</span>
+      <span style="direction:ltr">BRIEF&nbsp;/&nbsp;WEB&nbsp;+&nbsp;LP</span>
+    </div>
+    <h1>בריף פרויקט</h1>
+    <p class="lede">שאלון איפיון מלא — למילוי לפני תחילת עבודה על אתר אינטרנט ו/או דף נחיתה. ככל שהתשובות מפורטות יותר, כך הבנייה תהיה מהירה ומדויקת יותר וללא צורך בשאלות המשך.</p>
+    <div class="cover-meta">
+      <div class="field">
+        <label>שם הלקוח / העסק</label>
+        <input type="text">
+      </div>
+      <div class="field">
+        <label>תאריך המילוי</label>
+        <input type="text">
+      </div>
+      <div class="field">
+        <label>איש קשר למילוי שאלות</label>
+        <input type="text">
+      </div>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <a href="#site">→ חלק א׳ · אתר מלא</a>
+    <a href="#a1">א.01 פרטי לקוח</a>
+    <a href="#a2">א.02 מטרת האתר</a>
+    <a href="#a3">א.03 קהל יעד</a>
+    <a href="#a4">א.04 מתחרים והשראה</a>
+    <a href="#a5">א.05 מבנה ותוכן</a>
+    <a href="#a6">א.06 עיצוב וזהות</a>
+    <a href="#a7">א.07 פונקציונליות</a>
+    <a href="#a8">א.08 טכני ואחסון</a>
+    <a href="#a9">א.09 קידום ו-SEO</a>
+    <a href="#a10">א.10 משפטי ותקינה</a>
+    <a href="#a11">א.11 ניהול ותחזוקה</a>
+    <a href="#a12">א.12 לו״ז ותקציב</a>
+    <a href="#a13">א.13 גישות</a>
+    <a class="landing-link" href="#landing">→ חלק ב׳ · דף נחיתה</a>
+    <a class="landing-link" href="#l1">ל.01 מטרת הדף</a>
+    <a class="landing-link" href="#l2">ל.02 קהל ומקור תנועה</a>
+    <a class="landing-link" href="#l3">ל.03 ההצעה</a>
+    <a class="landing-link" href="#l4">ל.04 קריאה לפעולה</a>
+    <a class="landing-link" href="#l5">ל.05 טופס לידים</a>
+    <a class="landing-link" href="#l6">ל.06 מבנה ותוכן</a>
+    <a class="landing-link" href="#l7">ל.07 הוכחה חברתית</a>
+    <a class="landing-link" href="#l8">ל.08 מדיה</a>
+    <a class="landing-link" href="#l9">ל.09 מעקב והמרות</a>
+    <a class="landing-link" href="#l10">ל.10 עיצוב</a>
+    <a class="landing-link" href="#l11">ל.11 טכני</a>
+    <a class="landing-link" href="#l12">ל.12 A/B טסטינג</a>
+    <a class="landing-link" href="#l13">ל.13 לו״ז</a>
+  </nav>
+
+  <!-- ============================================================ -->
+  <!-- PART A — FULL WEBSITE                                        -->
+  <!-- ============================================================ -->
+  <div class="part" id="site">
+    <div class="part-header">
+      <span class="part-tag">PART&nbsp;A</span>
+      <h2>אתר אינטרנט מלא</h2>
+    </div>
+    <p class="part-intro">שאלון לאיפיון אתר תדמית, אתר עסקי, חנות אונליין או כל אתר רב-עמודים. יש למלא את כל 13 הסעיפים — סעיפים שאינם רלוונטיים ניתן לסמן כ״לא רלוונטי״ במקום להשאיר ריקים, כדי שלא תישאל שוב באותה שאלה.</p>
+
+    <section class="section" id="a1">
+      <div class="section-code">A.01</div>
+      <div class="section-body">
+        <h3>פרטי הלקוח והעסק</h3>
+        <p class="section-note">מידע בסיסי לזיהוי המותג ונקודת הפתיחה.</p>
+        <div class="field-grid">
+          <div class="field-grid cols-2">
+            <div class="field"><label>תחום העיסוק / התעשייה</label><input type="text"></div>
+            <div class="field"><label>עיר / אזור פעילות</label><input type="text"></div>
+          </div>
+          <div class="field"><label>האם קיים אתר כיום? <span class="hint">אם כן — יש לצרף קישור, ולציין מה עובד ומה לא במקום הנוכחי.</span></label><textarea rows="2"></textarea></div>
+          <div class="field-grid cols-2">
+            <div class="field"><label>יש לוגו קיים?</label>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox"> כן, בפורמט וקטורי (SVG/AI/EPS)</label>
+                <label class="check"><input type="checkbox"> כן, אבל רק כתמונה (PNG/JPG)</label>
+                <label class="check"><input type="checkbox"> לא — צריך לעצב</label>
+              </div>
+            </div>
+            <div class="field"><label>יש מדריך מותג (Brand Guidelines)?</label>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox"> כן — יצורף</label>
+                <label class="check"><input type="checkbox"> חלקי (רק צבעים / רק פונטים)</label>
+                <label class="check"><input type="checkbox"> לא קיים</label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a2">
+      <div class="section-code">A.02</div>
+      <div class="section-body">
+        <h3>מטרת האתר</h3>
+        <p class="section-note">כל החלטת עיצוב ומבנה תיגזר מהמטרה הזו — חשוב למלא בדיוק.</p>
+        <div class="field-grid">
+          <div class="field"><label>מהי המטרה העיקרית של האתר?</label>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox"> יצירת לידים / פניות</label>
+              <label class="check"><input type="checkbox"> מכירות ישירות (חנות אונליין)</label>
+              <label class="check"><input type="checkbox"> הצגת תדמית / אמינות</label>
+              <label class="check"><input type="checkbox"> הזמנת תורים / פגישות</label>
+              <label class="check"><input type="checkbox"> פורטפוליו / תיק עבודות</label>
+              <label class="check"><input type="checkbox"> תוכן / בלוג / מדיה</label>
+              <label class="check"><input type="checkbox"> גיוס עובדים</label>
+              <label class="check"><input type="checkbox"> אחר: <input type="text" style="width:60%;display:inline-block;margin-inline-start:6px;"></label>
+            </div>
+          </div>
+          <div class="field"><label>מהי הפעולה החשובה ביותר שרוצים שהמבקר יבצע?</label><input type="text"></div>
+          <div class="field"><label>איך תדעו שהאתר מצליח? <span class="hint">למשל: X פניות בחודש, X% המרה, זמן שהייה, מכירות בש״ח.</span></label><textarea rows="2"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a3">
+      <div class="section-code">A.03</div>
+      <div class="section-body">
+        <h3>קהל יעד</h3>
+        <div class="field-grid">
+          <div class="field-grid cols-2">
+            <div class="field"><label>גילאים ומאפיינים עיקריים</label><input type="text"></div>
+            <div class="field"><label>מיקום גיאוגרפי של קהל היעד</label><input type="text"></div>
+          </div>
+          <div class="field"><label>שפת/שפות האתר</label><input type="text"></div>
+          <div class="field"><label>האם יש כמה סוגי גולשים עם צרכים שונים? <span class="hint">למשל: לקוחות פרטיים מול עסקיים, קונים מול ספקים.</span></label><textarea rows="2"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a4">
+      <div class="section-code">A.04</div>
+      <div class="section-body">
+        <h3>מתחרים והשראה</h3>
+        <div class="field-grid">
+          <div class="field"><label>2–3 אתרי מתחרים (קישורים) + מה אהבת/לא אהבת בהם</label><textarea rows="3"></textarea></div>
+          <div class="field"><label>2–3 אתרים (לא בהכרח מתחרים) שהעיצוב שלהם מוצא חן בעיניך, ולמה</label><textarea rows="3"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a5">
+      <div class="section-code">A.05</div>
+      <div class="section-body">
+        <h3>מבנה ותוכן</h3>
+        <div class="field-grid">
+          <div class="field"><label>אילו עמודים נדרשים?</label>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox"> בית</label>
+              <label class="check"><input type="checkbox"> אודות</label>
+              <label class="check"><input type="checkbox"> שירותים / מוצרים</label>
+              <label class="check"><input type="checkbox"> צור קשר</label>
+              <label class="check"><input type="checkbox"> בלוג / חדשות</label>
+              <label class="check"><input type="checkbox"> גלריה</label>
+              <label class="check"><input type="checkbox"> שאלות נפוצות</label>
+              <label class="check"><input type="checkbox"> המלצות לקוחות</label>
+              <label class="check"><input type="checkbox"> קריירה / דרושים</label>
+              <label class="check"><input type="checkbox"> אחר: <input type="text" style="width:55%;display:inline-block;margin-inline-start:6px;"></label>
+            </div>
+          </div>
+          <div class="field-grid cols-2">
+            <div class="field"><label>מי מספק את הטקסטים לאתר?</label>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox"> הלקוח מספק</label>
+                <label class="check"><input type="checkbox"> נדרשת כתיבת תוכן</label>
+              </div>
+            </div>
+            <div class="field"><label>תמונות / וידאו קיימים?</label>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox"> קיים חומר איכותי</label>
+                <label class="check"><input type="checkbox"> נדרש צילום / סטוק</label>
+              </div>
+            </div>
+          </div>
+          <div class="field"><label>אם מדובר בחנות/קטלוג — כמה מוצרים או שירותים בערך?</label><input type="text"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a6">
+      <div class="section-code">A.06</div>
+      <div class="section-body">
+        <h3>עיצוב וזהות ויזואלית</h3>
+        <div class="field-grid">
+          <div class="field-grid cols-2">
+            <div class="field"><label>צבעי מותג (אם קיימים)</label><input type="text"></div>
+            <div class="field"><label>פונטים מועדפים (אם יש)</label><input type="text"></div>
+          </div>
+          <div class="field"><label>סגנון עיצובי מועדף</label>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox"> מינימליסטי ונקי</label>
+              <label class="check"><input type="checkbox"> קלאסי / מקצועי</label>
+              <label class="check"><input type="checkbox"> נועז וצבעוני</label>
+              <label class="check"><input type="checkbox"> יוקרתי / פרימיום</label>
+              <label class="check"><input type="checkbox"> חם ואישי</label>
+              <label class="check"><input type="checkbox"> טכני / תעשייתי</label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a7">
+      <div class="section-code">A.07</div>
+      <div class="section-body">
+        <h3>פונקציונליות ותכונות נדרשות</h3>
+        <div class="field-grid">
+          <div class="check-grid">
+            <label class="check"><input type="checkbox"> טופס יצירת קשר</label>
+            <label class="check"><input type="checkbox"> חנות אונליין (מכירות + תשלום)</label>
+            <label class="check"><input type="checkbox"> הזמנת תורים / פגישות</label>
+            <label class="check"><input type="checkbox"> בלוג</label>
+            <label class="check"><input type="checkbox"> ריבוי שפות</label>
+            <label class="check"><input type="checkbox"> אזור אישי למשתמשים (התחברות)</label>
+            <label class="check"><input type="checkbox"> חיפוש באתר</label>
+            <label class="check"><input type="checkbox"> כפתור / צ׳אט וואטסאפ</label>
+            <label class="check"><input type="checkbox"> הרשמה לניוזלטר</label>
+            <label class="check"><input type="checkbox"> גלריית תמונות / וידאו</label>
+            <label class="check"><input type="checkbox"> מפת גוגל / מיקום</label>
+            <label class="check"><input type="checkbox"> ביקורות ודירוגים</label>
+            <label class="check"><input type="checkbox"> מחשבון / כלי אינטראקטיבי</label>
+            <label class="check"><input type="checkbox"> אחר (פירוט למטה)</label>
+          </div>
+          <div class="field"><label>אם מדובר בחנות — אילו שיטות תשלום ומשלוח נדרשות?</label><textarea rows="2"></textarea></div>
+          <div class="field"><label>תכונות נוספות שלא הוזכרו</label><textarea rows="2"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a8">
+      <div class="section-code">A.08</div>
+      <div class="section-body">
+        <h3>טכני, דומיין ואחסון</h3>
+        <div class="field-grid">
+          <div class="field-grid cols-2">
+            <div class="field"><label>כתובת דומיין (קיים / רצוי)</label><input type="text"></div>
+            <div class="field"><label>ספק אחסון (Hosting) קיים, אם יש</label><input type="text"></div>
+          </div>
+          <div class="field-grid cols-2">
+            <div class="field"><label>אימייל עסקי קיים (info@…)?</label><input type="text"></div>
+            <div class="field"><label>מערכת ניהול תוכן מועדפת</label>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox"> WordPress</label>
+                <label class="check"><input type="checkbox"> אין העדפה — המלצה שלכם</label>
+              </div>
+            </div>
+          </div>
+          <div class="field"><label>נדרש migration מאתר קיים?</label><input type="text"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a9">
+      <div class="section-code">A.09</div>
+      <div class="section-body">
+        <h3>קידום ו-SEO</h3>
+        <div class="field-grid">
+          <div class="field"><label>מילות מפתח שחשוב לדרג בהן</label><textarea rows="2"></textarea></div>
+          <div class="field-grid cols-2">
+            <div class="field"><label>קיים חשבון Google Analytics / Search Console?</label><input type="text"></div>
+            <div class="field"><label>קמפיינים ממומנים פעילים שדורשים חיבור (פיקסלים)?</label><input type="text"></div>
+          </div>
+          <div class="field"><label>קישורים לרשתות חברתיות לחיבור מהאתר</label><textarea rows="2"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a10">
+      <div class="section-code">A.10</div>
+      <div class="section-body">
+        <h3>משפטי ותקינה</h3>
+        <p class="section-note">הצהרת נגישות היא חובה חוקית באתרים בישראל — כלולה כברירת מחדל.</p>
+        <div class="check-grid">
+          <label class="check"><input type="checkbox" checked> מדיניות פרטיות</label>
+          <label class="check"><input type="checkbox" checked> תקנון שימוש</label>
+          <label class="check"><input type="checkbox" checked> הצהרת נגישות (חובה חוקית)</label>
+          <label class="check"><input type="checkbox" checked> הודעת עוגיות (Cookies)</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a11">
+      <div class="section-code">A.11</div>
+      <div class="section-body">
+        <h3>ניהול ותחזוקה לאחר ההשקה</h3>
+        <div class="field-grid">
+          <div class="field"><label>מי ינהל את התוכן לאחר ההשקה?</label>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox"> הלקוח בעצמו</label>
+              <label class="check"><input type="checkbox"> נדרשת הדרכה על מערכת הניהול</label>
+              <label class="check"><input type="checkbox"> מעדיפים חוזה תחזוקה שוטפת</label>
+            </div>
+          </div>
+          <div class="field"><label>תדירות עדכונים צפויה</label><input type="text"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a12">
+      <div class="section-code">A.12</div>
+      <div class="section-body">
+        <h3>לוחות זמנים ותקציב</h3>
+        <div class="field-grid cols-2">
+          <div class="field"><label>דדליין רצוי להשקה</label><input type="text"></div>
+          <div class="field"><label>טווח תקציב</label><input type="text"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a13">
+      <div class="section-code">A.13</div>
+      <div class="section-body">
+        <h3>גישות ומשתמשים</h3>
+        <div class="field"><label>מי צריך גישת ניהול לאתר, וכמה משתמשים / הרשאות שונות נדרשים?</label><textarea rows="2"></textarea></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- PART B — LANDING PAGE                                        -->
+  <!-- ============================================================ -->
+  <div class="part landing" id="landing">
+    <div class="part-header">
+      <span class="part-tag">PART&nbsp;B</span>
+      <h2>דף נחיתה</h2>
+    </div>
+    <p class="part-intro">שאלון לאיפיון דף נחיתה ממוקד — עמוד יחיד עם מטרת המרה אחת וברורה, בדרך כלל בשילוב עם קמפיין פרסום. אם מדובר בדף נחיתה שמצטרף לאתר מלא, ניתן למלא רק את הסעיפים שאינם חופפים לחלק א׳.</p>
+
+    <section class="section" id="l1">
+      <div class="section-code">L.01</div>
+      <div class="section-body">
+        <h3>מטרת הדף</h3>
+        <div class="field-grid">
+          <div class="field"><label>מהי המטרה היחידה של הדף?</label>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox"> מכירה של מוצר / שירות ספציפי</label>
+              <label class="check"><input type="checkbox"> איסוף לידים / פרטי קשר</label>
+              <label class="check"><input type="checkbox"> הרשמה לאירוע / וובינר</label>
+              <label class="check"><input type="checkbox"> הורדת קובץ / אפליקציה</label>
+              <label class="check"><input type="checkbox"> קביעת שיחת ייעוץ</label>
+            </div>
+          </div>
+          <div class="field"><label>מה בדיוק נחשב "המרה" מוצלחת בדף הזה?</label><input type="text"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l2">
+      <div class="section-code">L.02</div>
+      <div class="section-body">
+        <h3>קהל יעד ומקור התנועה</h3>
+        <div class="field-grid">
+          <div class="field"><label>מאיפה תגיע התנועה לדף?</label>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox"> Google Ads</label>
+              <label class="check"><input type="checkbox"> Facebook / Instagram Ads</label>
+              <label class="check"><input type="checkbox"> קמפיין מייל</label>
+              <label class="check"><input type="checkbox"> וואטסאפ / הפצה ישירה</label>
+              <label class="check"><input type="checkbox"> תנועה אורגנית</label>
+            </div>
+          </div>
+          <div class="field"><label>קהל היעד הספציפי לקמפיין הזה, והאם הוא כבר מכיר את המותג</label><textarea rows="2"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l3">
+      <div class="section-code">L.03</div>
+      <div class="section-body">
+        <h3>ההצעה (Offer)</h3>
+        <div class="field-grid">
+          <div class="field"><label>מה בדיוק המוצר / השירות המוצע בדף?</label><textarea rows="2"></textarea></div>
+          <div class="field"><label>מה הערך הייחודי — למה לבחור בכם ולא במתחרה?</label><textarea rows="2"></textarea></div>
+          <div class="field-grid cols-2">
+            <div class="field"><label>מחיר / הנחה / תנאי המבצע</label><input type="text"></div>
+            <div class="field"><label>הגבלת זמן או כמות (אם יש)</label><input type="text"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l4">
+      <div class="section-code">L.04</div>
+      <div class="section-body">
+        <h3>קריאה לפעולה (CTA)</h3>
+        <div class="field-grid">
+          <div class="field"><label>מה בדיוק המבקר צריך לעשות?</label>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox"> למלא טופס</label>
+              <label class="check"><input type="checkbox"> להתקשר</label>
+              <label class="check"><input type="checkbox"> לשלוח הודעת וואטסאפ</label>
+              <label class="check"><input type="checkbox"> לרכוש ישירות</label>
+            </div>
+          </div>
+          <div class="field-grid cols-2">
+            <div class="field"><label>טקסט מדויק לכפתור (אם יש העדפה)</label><input type="text"></div>
+            <div class="field"><label>כפתור קבוע/צף לאורך הגלילה?</label>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox"> כן</label>
+                <label class="check"><input type="checkbox"> לא</label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l5">
+      <div class="section-code">L.05</div>
+      <div class="section-body">
+        <h3>טופס לידים</h3>
+        <div class="field-grid">
+          <div class="field"><label>אילו שדות נדרשים בטופס?</label>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox"> שם</label>
+              <label class="check"><input type="checkbox"> טלפון</label>
+              <label class="check"><input type="checkbox"> אימייל</label>
+              <label class="check"><input type="checkbox"> שדה נוסף (פירוט למטה)</label>
+            </div>
+          </div>
+          <div class="field-grid cols-2">
+            <div class="field"><label>לאן צריכים להגיע הלידים?</label><input type="text"></div>
+            <div class="field"><label>תוכן הודעת התודה לאחר שליחה</label><input type="text"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l6">
+      <div class="section-code">L.06</div>
+      <div class="section-body">
+        <h3>תוכן ומבנה הדף</h3>
+        <div class="field-grid">
+          <div class="field"><label>כותרת ראשית (Headline) — רעיון ראשוני, אם יש</label><input type="text"></div>
+          <div class="field"><label>3–5 יתרונות / נקודות מפתח למכירה</label><textarea rows="3"></textarea></div>
+          <div class="field"><label>שלבי "איך זה עובד", אם רלוונטי</label><textarea rows="2"></textarea></div>
+          <div class="field"><label>שאלות נפוצות שכדאי לענות עליהן מראש</label><textarea rows="2"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l7">
+      <div class="section-code">L.07</div>
+      <div class="section-body">
+        <h3>הוכחה חברתית (Social Proof)</h3>
+        <div class="field-grid">
+          <div class="check-grid">
+            <label class="check"><input type="checkbox"> יש המלצות לקוחות (טקסט/וידאו)</label>
+            <label class="check"><input type="checkbox"> יש לוגואים של לקוחות/שותפים להצגה</label>
+            <label class="check"><input type="checkbox"> יש מספרים מרשימים (כמות לקוחות, שנות ניסיון)</label>
+            <label class="check"><input type="checkbox"> יש הופעות בתקשורת</label>
+          </div>
+          <div class="field"><label>פירוט (מה בדיוק, וכיצד ניתן לקבל את החומרים)</label><textarea rows="2"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l8">
+      <div class="section-code">L.08</div>
+      <div class="section-body">
+        <h3>מדיה</h3>
+        <div class="field-grid">
+          <div class="field"><label>יש רעיון לתמונת/וידאו hero ראשי?</label><input type="text"></div>
+          <div class="field"><label>יש וידאו הסבר קיים?</label><input type="text"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l9">
+      <div class="section-code">L.09</div>
+      <div class="section-body">
+        <h3>מעקב והמרות</h3>
+        <div class="field-grid">
+          <div class="field-grid cols-2">
+            <div class="field"><label>Facebook Pixel ID (אם קיים)</label><input type="text"></div>
+            <div class="field"><label>Google Ads Conversion ID (אם קיים)</label><input type="text"></div>
+          </div>
+          <div class="field-grid cols-2">
+            <div class="field"><label>חיבור למערכת CRM — איזו?</label><input type="text"></div>
+            <div class="field"><label>מה בדיוק נחשב "המרה" למעקב?</label><input type="text"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l10">
+      <div class="section-code">L.10</div>
+      <div class="section-body">
+        <h3>עיצוב</h3>
+        <div class="field-grid">
+          <div class="field-grid cols-2">
+            <div class="field"><label>צבעי מותג</label><input type="text"></div>
+            <div class="field"><label>סגנון (רציני / כיפי / יוקרתי וכו׳)</label><input type="text"></div>
+          </div>
+          <div class="field"><label>דפי נחיתה שאהבת — קישורים להשראה</label><textarea rows="2"></textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l11">
+      <div class="section-code">L.11</div>
+      <div class="section-body">
+        <h3>טכני</h3>
+        <div class="field-grid">
+          <div class="field-grid cols-2">
+            <div class="field"><label>כתובת URL רצויה לדף</label><input type="text"></div>
+            <div class="field"><label>מחובר לדומיין קיים?</label><input type="text"></div>
+          </div>
+          <div class="field"><label>נדרש שילוב עם מערכת תשלומים (אם מוכרים ישירות בדף)?</label><input type="text"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="l12">
+      <div class="section-code">L.12</div>
+      <div class="section-body">
+        <h3>A/B טסטינג</h3>
+        <div class="field"><label>האם רוצים כמה גרסאות לבדיקה (כותרות/CTA שונים)?</label><input type="text"></div>
+      </div>
+    </section>
+
+    <section class="section" id="l13">
+      <div class="section-code">L.13</div>
+      <div class="section-body">
+        <h3>לוחות זמנים</h3>
+        <div class="field-grid cols-2">
+          <div class="field"><label>מתי הקמפיין אמור לצאת לאוויר?</label><input type="text"></div>
+          <div class="field"><label>יש תאריך תפוגה להצעה?</label><input type="text"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="doc-footer">
+    <span>בריף פרויקט · חלק א׳ + ב׳</span>
+    <a class="top-link" href="#">חזרה לראש הדף ↑</a>
+  </div>
+
+</div>
+
+</body>
+</html>

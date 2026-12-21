@@ -1,6 +1,6 @@
 ---
 slug: us-ghana-tax-treaty-investors
-title: "Investing in US Stocks from Ghana: No Treaty, What to Expect (2026)"
+title: "Investing in US Stocks from Ghana: No Treaty, What to Expect (2027)"
 description: "No tax treaty covers US-Ghana, leaving dividends withheld at the full 30%. How Ghana taxes foreign investment income and capital gains for residents, and Interactive Brokers/eToro access."
 pubDate: 2026-08-11
 updatedDate: 2026-08-11
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers Ghana: US Stock Tax Guide (2026)"
+  metaTitle: "Interactive Brokers Ghana: US Stock Tax Guide (2027)"
   metaDescription: "Without a US-Ghana tax treaty, dividend withholding stays at the full 30%. How Ghana taxes foreign investment income and capital gains, and IBKR/eToro access."
-  ogTitle: "Interactive Brokers Ghana: US Stock Tax Guide (2026)"
+  ogTitle: "Interactive Brokers Ghana: US Stock Tax Guide (2027)"
   ogDescription: "Without a US-Ghana tax treaty, dividend withholding stays at the full 30%. How Ghana taxes foreign investment income and capital gains, and IBKR/eToro access."
   ogImage: "/images/blog/taxes/us-ghana-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers Ghana: US Stock Tax Guide (2026)"
+  headline: "Interactive Brokers Ghana: US Stock Tax Guide (2027)"
   description: "Without a US-Ghana tax treaty, dividend withholding stays at the full 30%. How Ghana taxes foreign investment income and capital gains, and IBKR/eToro access."
   author: "Tzion Sigron"
   datePublished: "2026-08-11"
@@ -134,4 +134,4 @@ No treaty means the 30% US withholding on dividends is fixed - there's no form t
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [Investing in US Stocks from Kenya](/taxes/us-kenya-tax-treaty-investors/)
 - [Investing in US Stocks from Nigeria](/taxes/us-nigeria-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

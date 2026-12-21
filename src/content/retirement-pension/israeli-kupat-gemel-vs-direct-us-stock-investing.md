@@ -54,7 +54,7 @@ This is a fund-based product, not a direct brokerage account - you select from a
 
 **For an Israeli resident with no US citizenship or US tax obligations:** Kupat Gemel Lehashkaah's capital gains exemption is a genuine, real advantage worth using, within the limits of the fund menu's actual US exposure and weighed against its higher management fee relative to a direct low-cost index fund.
 
-**For a US citizen or green card holder resident in Israel:** the PFIC exposure this product likely creates needs to be weighed seriously against its Israeli-side tax benefit - for many US persons in this situation, a direct US brokerage account holding US-domiciled ETFs (which are not PFICs, since PFIC status applies to foreign, not US, investment vehicles) avoids the PFIC problem entirely, even though it forgoes the Israeli capital gains exemption and instead faces the standard US withholding framework under the [US-Israel tax treaty](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/).
+**For a US citizen or green card holder resident in Israel:** the PFIC exposure this product likely creates needs to be weighed seriously against its Israeli-side tax benefit - for many US persons in this situation, a direct US brokerage account holding US-domiciled ETFs (which are not PFICs, since PFIC status applies to foreign, not US, investment vehicles) avoids the PFIC problem entirely, even though it forgoes the Israeli capital gains exemption and instead faces the standard US withholding framework under the [US-Israel tax treaty](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/).
 
 ---
 
@@ -80,7 +80,7 @@ Very likely yes - a US person's foreign financial accounts, including an Israeli
 - [ ] If not a US person, evaluate Kupat Gemel Lehashkaah's specific fund menu for how much genuine US equity exposure it actually provides, and compare its management fee against direct low-cost index fund alternatives
 - [ ] If a US person, get dedicated cross-border tax advice on your specific PFIC exposure before contributing meaningfully to this or any similar Israeli fund product
 - [ ] If a US person, ask specifically whether a mark-to-market or QEF election is realistically available for the specific fund, rather than assuming the excess distribution regime is your only option
-- [ ] If PFIC exposure is a concern, compare the real after-tax outcome of a direct US brokerage account (no PFIC issue, full US withholding per the [US-Israel tax treaty](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/)) against Kupat Gemel's Israeli-side benefit weighed against its US-side cost
+- [ ] If PFIC exposure is a concern, compare the real after-tax outcome of a direct US brokerage account (no PFIC issue, full US withholding per the [US-Israel tax treaty](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/)) against Kupat Gemel's Israeli-side benefit weighed against its US-side cost
 - [ ] If a US person, confirm your FBAR and FATCA reporting obligations for any Kupat Gemel account, separate from the PFIC-specific Form 8621 requirement
 
 ---
@@ -96,5 +96,5 @@ Kupat Gemel Lehashkaah offers a real, meaningful Israeli tax advantage and reaso
 ## Related Guides
 
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
-- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/)
-- [How to Invest in US Stocks from Israel](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2026/)
+- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/)
+- [How to Invest in US Stocks from Israel](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2027/)

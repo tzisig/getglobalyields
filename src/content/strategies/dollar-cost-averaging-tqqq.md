@@ -1,6 +1,6 @@
 ---
 slug: dollar-cost-averaging-tqqq
-title: "Dollar-Cost Averaging TQQQ: Strategy Guide for 2026"
+title: "Dollar-Cost Averaging TQQQ: Strategy Guide for 2027"
 description: "How to DCA into TQQQ as a non-US investor. Entry timing, position sizing, volatility decay impact, and when DCA works - and when it doesn't - on a 3x ETF."
 pubDate: 2026-05-24
 updatedDate: 2026-05-24
@@ -12,7 +12,7 @@ tags:
   - "TQQQ lump sum vs DCA"
   - "TQQQ start date comparison"
   - "leveraged ETF strategy"
-  - "TQQQ backtest 2026"
+  - "TQQQ backtest 2027"
   - "TQQQ 2022 entry"
 heroImage: "/images/blog/strategies/dollar-cost-averaging-tqqq.webp"
 heroImageWidth: 840
@@ -291,7 +291,7 @@ What DCA reliably delivers is a smaller initial position at risk and a lower ave
 
 ## A Note for Non-US Investors
 
-TQQQ is a US-listed ETF accessible to international investors through brokers such as [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) and [Saxo Bank](/best-brokers/saxo-bank-review-2026/). Israeli investors should note that capital gains on TQQQ are subject to 25% tax in [Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/), which reduces - but does not eliminate - the lump sum advantage shown above. US-listed securities also carry US estate tax exposure above $60,000 for non-US residents, a meaningful consideration given the position sizes this strategy can produce over time. For a full breakdown, see our [TQQQ Tax Guide for International Investors](/taxes/tqqq-tax-international-investors/). Also see the [Wheel Strategy on TQQQ](/options-income/wheel-strategy-tqqq/) for options-based approaches..
+TQQQ is a US-listed ETF accessible to international investors through brokers such as [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) and [Saxo Bank](/best-brokers/saxo-bank-review-2027/). Israeli investors should note that capital gains on TQQQ are subject to 25% tax in [Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/), which reduces - but does not eliminate - the lump sum advantage shown above. US-listed securities also carry US estate tax exposure above $60,000 for non-US residents, a meaningful consideration given the position sizes this strategy can produce over time. For a full breakdown, see our [TQQQ Tax Guide for International Investors](/taxes/tqqq-tax-international-investors/). Also see the [Wheel Strategy on TQQQ](/options-income/wheel-strategy-tqqq/) for options-based approaches..
 
 ---
 

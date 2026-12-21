@@ -1,6 +1,6 @@
 ---
 slug: us-taiwan-tax-treaty-investors
-title: "Investing in US Stocks from Taiwan: No Treaty, H.R. 33 Status (2026)"
+title: "Investing in US Stocks from Taiwan: No Treaty, H.R. 33 Status (2027)"
 description: "Taiwan is the largest US trading partner without a tax treaty - a diplomatic-recognition issue, not a negotiation failure. The default 30% US withholding applies. What the pending US-Taiwan Expedited Double-Tax Relief Act (H.R. 33) would change, and IBKR/eToro access."
 pubDate: 2026-09-30
 updatedDate: 2026-08-24
@@ -19,16 +19,16 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers Taiwan: US Stock Tax Guide (2026)"
-  metaDescription: "Taiwan is the largest US trading partner without a tax treaty. 30% US dividend withholding applies. What H.R. 33 (pending as of 2026) would change,."
-  ogTitle: "Interactive Brokers Taiwan: US Stock Tax Guide (2026)"
-  ogDescription: "Taiwan is the largest US trading partner without a tax treaty. 30% US dividend withholding applies. What H.R. 33 (pending as of 2026) would change,."
+  metaTitle: "Interactive Brokers Taiwan: US Stock Tax Guide (2027)"
+  metaDescription: "Taiwan is the largest US trading partner without a tax treaty. 30% US dividend withholding applies. What H.R. 33 (pending as of 2027) would change,."
+  ogTitle: "Interactive Brokers Taiwan: US Stock Tax Guide (2027)"
+  ogDescription: "Taiwan is the largest US trading partner without a tax treaty. 30% US dividend withholding applies. What H.R. 33 (pending as of 2027) would change,."
   ogImage: "/images/blog/taxes/us-taiwan-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers Taiwan: US Stock Tax Guide (2026)"
-  description: "Taiwan is the largest US trading partner without a tax treaty. 30% US dividend withholding applies. What H.R. 33 (pending as of 2026) would change,."
+  headline: "Interactive Brokers Taiwan: US Stock Tax Guide (2027)"
+  description: "Taiwan is the largest US trading partner without a tax treaty. 30% US dividend withholding applies. What H.R. 33 (pending as of 2027) would change,."
   author: "Tzion Sigron"
   datePublished: "2026-09-30"
   dateModified: "2026-08-24"
@@ -53,7 +53,7 @@ Ordinary US tax treaties are negotiated government-to-government and ratified by
 
 **The US-Taiwan Expedited Double-Tax Relief Act (H.R. 33)** passed the House of Representatives on January 15, 2025, by a landslide 423-1 vote - about as close to unanimous bipartisan support as major tax legislation gets. It would authorize treaty-like withholding relief: a **15% rate on dividends** (reducible to 10% for qualifying 10%+ ownership), and 10% on most other covered income types, down from the current 30% default.
 
-**As of this update (2026), H.R. 33 has not been enacted into law.** It cleared the House with overwhelming support but has not completed the remaining legislative steps needed to take effect. There is no guaranteed timeline for enactment. If you're researching this topic and find older or newer sources describing different rates, check the date carefully - this is a live legislative situation, not a settled one, and the correct current answer as of this update is that the 30% default still applies.
+**As of this update (2027), H.R. 33 has not been enacted into law.** It cleared the House with overwhelming support but has not completed the remaining legislative steps needed to take effect. There is no guaranteed timeline for enactment. If you're researching this topic and find older or newer sources describing different rates, check the date carefully - this is a live legislative situation, not a settled one, and the correct current answer as of this update is that the 30% default still applies.
 
 ---
 
@@ -118,4 +118,4 @@ Taiwan's situation is unusual in this series: not an ordinary no-treaty country 
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-China Tax Treaty for Investors](/taxes/us-china-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

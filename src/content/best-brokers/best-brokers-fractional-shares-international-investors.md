@@ -1,6 +1,6 @@
 ---
 slug: best-brokers-fractional-shares-international-investors
-title: "Best Brokers for Fractional Shares Abroad (2026)"
+title: "Best Brokers for Fractional Shares Abroad (2027)"
 description: "Fractional shares let international investors build a diversified US portfolio without thousands per position: how IBKR, eToro, and XTB implement it."
 pubDate: 2026-09-24
 updatedDate: 2026-08-06
@@ -24,11 +24,11 @@ A single share of some US stocks costs more than many international investors' e
 
 ## Which Brokers Actually Offer This to Non-US Residents
 
-**Interactive Brokers** offers fractional share trading across a large universe of eligible US, Canadian, and European stocks and ETFs, with a minimum fractional trade size as small as a few cents' worth of stock. This is available broadly across IBKR's international account base, not restricted to US residents - making it the most complete fractional-share option for the international investors this site is written for. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+**Interactive Brokers** offers fractional share trading across a large universe of eligible US, Canadian, and European stocks and ETFs, with a minimum fractional trade size as small as a few cents' worth of stock. This is available broadly across IBKR's international account base, not restricted to US residents - making it the most complete fractional-share option for the international investors this site is written for. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
-**eToro** also supports fractional share purchases and is frequently used by newer investors specifically because it removes the "I need $3,000 for one share of a stock" barrier to entry. Its fractional share access pairs with its broader accessibility across 100+ countries. [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**eToro** also supports fractional share purchases and is frequently used by newer investors specifically because it removes the "I need $3,000 for one share of a stock" barrier to entry. Its fractional share access pairs with its broader accessibility across 100+ countries. [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
-**XTB** allows fractional investing as part of its zero-commission stock and ETF offering below the monthly volume threshold, making it a genuinely low-cost way to build a diversified position gradually. [See our full XTB review →](/best-brokers/xtb-review-2026/)
+**XTB** allows fractional investing as part of its zero-commission stock and ETF offering below the monthly volume threshold, making it a genuinely low-cost way to build a diversified position gradually. [See our full XTB review →](/best-brokers/xtb-review-2027/)
 
 ---
 
@@ -96,6 +96,6 @@ For an international investor building a position gradually rather than depositi
 
 ## Related Guides
 
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
-- [Interactive Brokers Review 2026](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
-- [eToro Review 2026](/best-brokers/etoro-review-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
+- [Interactive Brokers Review 2027](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
+- [eToro Review 2027](/best-brokers/etoro-review-2027/)

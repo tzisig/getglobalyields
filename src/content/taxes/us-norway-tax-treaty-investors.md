@@ -1,6 +1,6 @@
 ---
 slug: us-norway-tax-treaty-investors
-title: "US-Norway Tax Treaty for Investors: Why ASK Can't Hold US Stocks (2026)"
+title: "US-Norway Tax Treaty for Investors: Why ASK Can't Hold US Stocks (2027)"
 description: "US-Norway tax treaty guide for individual investors. The 15% dividend rate, why the aksjesparekonto (ASK) only allows EEA-based holdings - not direct US stocks - and Norway's wealth tax on regular share accounts."
 pubDate: 2026-11-04
 updatedDate: 2026-09-02
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Norway Tax Treaty: Why ASK Can't Hold US Stocks (2026)"
+  metaTitle: "US-Norway Tax Treaty: Why ASK Can't Hold US Stocks (2027)"
   metaDescription: "Dividend withholding drops to 15% under the US-Norway tax treaty. Why the aksjesparekonto (ASK) only allows EEA holdings, not direct US stocks, and Norway's."
-  ogTitle: "US-Norway Tax Treaty: Why ASK Can't Hold US Stocks (2026)"
+  ogTitle: "US-Norway Tax Treaty: Why ASK Can't Hold US Stocks (2027)"
   ogDescription: "Dividend withholding drops to 15% under the US-Norway tax treaty. Why the aksjesparekonto (ASK) only allows EEA holdings, not direct US stocks, and Norway's."
   ogImage: "/images/blog/taxes/us-norway-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Norway Tax Treaty: Why ASK Can't Hold US Stocks (2026)"
+  headline: "US-Norway Tax Treaty: Why ASK Can't Hold US Stocks (2027)"
   description: "Dividend withholding drops to 15% under the US-Norway tax treaty. Why the aksjesparekonto (ASK) only allows EEA holdings, not direct US stocks, and Norway's."
   author: "Tzion Sigron"
   datePublished: "2026-11-04"

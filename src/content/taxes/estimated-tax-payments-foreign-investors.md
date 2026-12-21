@@ -1,6 +1,6 @@
 ---
 slug: estimated-tax-payments-foreign-investors
-title: "Do Foreign Investors Need US Estimated Tax Payments? (2026)"
+title: "Do Foreign Investors Need US Estimated Tax Payments? (2027)"
 description: "US taxpayers with investment income sometimes owe quarterly estimated tax. For most non-US investors holding a passive US brokerage account, the answer is no - here's why withholding already covers it, and the narrow cases where it doesn't."
 pubDate: 2026-09-21
 updatedDate: 2026-08-05
@@ -17,15 +17,15 @@ draft: false
 readingTime: "7 min read"
 featured: false
 seo:
-  metaTitle: "Do Foreign Investors Need US Estimated Tax Payments? (2026)"
+  metaTitle: "Do Foreign Investors Need US Estimated Tax Payments? (2027)"
   metaDescription: "Most non-US investors with a passive US brokerage account never need quarterly estimated tax payments - withholding covers it."
-  ogTitle: "Do Foreign Investors Need US Estimated Tax Payments? (2026)"
+  ogTitle: "Do Foreign Investors Need US Estimated Tax Payments? (2027)"
   ogDescription: "Most non-US investors with a passive US brokerage account never need quarterly estimated tax payments - withholding covers it."
   ogImage: "/images/blog/taxes/estimated-tax-payments-foreign-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Do Foreign Investors Need US Estimated Tax Payments? (2026)"
+  headline: "Do Foreign Investors Need US Estimated Tax Payments? (2027)"
   description: "Most non-US investors with a passive US brokerage account never need quarterly estimated tax payments - withholding covers it."
   author: "Tzion Sigron"
   datePublished: "2026-09-21"

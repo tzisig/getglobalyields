@@ -1,6 +1,6 @@
 ---
 slug: us-kuwait-tax-treaty-investors
-title: "US-Kuwait Tax Treaty for Investors: The Basket-Peg Difference (2026)"
+title: "US-Kuwait Tax Treaty for Investors: The Basket-Peg Difference (2027)"
 description: "Kuwait investor guide to US stock taxation. No US-Kuwait tax treaty exists, so full 30% US dividend withholding applies. Kuwait charges 0% personal tax, but unlike its GCC neighbors, the dinar is pegged to a currency basket, not the US dollar alone."
 pubDate: 2026-08-06
 updatedDate: 2026-08-06
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Kuwait Tax Treaty: The Basket-Peg Difference (2026)"
+  metaTitle: "US-Kuwait Tax Treaty: The Basket-Peg Difference (2027)"
   metaDescription: "No US-Kuwait tax treaty means the full 30% withholding on US dividends. Unlike Saudi Arabia, UAE, or Bahrain, the Kuwaiti dinar isn't pegged to the dollar."
-  ogTitle: "US-Kuwait Tax Treaty: The Basket-Peg Difference (2026)"
+  ogTitle: "US-Kuwait Tax Treaty: The Basket-Peg Difference (2027)"
   ogDescription: "No US-Kuwait tax treaty means the full 30% withholding on US dividends. Unlike Saudi Arabia, UAE, or Bahrain, the Kuwaiti dinar isn't pegged to the dollar."
   ogImage: "/images/blog/taxes/us-kuwait-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Kuwait Tax Treaty: The Basket-Peg Difference (2026)"
+  headline: "US-Kuwait Tax Treaty: The Basket-Peg Difference (2027)"
   description: "No US-Kuwait tax treaty means the full 30% withholding on US dividends. Unlike Saudi Arabia, UAE, or Bahrain, the Kuwaiti dinar isn't pegged to the dollar."
   author: "Tzion Sigron"
   datePublished: "2026-08-06"

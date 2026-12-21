@@ -1,6 +1,6 @@
 ---
 slug: us-slovakia-tax-treaty-investors
-title: "US-Slovakia Tax Treaty for Investors: The 1-Year Exemption (2026)"
+title: "US-Slovakia Tax Treaty for Investors: The 1-Year Exemption (2027)"
 description: "US-Slovakia tax treaty guide for individual investors. The 15% dividend rate, the low 7% domestic dividend tax, and why holding NYSE/NASDAQ-listed US stocks for more than a year can make the capital gain fully tax-exempt in Slovakia."
 pubDate: 2026-11-08
 updatedDate: 2026-09-06
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Slovakia: The 1-Year Exemption Explained (2026)"
+  metaTitle: "US-Slovakia: The 1-Year Exemption Explained (2027)"
   metaDescription: "How the US-Slovakia tax treaty caps dividend withholding at 15%. Why holding NYSE/NASDAQ stocks over a year can make the gain fully exempt from Slovak tax."
-  ogTitle: "US-Slovakia Tax Treaty: The 1-Year Exemption Explained (2026)"
+  ogTitle: "US-Slovakia Tax Treaty: The 1-Year Exemption Explained (2027)"
   ogDescription: "How the US-Slovakia tax treaty caps dividend withholding at 15%. Why holding NYSE/NASDAQ stocks over a year can make the gain fully exempt from Slovak tax."
   ogImage: "/images/blog/taxes/us-slovakia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Slovakia Tax Treaty: The 1-Year Exemption Explained (2026)"
+  headline: "US-Slovakia Tax Treaty: The 1-Year Exemption Explained (2027)"
   description: "How the US-Slovakia tax treaty caps dividend withholding at 15%. Why holding NYSE/NASDAQ stocks over a year can make the gain fully exempt from Slovak tax."
   author: "Tzion Sigron"
   datePublished: "2026-11-08"

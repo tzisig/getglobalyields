@@ -1,6 +1,6 @@
 ---
 slug: us-thailand-tax-treaty-investors
-title: "US-Thailand Tax Treaty for Investors: The Remittance Rule Explained (2026)"
+title: "US-Thailand Tax Treaty for Investors: The Remittance Rule Explained (2027)"
 description: "US-Thailand tax treaty guide for individual investors. The 15% dividend rate, and how Thailand's 2024 remittance-basis rule means US investment income isn't taxed by Thailand until you actually bring it into the country."
 pubDate: 2026-10-07
 updatedDate: 2026-08-25
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Thailand Tax Treaty: The Remittance Rule Explained (2026)"
+  metaTitle: "US-Thailand Tax Treaty: The Remittance Rule Explained (2027)"
   metaDescription: "Under the US-Thailand tax treaty, dividends are withheld at 15% rather than 30%. Thailand's 2024 remittance-basis rule means US investment income isn't taxed."
-  ogTitle: "US-Thailand Tax Treaty: The Remittance Rule Explained (2026)"
+  ogTitle: "US-Thailand Tax Treaty: The Remittance Rule Explained (2027)"
   ogDescription: "Under the US-Thailand tax treaty, dividends are withheld at 15% rather than 30%. Thailand's 2024 remittance-basis rule means US investment income isn't taxed."
   ogImage: "/images/blog/taxes/us-thailand-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Thailand Tax Treaty: The Remittance Rule Explained (2026)"
+  headline: "US-Thailand Tax Treaty: The Remittance Rule Explained (2027)"
   description: "Under the US-Thailand tax treaty, dividends are withheld at 15% rather than 30%. Thailand's 2024 remittance-basis rule means US investment income isn't taxed."
   author: "Tzion Sigron"
   datePublished: "2026-10-07"
@@ -122,4 +122,4 @@ The treaty rate is standard - 15% on dividends, claimed with W-8BEN, nothing fur
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [Interactive Brokers Singapore: US Stock Tax Guide](/taxes/us-singapore-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

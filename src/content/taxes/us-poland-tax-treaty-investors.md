@@ -1,6 +1,6 @@
 ---
 slug: us-poland-tax-treaty-investors
-title: "US-Poland Tax Treaty for Investors: 15% Plus the Belka Tax (2026)"
+title: "US-Poland Tax Treaty for Investors: 15% Plus the Belka Tax (2027)"
 description: "US-Poland tax treaty guide for individual investors. The 15% dividend withholding rate, the 19% Belka tax on top, and Interactive Brokers/eToro access for Polish residents."
 pubDate: 2026-11-05
 updatedDate: 2026-09-03
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Poland Tax Treaty: 15% Plus the Belka Tax (2026)"
+  metaTitle: "US-Poland Tax Treaty: 15% Plus the Belka Tax (2027)"
   metaDescription: "How the US-Poland tax treaty caps dividend withholding at 15%, and how Poland's 19% Belka tax applies on top with a credit."
-  ogTitle: "US-Poland Tax Treaty Guide for Investors: 15% + Belka Tax (2026)"
+  ogTitle: "US-Poland Tax Treaty Guide for Investors: 15% + Belka Tax (2027)"
   ogDescription: "How the US-Poland tax treaty caps dividend withholding at 15%, and how Poland's 19% Belka tax applies on top with a credit."
   ogImage: "/images/blog/taxes/us-poland-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Poland Tax Treaty Guide for Investors: 15% + Belka Tax (2026)"
+  headline: "US-Poland Tax Treaty Guide for Investors: 15% + Belka Tax (2027)"
   description: "How the US-Poland tax treaty caps dividend withholding at 15%, and how Poland's 19% Belka tax applies on top with a credit."
   author: "Tzion Sigron"
   datePublished: "2026-11-05"

@@ -17,15 +17,15 @@ draft: false
 readingTime: "8 min read"
 featured: false
 seo:
-  metaTitle: "Municipal Bonds and Foreign Investors: Tax Treatment (2026)"
+  metaTitle: "Municipal Bonds and Foreign Investors: Tax Treatment (2027)"
   metaDescription: "US municipal bond interest is tax-exempt for Americans - and most of that exemption extends to non-US investors too. What's exempt, what needs the portfolio."
-  ogTitle: "Municipal Bonds and Foreign Investors: Tax Treatment (2026)"
+  ogTitle: "Municipal Bonds and Foreign Investors: Tax Treatment (2027)"
   ogDescription: "US municipal bond interest is tax-exempt for Americans - and most of that exemption extends to non-US investors too. What's exempt, what needs the portfolio."
   ogImage: "/images/blog/taxes/municipal-bonds-foreign-investors-tax-treatment.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Municipal Bonds and Foreign Investors: Tax Treatment (2026)"
+  headline: "Municipal Bonds and Foreign Investors: Tax Treatment (2027)"
   description: "US municipal bond interest is tax-exempt for Americans - and most of that exemption extends to non-US investors too. What's exempt, what needs the portfolio."
   author: "Tzion Sigron"
   datePublished: "2026-09-20"

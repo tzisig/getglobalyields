@@ -1,6 +1,6 @@
 ---
 slug: sell-puts-market-crash
-title: "How to Sell Puts During a Market Crash (2026 Guide)"
+title: "How to Sell Puts During a Market Crash (2027 Guide)"
 description: "Selling puts during a market crash. High IV creates rich premiums - how to size positions safely and manage the risks of selling into a falling market."
 pubDate: 2026-05-24
 updatedDate: 2026-05-24
@@ -35,7 +35,6 @@ schema:
       answer: "When markets stabilize and IV falls, the mark-to-market value of your short put drops rapidly even before expiration. This is beneficial for put sellers - you can often close the position for 50-70% of maximum profit much earlier than expiration, freeing up capital for the next trade."
     - question: "Can I do this with individual stocks instead of index ETFs?"
       answer: "Yes, but it adds idiosyncratic risk. During a crash, individual stocks can face company-specific issues on top of market-wide selling. Index puts (SPX, SPY, QQQ) eliminate that risk. If you sell individual stock puts, stick to companies you have done fundamental work on and would genuinely want to own at the strike price."
-
 ---
 
 On April 8, 2025, the S&P 500 was down more than 18% from its February highs. The VIX hit 52. Every financial headline was catastrophic. And a small group of options traders was quietly [selling puts](/options-income/cash-secured-puts-high-iv/) at premiums they had not seen since March 2020 - collecting income that in normal markets would take six months to accumulate, in a single trade.
@@ -50,7 +49,7 @@ This guide covers both sides: how to structure put sales during a crash to captu
 
 This guide is for options traders who already understand the basics of selling puts and want a specific framework for high-volatility, high-fear environments. If you have never sold a put before, start with normal market conditions first - a crash is the worst possible classroom.
 
-It is also relevant for non-US investors, including Israelis trading US options through [IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), where currency exposure adds a layer that most English-language guides ignore entirely.
+It is also relevant for non-US investors, including Israelis trading US options through [IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), where currency exposure adds a layer that most English-language guides ignore entirely.
 
 **This guide is not for:** complete options beginners, traders using margin they do not fully understand, or anyone looking for a get-rich-quick framework. Crash put selling done wrong is one of the fastest ways to lose a large amount of money in a short time.
 
@@ -324,7 +323,7 @@ The strategy mechanics are identical globally. What differs is the platform, cur
 
 ### Broker Access
 
-Most non-US investors sell puts through Interactive Brokers (IBKR Pro). It is the dominant platform for international options traders for good reason: full access to SPX, SPY, QQQ, and individual US options, professional-grade tools, and the lowest FX conversion cost available - approximately $2 per $100,000 converted. [Israeli](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2026/) investors can fund IBKR accounts directly from Israeli bank accounts in ILS, which IBKR converts to USD at near-spot rates.
+Most non-US investors sell puts through Interactive Brokers (IBKR Pro). It is the dominant platform for international options traders for good reason: full access to SPX, SPY, QQQ, and individual US options, professional-grade tools, and the lowest FX conversion cost available - approximately $2 per $100,000 converted. [Israeli](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2027/) investors can fund IBKR accounts directly from Israeli bank accounts in ILS, which IBKR converts to USD at near-spot rates.
 
 ### The Currency Layer (ILS/USD)
 
@@ -336,7 +335,7 @@ Practical approaches: some traders size their US options positions with the curr
 
 ### Israeli Tax Treatment (25%)
 
-Options premium income - and capital gains from closing options positions early - are subject to Israeli capital gains tax at 25% for Israeli residents. This applies to profits on US options traded through international brokers. Losses can offset gains across the same tax year. Israel has a tax treaty with the US, so there is no US withholding on options income for Israeli residents, but [Israeli tax](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/) obligations apply in full.
+Options premium income - and capital gains from closing options positions early - are subject to Israeli capital gains tax at 25% for Israeli residents. This applies to profits on US options traded through international brokers. Losses can offset gains across the same tax year. Israel has a tax treaty with the US, so there is no US withholding on options income for Israeli residents, but [Israeli tax](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/) obligations apply in full.
 
 Consult a tax advisor familiar with both Israeli and US securities taxation before trading US options from Israel - the interaction between treaty provisions and Israeli reporting requirements requires specific guidance.
 

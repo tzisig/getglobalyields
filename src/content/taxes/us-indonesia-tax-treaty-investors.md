@@ -1,6 +1,6 @@
 ---
 slug: us-indonesia-tax-treaty-investors
-title: "US-Indonesia Tax Treaty for Investors: The 15% Portfolio Rate (2026)"
+title: "US-Indonesia Tax Treaty for Investors: The 15% Portfolio Rate (2027)"
 description: "US-Indonesia tax treaty guide for individual investors. The 15% portfolio dividend rate, how Indonesia taxes worldwide income for residents, and Interactive Brokers/eToro access for Indonesian residents."
 pubDate: 2026-08-06
 updatedDate: 2026-08-06
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Indonesia Tax Treaty Guide for Investors: 15% Rate (2026)"
+  metaTitle: "US-Indonesia Tax Treaty Guide for Investors: 15% Rate (2027)"
   metaDescription: "The US-Indonesia tax treaty caps dividend withholding at 15% for individuals. How Indonesia taxes worldwide income, plus IBKR and eToro access details."
-  ogTitle: "US-Indonesia Tax Treaty Guide for Investors: 15% Rate (2026)"
+  ogTitle: "US-Indonesia Tax Treaty Guide for Investors: 15% Rate (2027)"
   ogDescription: "The US-Indonesia tax treaty caps dividend withholding at 15% for individuals. How Indonesia taxes worldwide income, plus IBKR and eToro access details."
   ogImage: "/images/blog/taxes/us-indonesia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Indonesia Tax Treaty Guide for Investors: 15% Rate (2026)"
+  headline: "US-Indonesia Tax Treaty Guide for Investors: 15% Rate (2027)"
   description: "The US-Indonesia tax treaty caps dividend withholding at 15% for individuals. How Indonesia taxes worldwide income, plus IBKR and eToro access details."
   author: "Tzion Sigron"
   datePublished: "2026-08-06"
@@ -157,4 +157,4 @@ The treaty side is standard and solved once W-8BEN is filed: 15% on dividends, n
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [Interactive Brokers Singapore: US Stock Tax Guide](/taxes/us-singapore-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

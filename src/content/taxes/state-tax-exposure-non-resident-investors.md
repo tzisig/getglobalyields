@@ -1,6 +1,6 @@
 ---
 slug: state-tax-exposure-non-resident-investors
-title: "State Tax Exposure for Non-Resident Investors (2026)"
+title: "State Tax Exposure for Non-Resident Investors (2027)"
 description: "Federal tax gets all the attention, but non-US investors sometimes worry a broker's state of registration - New York for many, Illinois for Interactive Brokers - creates a separate state tax obligation. Generally it doesn't, and here's the actual dividing line."
 pubDate: 2026-09-22
 updatedDate: 2026-08-05
@@ -17,15 +17,15 @@ draft: false
 readingTime: "8 min read"
 featured: false
 seo:
-  metaTitle: "State Tax Exposure for Non-Resident Investors (2026)"
+  metaTitle: "State Tax Exposure for Non-Resident Investors (2027)"
   metaDescription: "Does your broker's state of registration create a state tax obligation? Generally no - the dividing line is your own presence or property in that state."
-  ogTitle: "State Tax Exposure for Non-Resident Investors (2026)"
+  ogTitle: "State Tax Exposure for Non-Resident Investors (2027)"
   ogDescription: "Does your broker's state of registration create a state tax obligation? Generally no - the dividing line is your own presence or property in that state."
   ogImage: "/images/blog/taxes/state-tax-exposure-non-resident-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "State Tax Exposure for Non-Resident Investors (2026)"
+  headline: "State Tax Exposure for Non-Resident Investors (2027)"
   description: "Does your broker's state of registration create a state tax obligation? Generally no - the dividing line is your own presence or property in that state."
   author: "Tzion Sigron"
   datePublished: "2026-09-22"

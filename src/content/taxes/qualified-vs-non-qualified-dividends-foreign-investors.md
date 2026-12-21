@@ -17,15 +17,15 @@ draft: false
 readingTime: "7 min read"
 featured: false
 seo:
-  metaTitle: "Qualified vs Non-Qualified Dividends Abroad (2026)"
+  metaTitle: "Qualified vs Non-Qualified Dividends Abroad (2027)"
   metaDescription: "The qualified/non-qualified dividend distinction that matters so much to US taxpayers is almost entirely irrelevant for non-US investors."
-  ogTitle: "Qualified vs Non-Qualified Dividends for Foreign Investors (2026)"
+  ogTitle: "Qualified vs Non-Qualified Dividends for Foreign Investors (2027)"
   ogDescription: "The qualified/non-qualified dividend distinction that matters so much to US taxpayers is almost entirely irrelevant for non-US investors."
   ogImage: "/images/blog/taxes/qualified-vs-non-qualified-dividends-foreign-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Qualified vs Non-Qualified Dividends for Foreign Investors (2026)"
+  headline: "Qualified vs Non-Qualified Dividends for Foreign Investors (2027)"
   description: "The qualified/non-qualified dividend distinction that matters so much to US taxpayers is almost entirely irrelevant for non-US investors."
   author: "Tzion Sigron"
   datePublished: "2026-09-20"

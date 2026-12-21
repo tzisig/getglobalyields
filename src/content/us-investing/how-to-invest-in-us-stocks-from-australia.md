@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-australia
-title: "Invest in US Growth Stocks from Australia: 2026 Guide"
+title: "Invest in US Growth Stocks from Australia: 2027 Guide"
 description: "How to invest in US growth stocks from Australia: broker comparison, W-8BEN, CGT rules, SMSF considerations, and the 2027 CGT changes to know."
 pubDate: 2026-05-23
 updatedDate: 2026-10-25
@@ -31,7 +31,7 @@ Most Australians who want to buy Apple or Nvidia spend too long asking whether t
 
 The first question has a short answer: yes, Australians can buy US stocks freely. No restrictions, no special approvals, no US address required. The second question is where the real money is either kept or quietly lost - and it comes down to one number most brokers bury in the fine print.
 
-That number is the FX conversion fee. Every time you move AUD into USD to fund a [US brokerage account](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/), your broker takes a cut. The difference between the cheapest and most expensive platforms on this list is over $480 on a single $50,000 deposit. Do that annually for ten years and reinvest the difference, and you are talking about a gap that would make most investors choose differently.
+That number is the FX conversion fee. Every time you move AUD into USD to fund a [US brokerage account](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/), your broker takes a cut. The difference between the cheapest and most expensive platforms on this list is over $480 on a single $50,000 deposit. Do that annually for ten years and reinvest the difference, and you are talking about a gap that would make most investors choose differently.
 
 Here is how to set it up properly - and how to make sure you are not the one leaving money on the table.
 
@@ -61,7 +61,7 @@ Every major Australian broker handles the W-8BEN electronically during onboardin
 
 ## Choosing a Broker
 
-Six platforms are worth serious consideration in 2026. They differ on three things that actually matter: the per-trade commission, the FX conversion fee, and how your assets are held.
+Six platforms are worth serious consideration in 2027. They differ on three things that actually matter: the per-trade commission, the FX conversion fee, and how your assets are held.
 
 On custody: CHESS sponsorship applies to ASX-listed securities only. US stocks held through any Australian broker sit in a custodial arrangement - standard across the entire industry. What matters is that the broker holds an ASIC licence and that you understand who their US clearing partner is.
 
@@ -69,7 +69,7 @@ On custody: CHESS sponsorship applies to ASX-listed securities only. US stocks h
 
 ### Interactive Brokers (IBKR)
 
-For anyone investing serious money and making regular contributions, [IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) is the answer - and the FX conversion is the reason.
+For anyone investing serious money and making regular contributions, [IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) is the answer - and the FX conversion is the reason.
 
 Using manual FX conversion through the IBKR Client Portal's "Convert Currency" tab, the fee is 0.002% with a minimum of USD $2.00. The commission itself is trivial at these sizes, so the USD $2 minimum is what you actually pay - roughly AUD $3 on a $10,000 deposit and the same roughly AUD $3 on a $50,000 one. Every other platform on this list charges between $250 and $500 for the same deposit.
 

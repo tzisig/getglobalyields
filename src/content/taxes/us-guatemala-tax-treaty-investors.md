@@ -1,6 +1,6 @@
 ---
 slug: us-guatemala-tax-treaty-investors
-title: "US-Guatemala Tax Treaty for Investors: Territorial Tax, Stable Quetzal (2026)"
+title: "US-Guatemala Tax Treaty for Investors: Territorial Tax, Stable Quetzal (2027)"
 description: "Guatemala investor guide to US stock taxation. No US-Guatemala tax treaty exists, so full 30% US dividend withholding applies. Guatemala's territorial system exempts foreign dividends and gains, and the quetzal is one of Latin America's most stable currencies."
 pubDate: 2026-10-06
 updatedDate: 2026-08-25
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Guatemala: Territorial Tax, Stable Quetzal (2026)"
+  metaTitle: "US-Guatemala: Territorial Tax, Stable Quetzal (2027)"
   metaDescription: "Guatemala has no US tax treaty, so dividends carry the full 30% withholding. Guatemala's territorial system exempts foreign income, and the quetzal is."
-  ogTitle: "US-Guatemala Tax Treaty: Territorial Tax, Stable Quetzal (2026)"
+  ogTitle: "US-Guatemala Tax Treaty: Territorial Tax, Stable Quetzal (2027)"
   ogDescription: "Guatemala has no US tax treaty, so dividends carry the full 30% withholding. Guatemala's territorial system exempts foreign income, and the quetzal is."
   ogImage: "/images/blog/taxes/us-guatemala-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Guatemala Tax Treaty: Territorial Tax, Stable Quetzal (2026)"
+  headline: "US-Guatemala Tax Treaty: Territorial Tax, Stable Quetzal (2027)"
   description: "Guatemala has no US tax treaty, so dividends carry the full 30% withholding. Guatemala's territorial system exempts foreign income, and the quetzal is."
   author: "Tzion Sigron"
   datePublished: "2026-10-06"
@@ -105,7 +105,7 @@ Both Interactive Brokers and eToro are open to Guatemalan applicants.
 - [ ] Expect 30% US withholding on every dividend payment, with no treaty-based reduction available
 - [ ] Don't expect a Guatemalan-side tax filing obligation on US dividend or capital gains income - Guatemala's territorial system exempts both
 - [ ] Budget with reasonable confidence in GTQ-USD conversion stability, though not the certainty of an officially fixed peg
-- [ ] Confirm current account-opening requirements with Interactive Brokers, eToro, or [XTB](/best-brokers/xtb-review-2026/) before applying
+- [ ] Confirm current account-opening requirements with Interactive Brokers, eToro, or [XTB](/best-brokers/xtb-review-2027/) before applying
 
 ---
 

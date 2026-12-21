@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-uae
-title: "How to Invest in US Stocks from the UAE (2026 Guide)"
+title: "How to Invest in US Stocks from the UAE (2027 Guide)"
 description: "How to invest in US stocks from the UAE: broker options, W-8BEN, the 30% withholding reality, and buying VOO and VTI from Dubai or Abu Dhabi."
 pubDate: 2026-08-06
 updatedDate: 2026-08-06
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from UAE"
-  - "Dubai ETF investing 2026"
+  - "Dubai ETF investing 2027"
   - "Interactive Brokers UAE"
   - "IBKR Dubai"
   - "eToro UAE"
@@ -33,14 +33,13 @@ schema:
       answer: "Interactive Brokers, eToro (regulated via the ADGM), and Saxo Bank are all confirmed to accept UAE residents for account opening."
     - question: "I'm a US citizen living in Dubai - does any of this apply to me?"
       answer: "Not in the same way. US citizens and Green Card holders remain taxable by the US on worldwide income regardless of UAE residence, independent of the treaty and withholding rules described here. Consult a cross-border tax professional if this applies to you."
-
 ---
 
 Most guides to investing in US stocks assume a home country with an income tax system and a tax treaty with the US. Neither assumption fits the UAE. There is no US-UAE tax treaty, and the UAE itself has no personal income tax at all - two facts that pull in opposite directions and are worth understanding together rather than separately.
 
 This guide covers what that combination actually means for a Dubai or Abu Dhabi resident, which brokers work, and the one form that is still worth filing even though it will not lower your withholding rate.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -94,11 +93,11 @@ In short: filing W-8BEN will not change the number on Karim's dividend statement
 
 ## Step 4: Which Broker Works From the UAE
 
-**Interactive Brokers (IBKR)** is consistently rated the strongest option for UAE residents investing seriously - low commissions, direct access to US-listed stocks and ETFs, and confirmed acceptance of UAE residents for account opening. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+**Interactive Brokers (IBKR)** is consistently rated the strongest option for UAE residents investing seriously - low commissions, direct access to US-listed stocks and ETFs, and confirmed acceptance of UAE residents for account opening. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
-**eToro** is regulated in the UAE through the Abu Dhabi Global Market (ADGM), offers zero-commission ETF trading, and has a lower barrier to entry - a $100 minimum deposit is commonly cited. A solid choice for a first account or a simpler, app-first experience. [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**eToro** is regulated in the UAE through the Abu Dhabi Global Market (ADGM), offers zero-commission ETF trading, and has a lower barrier to entry - a $100 minimum deposit is commonly cited. A solid choice for a first account or a simpler, app-first experience. [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
-**Saxo Bank** is also available to UAE residents and offers a broader product range and stronger research tools than the app-first platforms, at a higher cost structure. [See our full Saxo Bank review →](/best-brokers/saxo-bank-review-2026/)
+**Saxo Bank** is also available to UAE residents and offers a broader product range and stronger research tools than the app-first platforms, at a higher cost structure. [See our full Saxo Bank review →](/best-brokers/saxo-bank-review-2027/)
 
 **One point specific to expats:** brokers operating in the UAE participate in FATCA and CRS international reporting, meaning account information can be reported to your country of citizenship, not just your country of residence. UAE tax residency does not override a citizenship-based tax system elsewhere - most relevantly, US citizens and Green Card holders remain fully taxable by the US on worldwide income regardless of living in Dubai.
 
@@ -160,8 +159,8 @@ Karim opens his account, funds it in USD (the UAE dirham's peg to the dollar rem
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_UAE] -->
-<!-- Anchor text: "Compare the best brokers for UAE investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no UAE-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for UAE investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no UAE-specific page exists yet) -->
 
 ---
 

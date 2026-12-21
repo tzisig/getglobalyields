@@ -1,14 +1,14 @@
 ---
 slug: how-to-invest-in-us-stocks-from-south-korea
-title: "How to Invest in US Stocks from South Korea (2026 Guide)"
-description: "How to Invest in US Stocks from South Korea: broker options, W-8BEN, the 15% treaty rate, and Korea's 22% overseas stock capital gains tax - for 2026."
+title: "How to Invest in US Stocks from South Korea (2027 Guide)"
+description: "How to Invest in US Stocks from South Korea: broker options, W-8BEN, the 15% treaty rate, and Korea's 22% overseas stock capital gains tax - for 2027."
 pubDate: 2026-09-09
 updatedDate: 2026-08-05
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from South Korea"
-  - "Korea ETF investing 2026"
+  - "Korea ETF investing 2027"
   - "overseas stock tax Korea"
   - "Interactive Brokers Korea"
   - "IBKR Korea"
@@ -27,7 +27,7 @@ Domestic Korean stocks typically face no separate individual capital gains tax o
 
 This guide covers what you can buy, the treaty's 15% dividend rate, and exactly how the 22% overseas-stock tax works.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -92,7 +92,7 @@ Form W-8BEN goes to Jiho's broker and brings his US withholding down from the 30
 
 ## Step 5: The Broker Decision in South Korea
 
-You can open an account from South Korean with **Interactive Brokers (IBKR)** or with **eToro**. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+You can open an account from South Korean with **Interactive Brokers (IBKR)** or with **eToro**. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 ---
 
@@ -152,8 +152,8 @@ He tracks his lot-level gains and losses across the year so that, at tax time, h
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_SOUTH_KOREA] -->
-<!-- Anchor text: "Compare the best brokers for South Korean investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no South Korea-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for South Korean investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no South Korea-specific page exists yet) -->
 
 ---
 

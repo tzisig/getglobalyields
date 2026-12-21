@@ -17,15 +17,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Tax Treaty Tie-Breaker Rules Explained (2026)"
+  metaTitle: "Tax Treaty Tie-Breaker Rules Explained (2027)"
   metaDescription: "If two countries both claim you as a tax resident, Article 4 tie-breaker rules decide which one wins. Permanent home, center of vital interests, habitual."
-  ogTitle: "Tax Treaty Tie-Breaker Rules Explained (2026)"
+  ogTitle: "Tax Treaty Tie-Breaker Rules Explained (2027)"
   ogDescription: "If two countries both claim you as a tax resident, Article 4 tie-breaker rules decide which one wins. Permanent home, center of vital interests, habitual."
   ogImage: "/images/blog/taxes/tax-treaty-tie-breaker-rules-explained.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Tax Treaty Tie-Breaker Rules Explained (2026)"
+  headline: "Tax Treaty Tie-Breaker Rules Explained (2027)"
   description: "If two countries both claim you as a tax resident, Article 4 tie-breaker rules decide which one wins. Permanent home, center of vital interests, habitual."
   author: "Tzion Sigron"
   datePublished: "2026-09-16"

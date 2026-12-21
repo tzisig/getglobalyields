@@ -16,7 +16,7 @@ tags:
   - "selling premium TQQQ"
   - "TQQQ IV rank"
   - "TQQQ vs QQQ options"
-  - "options volatility strategies 2026"
+  - "options volatility strategies 2027"
 heroImage: "/images/blog/options-income/tqqq-implied-volatility-strategies.webp"
 heroImageWidth: 840
 heroImageHeight: 560
@@ -133,7 +133,7 @@ Rolling works when you believe the trend will continue but may pause. If you bel
 
 An iron condor sells both an OTM put spread and an OTM call spread simultaneously, collecting credit from both sides while defining the maximum loss on each wing. It profits when TQQQ stays within a set price range through expiration.
 
-**The realistic win rate data:** Iron condors using 15-20 delta short strikes with 30-45 DTE show a theoretical win rate of 65-70%. [Tastytrade](/best-brokers/tastytrade-review-2026/) research across 4,872 trades from 2005 to 2019 found that closing positions at 50% of maximum profit - rather than holding to expiration - improved the win rate to 78-83% with substantially lower variance. The 50% management rule is not optional on TQQQ; it is a core part of making this strategy viable on a leveraged instrument.
+**The realistic win rate data:** Iron condors using 15-20 delta short strikes with 30-45 DTE show a theoretical win rate of 65-70%. [Tastytrade](/best-brokers/tastytrade-review-2027/) research across 4,872 trades from 2005 to 2019 found that closing positions at 50% of maximum profit - rather than holding to expiration - improved the win rate to 78-83% with substantially lower variance. The 50% management rule is not optional on TQQQ; it is a core part of making this strategy viable on a leveraged instrument.
 
 **Strike selection for TQQQ condors:**
 

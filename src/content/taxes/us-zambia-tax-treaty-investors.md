@@ -1,6 +1,6 @@
 ---
 slug: us-zambia-tax-treaty-investors
-title: "US-Zambia Tax Treaty for Investors: 0% Gains, 15% Dividends (2026)"
+title: "US-Zambia Tax Treaty for Investors: 0% Gains, 15% Dividends (2027)"
 description: "Zambia investor guide to US stock taxation. No US-Zambia tax treaty exists, so full 30% US dividend withholding applies. Zambia charges 0% capital gains tax on any source, but taxes residents' foreign dividends at 15%, self-declared."
 pubDate: 2026-10-04
 updatedDate: 2026-08-24
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Zambia Tax Treaty: 0% Gains, 15% Dividends (2026)"
+  metaTitle: "US-Zambia Tax Treaty: 0% Gains, 15% Dividends (2027)"
   metaDescription: "Absent a US-Zambia tax treaty, every US dividend is withheld at 30%. Zambia charges 0% capital gains tax, but taxes residents' foreign dividends at 15%."
-  ogTitle: "US-Zambia Tax Treaty: 0% Gains, 15% Dividends (2026)"
+  ogTitle: "US-Zambia Tax Treaty: 0% Gains, 15% Dividends (2027)"
   ogDescription: "Absent a US-Zambia tax treaty, every US dividend is withheld at 30%. Zambia charges 0% capital gains tax, but taxes residents' foreign dividends at 15%."
   ogImage: "/images/blog/taxes/us-zambia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Zambia Tax Treaty: 0% Gains, 15% Dividends (2026)"
+  headline: "US-Zambia Tax Treaty: 0% Gains, 15% Dividends (2027)"
   description: "Absent a US-Zambia tax treaty, every US dividend is withheld at 30%. Zambia charges 0% capital gains tax, but taxes residents' foreign dividends at 15%."
   author: "Tzion Sigron"
   datePublished: "2026-10-04"

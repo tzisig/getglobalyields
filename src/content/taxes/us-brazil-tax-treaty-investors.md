@@ -1,6 +1,6 @@
 ---
 slug: us-brazil-tax-treaty-investors
-title: "Investing in US Stocks from Brazil: No Treaty, But a Real Tax Credit (2026)"
+title: "Investing in US Stocks from Brazil: No Treaty, But a Real Tax Credit (2027)"
 description: "No US-Brazil tax treaty exists, so US dividends are withheld at the full 30%. But Brazil officially recognizes tax reciprocity with the US, meaning the withholding is still creditable. IOF rates, capital gains, and broker access covered."
 pubDate: 2026-09-03
 updatedDate: 2026-08-11
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Brazil: No Treaty, But a Real Tax Credit (2026)"
+  metaTitle: "US-Brazil: No Treaty, But a Real Tax Credit (2027)"
   metaDescription: "No US-Brazil tax treaty exists, so 30% US dividend withholding applies. But Brazil officially recognizes reciprocity with the US, so it's still creditable."
-  ogTitle: "US Brazil Tax Treaty: No Agreement, But a Real Tax Credit (2026)"
+  ogTitle: "US Brazil Tax Treaty: No Agreement, But a Real Tax Credit (2027)"
   ogDescription: "No US-Brazil tax treaty exists, so 30% US dividend withholding applies. But Brazil officially recognizes reciprocity with the US, so it's still creditable."
   ogImage: "/images/blog/taxes/us-brazil-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US Brazil Tax Treaty: No Agreement, But a Real Tax Credit (2026)"
+  headline: "US Brazil Tax Treaty: No Agreement, But a Real Tax Credit (2027)"
   description: "No US-Brazil tax treaty exists, so 30% US dividend withholding applies. But Brazil officially recognizes reciprocity with the US, so it's still creditable."
   author: "Tzion Sigron"
   datePublished: "2026-09-03"
@@ -140,4 +140,4 @@ No treaty means the 30% US withholding rate is fixed and not something a form ca
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [Investing in US Stocks from Uganda](/taxes/us-uganda-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

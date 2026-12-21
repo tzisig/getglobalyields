@@ -1,6 +1,6 @@
 ---
 slug: us-chile-tax-treaty-investors
-title: "US-Chile Tax Treaty for Investors: New Since 2024 (2026 Guide)"
+title: "US-Chile Tax Treaty for Investors: New Since 2024 (2027 Guide)"
 description: "The US-Chile tax treaty only entered into force December 19, 2023, after decades of delay - effective for withholding since February 1, 2024. The 15% dividend rate, pension fund exemption, and Interactive Brokers/eToro access for Chilean residents."
 pubDate: 2026-09-07
 updatedDate: 2026-08-12
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Chile Tax Treaty: New Since 2024, 15% Rate (2026)"
+  metaTitle: "US-Chile Tax Treaty: New Since 2024, 15% Rate (2027)"
   metaDescription: "The US-Chile tax treaty entered into force December 19, 2023 after decades of delay. The 15% dividend rate, pension fund exemption, and IBKR/eToro access."
-  ogTitle: "US-Chile Tax Treaty: New Since 2024, 15% Rate Explained (2026)"
+  ogTitle: "US-Chile Tax Treaty: New Since 2024, 15% Rate Explained (2027)"
   ogDescription: "The US-Chile tax treaty entered into force December 19, 2023 after decades of delay. The 15% dividend rate, pension fund exemption, and IBKR/eToro access."
   ogImage: "/images/blog/taxes/us-chile-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Chile Tax Treaty: New Since 2024, 15% Rate Explained (2026)"
+  headline: "US-Chile Tax Treaty: New Since 2024, 15% Rate Explained (2027)"
   description: "The US-Chile tax treaty entered into force December 19, 2023 after decades of delay. The 15% dividend rate, pension fund exemption, and IBKR/eToro access."
   author: "Tzion Sigron"
   datePublished: "2026-09-07"

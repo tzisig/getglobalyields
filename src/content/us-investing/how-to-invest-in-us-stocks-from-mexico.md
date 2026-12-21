@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-mexico
-title: "How to Invest in US Stocks from Mexico (2026 Guide)"
+title: "How to Invest in US Stocks from Mexico (2027 Guide)"
 description: "How to Invest in US Stocks from Mexico: broker options, W-8BEN, the 10% treaty dividend rate, and why the BMV's capital gains rate doesn't apply."
 pubDate: 2026-08-11
 updatedDate: 2026-08-11
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Mexico"
-  - "Mexico ETF investing 2026"
+  - "Mexico ETF investing 2027"
   - "Interactive Brokers Mexico"
   - "IBKR Mexico"
   - "eToro Mexico"
@@ -33,14 +33,13 @@ schema:
       answer: "No. Foreign brokers like Interactive Brokers do not withhold Mexican tax or report to SAT. Calculating, converting to pesos, and filing is entirely your responsibility."
     - question: "Which brokers accept Mexican residents?"
       answer: "Interactive Brokers and eToro are both confirmed to accept Mexican residents for account opening."
-
 ---
 
 Mexican investors accustomed to trading on the Bolsa Mexicana de Valores (BMV) are used to a favorable, flat 10% tax on net gains. The natural assumption - that the same rate applies to gains on US stocks bought through a foreign broker - is wrong, and it is one of the more costly misreadings of Mexican tax law among investors moving into US markets.
 
 This guide covers the treaty's genuinely good dividend rate, the capital gains distinction that catches BMV-accustomed investors off guard, and the self-assessment reality of investing through a foreign broker.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -107,7 +106,7 @@ Keep the broker's Form 1042-S (issued by March 15 each year) as documentation of
 
 ## Step 5: The Broker Decision in Mexico
 
-Mexican is supported for account opening at **Interactive Brokers (IBKR)** and **eToro**. Neither changes the treaty rate or the self-assessment obligation - those are functions of the treaty and Mexican domestic law, not broker choice. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+Mexican is supported for account opening at **Interactive Brokers (IBKR)** and **eToro**. Neither changes the treaty rate or the self-assessment obligation - those are functions of the treaty and Mexican domestic law, not broker choice. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 ---
 
@@ -168,8 +167,8 @@ She keeps a running log of trades and dividend payments in pesos, converted at t
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_MEXICO] -->
-<!-- Anchor text: "Compare the best brokers for Mexican investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Mexico-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Mexican investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Mexico-specific page exists yet) -->
 
 ---
 

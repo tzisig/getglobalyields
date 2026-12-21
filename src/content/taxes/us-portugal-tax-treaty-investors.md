@@ -1,6 +1,6 @@
 ---
 slug: us-portugal-tax-treaty-investors
-title: "US-Portugal Tax Treaty for Investors: NHR Is Closed - What Now (2026)"
+title: "US-Portugal Tax Treaty for Investors: NHR Is Closed - What Now (2027)"
 description: "US-Portugal tax treaty guide for individual investors. The 15% dividend rate, why the NHR regime is closed to new applicants and its narrow IFICI replacement doesn't work like the old scheme, and Interactive Brokers/eToro access."
 pubDate: 2026-11-05
 updatedDate: 2026-09-03
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Portugal Tax Treaty: NHR Is Closed, What Now (2026)"
+  metaTitle: "US-Portugal Tax Treaty: NHR Is Closed, What Now (2027)"
   metaDescription: "US dividends reaching Portugal residents are withheld at the 15% treaty rate. Why NHR closed to new applicants in 2024 and its narrow IFICI replacement works."
-  ogTitle: "US-Portugal Tax Treaty: NHR Is Closed, What Now (2026)"
+  ogTitle: "US-Portugal Tax Treaty: NHR Is Closed, What Now (2027)"
   ogDescription: "US dividends reaching Portugal residents are withheld at the 15% treaty rate. Why NHR closed to new applicants in 2024 and its narrow IFICI replacement works."
   ogImage: "/images/blog/taxes/us-portugal-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Portugal Tax Treaty: NHR Is Closed, What Now (2026)"
+  headline: "US-Portugal Tax Treaty: NHR Is Closed, What Now (2027)"
   description: "US dividends reaching Portugal residents are withheld at the 15% treaty rate. Why NHR closed to new applicants in 2024 and its narrow IFICI replacement works."
   author: "Tzion Sigron"
   datePublished: "2026-11-05"

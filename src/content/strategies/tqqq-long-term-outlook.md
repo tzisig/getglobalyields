@@ -1,6 +1,6 @@
 ---
 slug: tqqq-long-term-outlook
-title: "TQQQ Long-Term Outlook: Bull & Bear Scenarios for 2026+"
+title: "TQQQ Long-Term Outlook: Bull & Bear Scenarios for 2027+"
 description: "TQQQ long-term outlook across bull and bear scenarios. Volatility decay math, historical drawdowns, and realistic return expectations for non-US investors."
 pubDate: 2026-05-31
 updatedDate: 2026-05-31
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["Strategies"]
 tags:
   - "TQQQ Long-Term Outlook"
-  - "TQQQ 2026"
+  - "TQQQ 2027"
   - "leveraged ETF long term"
   - "TQQQ performance history"
   - "Nasdaq 100 outlook"
@@ -35,7 +35,6 @@ schema:
       answer: "Tax-advantaged account wherever possible. TQQQ's compounding is severely hampered by annual capital gains taxes in taxable accounts - both from any rebalancing or position management activity and from the forced realization of gains if shares are sold. In a Roth IRA (US) or equivalent tax-sheltered account, all gains compound without annual tax drag. For non-US investors, the equivalent local account structure applies. The difference in final portfolio value between a taxable and tax-sheltered TQQQ position over 15+ years is substantial."
     - question: "What percentage of a portfolio should TQQQ represent?"
       answer: "There is no universal answer, but a useful framework: TQQQ should represent no more than the percentage of your portfolio where an 80% loss in that position would not materially impair your financial life or force you to sell other assets. For most investors, that is a small single-digit percentage of total assets. For investors with a high risk tolerance, a long time horizon, and demonstrated behavioral resilience through past drawdowns, it may be higher. The right size is the one you can actually hold through a severe bear market - not the one that maximizes expected return in a spreadsheet."
-
 ---
 
 <!-- RELATED POSTS: "QQQ 225-Day Moving Average Strategy", "Leveraged ETF Rebalancing: How to Reduce Decay", "TQQQ Covered Calls and Cash-Secured Puts" -->

@@ -10,9 +10,9 @@ const reviews = BEST_BROKERS_HUB.filter(e => e.kind === 'review');
 const guides  = BEST_BROKERS_HUB.filter(e => e.kind === 'guide');
 
 const topPickSlugs = [
-  'interactive-brokers-review-2026-the-best-broker-for-international-investors',
-  'etoro-review-2026',
-  'saxo-bank-review-2026'
+  'interactive-brokers-review-2027-the-best-broker-for-international-investors',
+  'etoro-review-2027',
+  'saxo-bank-review-2027'
 ];
 
 const otherReviews = allBrokerPosts.filter(post => {
@@ -24,19 +24,19 @@ console.log(`[best-brokers] Total entries found: ${allBrokerPosts.length}`);
 console.log(`[best-brokers] Entries after excluding Top Picks: ${otherReviews.length}`);
 
 const brokerMeta: Record<string, { initials: string; tagline: string; tags: string[]; bestFor: string }> = {
-  'interactive-brokers-review-2026-the-best-broker-for-international-investors': {
+  'interactive-brokers-review-2027-the-best-broker-for-international-investors': {
     initials: 'IB',
     bestFor: 'Best Overall',
     tagline: 'Ultra-low fees, 150+ global markets, best-in-class FX conversion. The long-term choice for serious international investors.',
     tags: ['Lowest Fees', 'US Options', 'FX Optimized', '200+ Countries'],
   },
-  'etoro-review-2026': {
+  'etoro-review-2027': {
     initials: 'eT',
     bestFor: 'Best for Beginners',
     tagline: 'Social and copy trading, zero-commission stocks. Available in 140+ countries with a low $50 minimum deposit.',
     tags: ['Copy Trading', 'Zero Commission', '140+ Countries'],
   },
-  'saxo-bank-review-2026': {
+  'saxo-bank-review-2027': {
     initials: 'SB',
     bestFor: 'Best for High Net Worth',
     tagline: 'Institutional research, 70,000+ instruments, multi-currency accounts. Fees drop sharply at Platinum ($200k+) and VIP ($1M+).',
@@ -45,15 +45,15 @@ const brokerMeta: Record<string, { initials: string; tagline: string; tags: stri
 };
 
 const guideIcons: Record<string, string> = {
-  'how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide': '📋',
-  'best-brokers-international-investors-2026': '🌍',
+  'how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide': '📋',
+  'best-brokers-international-investors-2027': '🌍',
 };
 
 const allEntries = [...reviews, ...guides];
 const collectionSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Best Brokers for International Trading (2026)",
+  "name": "Best Brokers for International Trading (2027)",
   "description": "Independent reviews of the best brokers worldwide for international trading - IBKR, eToro, Saxo, Firstrade, tastytrade, XTB: account opening, W-8BEN, FX costs.",
   "url": "https://getglobalyields.com/best-brokers/",
   "mainEntity": {
@@ -69,7 +69,7 @@ const collectionSchema = {
 ---
 
 <BaseLayout
-  title="Best Brokers for International Trading (2026)"
+  title="Best Brokers for International Trading (2027)"
   description="Independent reviews of the best brokers worldwide for international trading - IBKR, eToro, Saxo, Firstrade, tastytrade, XTB: account opening, W-8BEN, FX costs."
 >
 
@@ -77,7 +77,7 @@ const collectionSchema = {
   <div class="bg-gradient-to-b from-primary-800 to-primary-900 border-b border-primary-700">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 max-w-3xl text-center">
       <span class="inline-block mb-5 rounded-full border border-accent-500/30 bg-accent-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-accent-500">
-        Updated 2026 · Non-US Investors
+        Updated 2027 · Non-US Investors
       </span>
       <h1 class="text-4xl md:text-5xl font-bold text-slate-100 mb-5 tracking-tight leading-tight">
         Broker Reviews for Non-US Investors
@@ -86,10 +86,10 @@ const collectionSchema = {
         In-depth broker reviews, step-by-step guides, and comparisons - everything a non-US investor needs to open and manage a US brokerage account.
       </p>
       <a
-        href="/best-brokers/best-brokers-international-investors-2026/"
+        href="/best-brokers/best-brokers-international-investors-2027/"
         class="inline-flex items-center gap-2 rounded-lg border border-accent-500/40 bg-accent-500/10 px-5 py-3 text-sm font-semibold text-accent-500 hover:bg-accent-500/20 transition"
       >
-        Looking for the best brokers worldwide? See our 6 best brokers for 2026 →
+        Looking for the best brokers worldwide? See our 6 best brokers for 2027 →
       </a>
     </div>
   </div>

@@ -1,14 +1,14 @@
 ---
 slug: how-to-invest-in-us-stocks-from-spain
-title: "How to Invest in US Stocks from Spain (2026 Guide)"
-description: "How to Invest in US Stocks from Spain. Broker options, W-8BEN, Modelo 720, and UCITS vs US ETFs - explained clearly for 2026."
+title: "How to Invest in US Stocks from Spain (2027 Guide)"
+description: "How to Invest in US Stocks from Spain. Broker options, W-8BEN, Modelo 720, and UCITS vs US ETFs - explained clearly for 2027."
 pubDate: 2026-08-06
 updatedDate: 2026-08-06
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Spain"
-  - "Spain ETF investing 2026"
+  - "Spain ETF investing 2027"
   - "Modelo 720 US stocks"
   - "Interactive Brokers Spain"
   - "XTB Spain"
@@ -33,14 +33,13 @@ schema:
       answer: "Spain's savings income scale runs from 19% (up to €6,000) to 30% (above €300,000), applied to combined dividends and capital gains. A foreign tax credit is available for the 15% US withholding already paid."
     - question: "Do I need an NIE to open a brokerage account in Spain?"
       answer: "Most brokers require it if you are a foreign resident, since it is Spain's standard identification number for non-Spanish nationals dealing with any financial institution."
-
 ---
 
 Most guides to investing in US stocks are written for Americans, and most of what shows up when you search from Spain either recommends ETFs you cannot actually buy as an EU retail investor or skips the one filing requirement that carries real penalty exposure: Modelo 720. Neither omission is helpful.
 
 This guide covers what you can buy, how Spanish tax actually works for a US stock portfolio, the Modelo 720 obligation most new investors do not know exists, and which brokers are worth using.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -114,11 +113,11 @@ For UCITS ETFs like CSPX and VWCE, the reduced rate is already built into the fu
 
 ## Step 5: Broker Selection for Spain Residents
 
-**Interactive Brokers (IBKR)** is available to Spanish residents and is a strong choice for larger portfolios - low commissions and broad global market access. It is not directly licensed by the CNMV but operates in Spain under its Ireland-regulated European passport, and is registered with the CNMV as a foreign investment services firm. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+**Interactive Brokers (IBKR)** is available to Spanish residents and is a strong choice for larger portfolios - low commissions and broad global market access. It is not directly licensed by the CNMV but operates in Spain under its Ireland-regulated European passport, and is registered with the CNMV as a foreign investment services firm. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
-**XTB** operates a CNMV-registered Spanish branch (XTB S.A., Sucursal en España), giving it direct local regulatory standing rather than an EU passport arrangement. It offers commission-free investing on many ETFs and stocks below a monthly turnover threshold, and Spanish-language support. [See our full XTB review →](/best-brokers/xtb-review-2026/)
+**XTB** operates a CNMV-registered Spanish branch (XTB S.A., Sucursal en España), giving it direct local regulatory standing rather than an EU passport arrangement. It offers commission-free investing on many ETFs and stocks below a monthly turnover threshold, and Spanish-language support. [See our full XTB review →](/best-brokers/xtb-review-2027/)
 
-**eToro** is also confirmed to accept Spanish residents, with a simpler app-first interface and a narrower product range than IBKR. [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**eToro** is also confirmed to accept Spanish residents, with a simpler app-first interface and a narrower product range than IBKR. [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 Most brokers operating in Spain will ask for an **NIE (Número de Identidad de Extranjero)** during account opening if you are a foreign resident - Spain's standard identification number for non-Spanish nationals interacting with any financial institution or public body. Spanish nationals use their DNI instead.
 
@@ -181,8 +180,8 @@ She opens her account, files her W-8BEN, and buys her first two ETFs in an after
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_SPAIN] -->
-<!-- Anchor text: "Compare the best brokers for Spanish investors in 2026 - fees, tax handling, and ETF access." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Spain-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Spanish investors in 2027 - fees, tax handling, and ETF access." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Spain-specific page exists yet) -->
 
 ---
 

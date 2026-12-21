@@ -32,7 +32,7 @@ Stablecoins like USDC and USDT are pegged to the dollar, and for years the pitch
 
 ## Real Yield Still Exists - Just Not From the Issuer
 
-**This is the part a simple "GENIUS Act banned stablecoin yield" headline misses: yield on USDC and USDT is genuinely still available in 2026, just structurally routed through lending platforms rather than paid by the issuer itself.** DeFi lending protocols - Aave, Compound, Morpho, Spark, and Sky among them - currently offer somewhere in the 3.5% to 9% APY range on USDC and USDT deposits, with rates moving based on real-time borrowing demand and protocol utilization rather than a fixed, issuer-set number. Centralized platforms offer a similar range through different mechanisms: Bybit's flexible USDT and USDC products run in the high-3% range, while platforms like Ledn (6.5-8.5% APY) and others price higher, generally reflecting a different risk profile rather than free extra return.
+**This is the part a simple "GENIUS Act banned stablecoin yield" headline misses: yield on USDC and USDT is genuinely still available in 2027, just structurally routed through lending platforms rather than paid by the issuer itself.** DeFi lending protocols - Aave, Compound, Morpho, Spark, and Sky among them - currently offer somewhere in the 3.5% to 9% APY range on USDC and USDT deposits, with rates moving based on real-time borrowing demand and protocol utilization rather than a fixed, issuer-set number. Centralized platforms offer a similar range through different mechanisms: Bybit's flexible USDT and USDC products run in the high-3% range, while platforms like Ledn (6.5-8.5% APY) and others price higher, generally reflecting a different risk profile rather than free extra return.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 slug: us-singapore-tax-treaty-investors
-title: "Interactive Brokers Singapore: US Stock Tax Guide for Singaporeans (2026)"
+title: "Interactive Brokers Singapore: US Stock Tax Guide for Singaporeans (2027)"
 description: "US-Singapore: no tax treaty, so the full 30% dividend withholding applies. But Singapore has no capital gains tax and generally doesn't tax foreign dividends - here's the full picture, plus why IBKR doesn't support CPF or SRS funds."
 pubDate: 2026-09-16
 updatedDate: 2026-08-17
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers Singapore: US Stock Tax Guide (2026)"
+  metaTitle: "Interactive Brokers Singapore: US Stock Tax Guide (2027)"
   metaDescription: "No US-Singapore tax treaty means 30% US dividend withholding with no reduction. But Singapore has no capital gains tax. IBKR account access, SRS/CPF limits."
-  ogTitle: "Interactive Brokers Singapore: US Stock Tax Guide (2026)"
+  ogTitle: "Interactive Brokers Singapore: US Stock Tax Guide (2027)"
   ogDescription: "No US-Singapore tax treaty means 30% US dividend withholding with no reduction. But Singapore has no capital gains tax. IBKR account access, SRS/CPF limits."
   ogImage: "/images/blog/taxes/us-singapore-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers Singapore: US Stock Tax Guide (2026)"
+  headline: "Interactive Brokers Singapore: US Stock Tax Guide (2027)"
   description: "No US-Singapore tax treaty means 30% US dividend withholding with no reduction. But Singapore has no capital gains tax. IBKR account access, SRS/CPF limits."
   author: "Tzion Sigron"
   datePublished: "2026-09-16"
@@ -135,7 +135,7 @@ The lack of a US-Singapore tax treaty caps out at a real but contained cost: 30%
 ## Related Guides
 
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
-- [Interactive Brokers Review 2026](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+- [Interactive Brokers Review 2027](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 - [Investing in US Stocks from Uganda](/taxes/us-uganda-tax-treaty-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

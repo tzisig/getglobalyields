@@ -1,6 +1,6 @@
 ---
 slug: us-new-zealand-tax-treaty-investors
-title: "US-New Zealand Tax Treaty: The FIF Rules Explained (2026)"
+title: "US-New Zealand Tax Treaty: The FIF Rules Explained (2027)"
 description: "New Zealand has no general capital gains tax - but US stocks over NZD 50,000 fall under the FIF rules, which can tax 5% of your portfolio's opening value every year regardless of actual performance. The 15% treaty dividend rate and what to know before assuming NZ stocks are tax-free."
 pubDate: 2026-08-05
 updatedDate: 2026-08-05
@@ -19,15 +19,15 @@ draft: false
 readingTime: "11 min read"
 featured: false
 seo:
-  metaTitle: "US-New Zealand Tax Treaty: The FIF Rules Explained (2026)"
+  metaTitle: "US-New Zealand Tax Treaty: The FIF Rules Explained (2027)"
   metaDescription: "New Zealand has no general capital gains tax, but FIF rules can tax 5% of your US portfolio's opening value yearly above NZD 50,000, regardless of returns."
-  ogTitle: "US-New Zealand Tax Treaty: The FIF Rules Explained (2026)"
+  ogTitle: "US-New Zealand Tax Treaty: The FIF Rules Explained (2027)"
   ogDescription: "New Zealand has no general capital gains tax, but FIF rules can tax 5% of your US portfolio's opening value yearly above NZD 50,000, regardless of returns."
   ogImage: "/images/blog/taxes/us-new-zealand-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-New Zealand Tax Treaty: The FIF Rules Explained (2026)"
+  headline: "US-New Zealand Tax Treaty: The FIF Rules Explained (2027)"
   description: "New Zealand has no general capital gains tax, but FIF rules can tax 5% of your US portfolio's opening value yearly above NZD 50,000, regardless of returns."
   author: "Tzion Sigron"
   datePublished: "2026-08-05"

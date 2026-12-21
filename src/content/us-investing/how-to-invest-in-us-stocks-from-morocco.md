@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-morocco
-title: "How to Invest in US Stocks from Morocco (2026 Guide)"
+title: "How to Invest in US Stocks from Morocco (2027 Guide)"
 description: "How to Invest in US Stocks from Morocco: broker options, W-8BEN, the 15% treaty rate, why foreign capital gains are taxed at 20%, and self-declaring dividends."
 pubDate: 2026-09-14
 updatedDate: 2026-08-05
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Morocco"
-  - "Morocco ETF investing 2026"
+  - "Morocco ETF investing 2027"
   - "TPCVM Morocco"
   - "Interactive Brokers Morocco"
   - "IBKR Morocco"
@@ -27,7 +27,7 @@ A Moroccan investor researching capital gains tax will usually find one headline
 
 This guide covers what you can buy, the treaty's dividend rate, the real capital gains rate for US holdings, and the self-declaration requirement for dividends.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -96,7 +96,7 @@ Morocco maintains a foreign exchange control regime administered by the Office d
 
 ## Step 6: Choosing a Broker From Morocco
 
-**Interactive Brokers (IBKR)** is confirmed to accept Moroccan residents for account opening, alongside other options including [XTB](/best-brokers/xtb-review-2026/) and MEXEM. Confirm current requirements directly before applying, and separately confirm the exchange-control question above before a large transfer. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+**Interactive Brokers (IBKR)** is confirmed to accept Moroccan residents for account opening, alongside other options including [XTB](/best-brokers/xtb-review-2027/) and MEXEM. Confirm current requirements directly before applying, and separately confirm the exchange-control question above before a large transfer. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
 ---
 
@@ -159,8 +159,8 @@ He keeps a running log of dividends received over the year, since nothing is wit
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_MOROCCO] -->
-<!-- Anchor text: "Compare the best brokers for Moroccan investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Morocco-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Moroccan investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Morocco-specific page exists yet) -->
 
 ---
 

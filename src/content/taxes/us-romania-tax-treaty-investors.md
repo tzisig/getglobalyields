@@ -1,6 +1,6 @@
 ---
 slug: us-romania-tax-treaty-investors
-title: "US-Romania Tax Treaty for Investors: The 2026 Rate Change (2026)"
+title: "US-Romania Tax Treaty for Investors: The 2026 Rate Change (2027)"
 description: "US-Romania tax treaty guide for individual investors. The 10% US dividend withholding rate, and Romania's own domestic dividend tax rising to 16% in 2026 (up from 8% in 2024) - what that means for US dividends received by Romanian residents."
 pubDate: 2026-11-08
 updatedDate: 2026-09-03
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Romania Tax Treaty: The 2026 Dividend Rate Change (2026)"
+  metaTitle: "US-Romania Tax Treaty: The 2026 Dividend Rate Change (2027)"
   metaDescription: "The US-Romania tax treaty caps dividend withholding at 10%. Romania's own domestic dividend tax rose to 16% in 2026, up from 8% two years earlier"
-  ogTitle: "US-Romania Tax Treaty: The 2026 Dividend Rate Change (2026)"
+  ogTitle: "US-Romania Tax Treaty: The 2026 Dividend Rate Change (2027)"
   ogDescription: "The US-Romania tax treaty caps dividend withholding at 10%. Romania's own domestic dividend tax rose to 16% in 2026, up from 8% two years earlier"
   ogImage: "/images/blog/taxes/us-romania-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Romania Tax Treaty: The 2026 Dividend Rate Change (2026)"
+  headline: "US-Romania Tax Treaty: The 2026 Dividend Rate Change (2027)"
   description: "The US-Romania tax treaty caps dividend withholding at 10%. Romania's own domestic dividend tax rose to 16% in 2026, up from 8% two years earlier"
   author: "Tzion Sigron"
   datePublished: "2026-11-08"

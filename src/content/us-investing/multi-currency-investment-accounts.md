@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "multi-currency investment account"
-  - "best broker international investors 2026"
+  - "best broker international investors 2027"
   - "fx drag investing"
   - "ibkr multi-currency"
   - "saxo bank currencies"
@@ -28,7 +28,7 @@ The broker she almost chose instead charged $0.03 per $100 converted. The same f
 
 That gap - between a lazy FX setup and a deliberate one - is what this guide is about. Not which broker has the prettiest app. Which one handles your money across currencies without bleeding you at the exchange rate.
 
-The numbers above aren't hypothetical. On a $100,000 portfolio with four deposits a year, a 1.5% FX markup costs roughly $6,000 over ten years. The [best brokers](/best-brokers/best-brokers-international-investors-2026/) charge 0.20 basis points with a $2 minimum - and because the minimum binds at these sizes, the same forty deposits cost about $80. The difference is $5,920, and most reviews don't mention it at all.
+The numbers above aren't hypothetical. On a $100,000 portfolio with four deposits a year, a 1.5% FX markup costs roughly $6,000 over ten years. The [best brokers](/best-brokers/best-brokers-international-investors-2027/) charge 0.20 basis points with a $2 minimum - and because the minimum binds at these sizes, the same forty deposits cost about $80. The difference is $5,920, and most reviews don't mention it at all.
 
 Here are the accounts that get this right.
 
@@ -50,11 +50,11 @@ The brokers in this guide are the ones that actually show you what FX costs, cha
 
 ## The Top Options
 
-### 1. [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) - The Best Overall
+### 1. [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) - The Best Overall
 
-[IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) is the default answer for most serious international investors, and the FX workflow is the main reason why.
+[IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) is the default answer for most serious international investors, and the FX workflow is the main reason why.
 
-Currency conversion at IBKR costs 0.20 basis points (0.002%) with a minimum commission of $2, and at retail deposit sizes the minimum is almost always what you actually pay. The numbers are worth making concrete: an [Israeli](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2026/) investor converting ₪20,000 (roughly $5,500) to USD pays $2 at IBKR. The same conversion at a typical Israeli bank with a 1.2% spread costs around $66. Do that eight times a year and IBKR saves you over $500 annually on funding costs alone - before a single trade.
+Currency conversion at IBKR costs 0.20 basis points (0.002%) with a minimum commission of $2, and at retail deposit sizes the minimum is almost always what you actually pay. The numbers are worth making concrete: an [Israeli](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2027/) investor converting ₪20,000 (roughly $5,500) to USD pays $2 at IBKR. The same conversion at a typical Israeli bank with a 1.2% spread costs around $66. Do that eight times a year and IBKR saves you over $500 annually on funding costs alone - before a single trade.
 
 The account supports funding in 29 currencies. You can hold balances in multiple currencies simultaneously without forced conversion - euros and USD and GBP can coexist in the same account, each earning their respective interest rates, and you convert only when you choose to. That "convert on purpose" approach is one of IBKR's most underrated features. If your trading currency and funding currency match, you skip the conversion entirely.
 
@@ -70,7 +70,7 @@ Beyond the FX side: 150+ global markets across 33 countries, margin rates around
 
 ### 2. Saxo Bank - The Premium Multi-Asset Option
 
-[Saxo](/best-brokers/saxo-bank-review-2026/) is a Danish investment bank with a different positioning than IBKR - closer to a private bank experience, with 70,000+ instruments across every major asset class and a platform quality that consistently wins industry awards. For multi-currency specifically, it supports account funding in 21 currencies and allows sub-currency accounts to manage FX exposure separately within a single account structure.
+[Saxo](/best-brokers/saxo-bank-review-2027/) is a Danish investment bank with a different positioning than IBKR - closer to a private bank experience, with 70,000+ instruments across every major asset class and a platform quality that consistently wins industry awards. For multi-currency specifically, it supports account funding in 21 currencies and allows sub-currency accounts to manage FX exposure separately within a single account structure.
 
 The FX story at Saxo is more complicated than at IBKR, and it depends heavily on which account tier you're on.
 

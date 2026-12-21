@@ -1,6 +1,6 @@
 ---
 slug: us-cambodia-tax-treaty-investors
-title: "US-Cambodia Tax Treaty for Investors: A Capital Gains Tax on Hold (2026)"
+title: "US-Cambodia Tax Treaty for Investors: A Capital Gains Tax on Hold (2027)"
 description: "Cambodia investor guide to US stock taxation. No US-Cambodia tax treaty exists, so full 30% US dividend withholding applies. Cambodia's 20% capital gains tax technically covers foreign assets but has been repeatedly postponed."
 pubDate: 2026-11-01
 updatedDate: 2026-08-31
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Cambodia Tax Treaty: A Capital Gains Tax on Hold (2026)"
+  metaTitle: "US-Cambodia Tax Treaty: A Capital Gains Tax on Hold (2027)"
   metaDescription: "With no US-Cambodia tax treaty, US dividends face the full 30% withholding. Cambodia's 20% capital gains tax technically covers foreign assets but has been."
-  ogTitle: "US-Cambodia Tax Treaty: A Capital Gains Tax on Hold (2026)"
+  ogTitle: "US-Cambodia Tax Treaty: A Capital Gains Tax on Hold (2027)"
   ogDescription: "With no US-Cambodia tax treaty, US dividends face the full 30% withholding. Cambodia's 20% capital gains tax technically covers foreign assets but has been."
   ogImage: "/images/blog/taxes/us-cambodia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Cambodia Tax Treaty: A Capital Gains Tax on Hold (2026)"
+  headline: "US-Cambodia Tax Treaty: A Capital Gains Tax on Hold (2027)"
   description: "With no US-Cambodia tax treaty, US dividends face the full 30% withholding. Cambodia's 20% capital gains tax technically covers foreign assets but has been."
   author: "Tzion Sigron"
   datePublished: "2026-11-01"

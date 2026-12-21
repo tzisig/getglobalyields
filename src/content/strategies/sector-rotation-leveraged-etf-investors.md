@@ -1,6 +1,6 @@
 ---
 slug: sector-rotation-leveraged-etf-investors
-title: "Sector Rotation for Leveraged ETF Investors (2026)"
+title: "Sector Rotation for Leveraged ETF Investors (2027)"
 description: "Sector rotation shifts exposure based on the economic cycle. Applied to leveraged ETFs, the timing risk is amplified in both directions - what actually changes."
 pubDate: 2026-10-22
 updatedDate: 2026-08-06

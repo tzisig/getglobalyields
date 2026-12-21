@@ -32,7 +32,7 @@ Wise Business is built for freelancers and small companies invoicing clients in 
 
 ## The Real Cost Structure
 
-**There's no monthly or subscription fee** - Wise Business is pay-as-you-go, a structure multiple independent reviews confirm as of 2026. What isn't free is a **one-time setup fee to unlock your receiving account details**, and this fee is country-dependent rather than a single global figure: **$31** in the US, **£50** in the UK, **54 SGD** in Singapore, based on Wise's own published country pages. Check your specific country's fee before opening the account rather than assuming one of these figures applies to you.
+**There's no monthly or subscription fee** - Wise Business is pay-as-you-go, a structure multiple independent reviews confirm as of 2027. What isn't free is a **one-time setup fee to unlock your receiving account details**, and this fee is country-dependent rather than a single global figure: **$31** in the US, **£50** in the UK, **54 SGD** in Singapore, based on Wise's own published country pages. Check your specific country's fee before opening the account rather than assuming one of these figures applies to you.
 
 **Currency conversion itself runs roughly 0.33% to 2% above the mid-market rate**, varying by currency pair - this range comes from third-party fee-tracking sites rather than a single official Wise-published table, so treat it as an approximate band to confirm at the time you convert, not a fixed number. There's no minimum account balance requirement in any source reviewed.
 
@@ -40,7 +40,7 @@ Wise Business is built for freelancers and small companies invoicing clients in 
 
 ## The Official Wise-to-IBKR Integration
 
-**Wise and Interactive Brokers built an official integration** - "Pay with Wise," letting an IBKR account holder transfer directly from a Wise balance - first announced in 2023 and still active as of 2026 per Wise's own IBKR-specific page. In practice, this means the USD sitting in your Wise Business balance can move to your IBKR account without a separate international wire.
+**Wise and Interactive Brokers built an official integration** - "Pay with Wise," letting an IBKR account holder transfer directly from a Wise balance - first announced in 2023 and still active as of 2027 per Wise's own IBKR-specific page. In practice, this means the USD sitting in your Wise Business balance can move to your IBKR account without a separate international wire.
 
 **The one detail that causes more real problems than the fees do: IBKR generally rejects third-party deposits, and requires the depositing account name to match the IBKR account holder's name exactly.** A Wise Business account registered under a company name that differs from your personal name on your IBKR account is a genuine mismatch risk - even smaller differences, like a missing middle name or a transliteration variant, have been enough to trigger a rejected deposit according to IBKR's own support documentation. If you're a sole trader using Wise Business specifically to fund a personal IBKR account, confirm the exact name registered on both accounts matches before relying on this path for a real transfer.
 

@@ -1,6 +1,6 @@
 ---
 slug: best-robo-advisors-international-investors
-title: "Best Robo-Advisors for International Investors (2026)"
+title: "Best Robo-Advisors for International Investors (2027)"
 description: "Betterment and Wealthfront are largely closed to non-US residents. Interactive Advisors is the automated option that actually serves international clients."
 pubDate: 2026-09-28
 updatedDate: 2026-08-06
@@ -98,6 +98,6 @@ Most "best robo-advisor" content is written for an audience this site doesn't se
 
 ## Related Guides
 
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
-- [Interactive Brokers Review 2026](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
+- [Interactive Brokers Review 2027](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 - [Building a 3-Fund Portfolio as an International Investor](/index-funds/building-3-fund-portfolio-international-investor/)

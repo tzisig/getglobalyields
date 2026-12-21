@@ -83,7 +83,7 @@ Not one thing. A combination:
 **The Leverage Factor:**
 While a standard investment in QQQ would have recovered significantly during this period, it wouldn't have provided the same fuel for the options engine. The 3x leverage of TQQQ is what allowed for such a dramatic recovery but it came with 3x the heartaches in 2022.
 
-🔗 Read the full breakdown: [TQQQ vs. QQQ: Which is Right for International Investors?](/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2026/) - Explore the math behind the decay risk and why I chose the leveraged path.
+🔗 Read the full breakdown: [TQQQ vs. QQQ: Which is Right for International Investors?](/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2027/) - Explore the math behind the decay risk and why I chose the leveraged path.
 
 ## 5. What Did NOT Go Smoothly
 The recovery wasn't a straight line. At one point the portfolio dropped from ~$465,000 back down to ~$340,000, with no hedge in place and exposure staying high the entire time.

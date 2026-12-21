@@ -1,6 +1,6 @@
 ---
 slug: us-nigeria-tax-treaty-investors
-title: "Investing in US Stocks from Nigeria: No Treaty, New 2026 Tax Act (2026)"
+title: "Investing in US Stocks from Nigeria: No Treaty, New 2026 Tax Act (2027)"
 description: "No tax treaty covers US-Nigeria, leaving dividends withheld at the full 30%. Nigeria's new 2026 Tax Act retains a foreign dividend exemption through approved channels and overhauls capital gains - here's what's changed."
 pubDate: 2026-09-15
 updatedDate: 2026-08-17
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers Nigeria: US Stock Tax Guide (2026)"
+  metaTitle: "Interactive Brokers Nigeria: US Stock Tax Guide (2027)"
   metaDescription: "Without a US-Nigeria tax treaty, dividend withholding stays at the full 30%. Nigeria's new 2026 Tax Act, the foreign dividend exemption, and IBKR/eToro."
-  ogTitle: "Interactive Brokers Nigeria: US Stock Tax Guide (2026)"
+  ogTitle: "Interactive Brokers Nigeria: US Stock Tax Guide (2027)"
   ogDescription: "Without a US-Nigeria tax treaty, dividend withholding stays at the full 30%. Nigeria's new 2026 Tax Act, the foreign dividend exemption, and IBKR/eToro."
   ogImage: "/images/blog/taxes/us-nigeria-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers Nigeria: US Stock Tax Guide (2026)"
+  headline: "Interactive Brokers Nigeria: US Stock Tax Guide (2027)"
   description: "Without a US-Nigeria tax treaty, dividend withholding stays at the full 30%. Nigeria's new 2026 Tax Act, the foreign dividend exemption, and IBKR/eToro."
   author: "Tzion Sigron"
   datePublished: "2026-09-15"
@@ -121,4 +121,4 @@ The US side is fixed and simple: no treaty, 30% withholding on dividends, no US 
 - [Investing in US Stocks from Kenya](/taxes/us-kenya-tax-treaty-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [US-South Africa Tax Treaty for Investors](/taxes/us-south-africa-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

@@ -32,7 +32,7 @@ Core-satellite portfolio construction is a widely used structure in traditional 
 
 ## Why TQQQ Specifically Fits the Satellite Role, Not the Core
 
-**TQQQ's volatility and drawdown profile**, covered extensively throughout this site's [risk management](/strategies/risk-management-leveraged-etf-investors-2026/) and [long-term outlook](/strategies/tqqq-long-term-outlook/) content, makes it a poor candidate for a portfolio's stable foundation - a core holding is specifically meant to be the part of the portfolio an investor can rely on through volatile periods, and TQQQ's 3x leverage and daily-rebalancing decay work directly against that role.
+**TQQQ's volatility and drawdown profile**, covered extensively throughout this site's [risk management](/strategies/risk-management-leveraged-etf-investors-2027/) and [long-term outlook](/strategies/tqqq-long-term-outlook/) content, makes it a poor candidate for a portfolio's stable foundation - a core holding is specifically meant to be the part of the portfolio an investor can rely on through volatile periods, and TQQQ's 3x leverage and daily-rebalancing decay work directly against that role.
 
 **As a satellite, sized deliberately small, TQQQ's higher risk and higher potential return become a contained, intentional bet** rather than the entire portfolio's fate. This is structurally similar to the [barbell portfolio approach](/strategies/barbell-portfolio-tqqq-core-bond-ballast/) covered elsewhere in this category, though core-satellite construction typically uses a genuinely diversified equity core (rather than pure bonds) as the stable foundation, with TQQQ as one satellite among potentially several others.
 
@@ -110,4 +110,4 @@ Positioning TQQQ as a deliberately sized satellite around a genuinely diversifie
 
 - [Building a Barbell Portfolio: TQQQ Core Plus Bond Ballast](/strategies/barbell-portfolio-tqqq-core-bond-ballast/)
 - [Building a 3-Fund Portfolio as an International Investor](/index-funds/building-3-fund-portfolio-international-investor/)
-- [Risk Management for Leveraged ETF Investors](/strategies/risk-management-leveraged-etf-investors-2026/)
+- [Risk Management for Leveraged ETF Investors](/strategies/risk-management-leveraged-etf-investors-2027/)

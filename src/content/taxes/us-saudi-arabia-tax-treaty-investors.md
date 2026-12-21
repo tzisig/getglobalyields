@@ -1,6 +1,6 @@
 ---
 slug: us-saudi-arabia-tax-treaty-investors
-title: "US-Saudi Arabia Tax Treaty for Investors: No Treaty, 0% Domestic Tax (2026)"
+title: "US-Saudi Arabia Tax Treaty for Investors: No Treaty, 0% Domestic Tax (2027)"
 description: "Saudi Arabia investor guide to US stock taxation. No US-Saudi tax treaty exists, so full 30% US dividend withholding applies - but Saudi Arabia charges 0% personal income tax on dividends and capital gains for residents. Zakat is a separate personal matter."
 pubDate: 2026-09-10
 updatedDate: 2026-08-13
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Saudi Arabia: No Treaty, 0% Domestic Tax (2026)"
+  metaTitle: "US-Saudi Arabia: No Treaty, 0% Domestic Tax (2027)"
   metaDescription: "US-Saudi Arabia: no tax treaty, so the full 30% dividend withholding applies. But Saudi Arabia charges 0% personal income tax on dividends and capital gains."
-  ogTitle: "US-Saudi Arabia Tax Treaty: No Treaty, 0% Domestic Tax (2026)"
+  ogTitle: "US-Saudi Arabia Tax Treaty: No Treaty, 0% Domestic Tax (2027)"
   ogDescription: "US-Saudi Arabia: no tax treaty, so the full 30% dividend withholding applies. But Saudi Arabia charges 0% personal income tax on dividends and capital gains."
   ogImage: "/images/blog/taxes/us-saudi-arabia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Saudi Arabia Tax Treaty: No Treaty, 0% Domestic Tax (2026)"
+  headline: "US-Saudi Arabia Tax Treaty: No Treaty, 0% Domestic Tax (2027)"
   description: "US-Saudi Arabia: no tax treaty, so the full 30% dividend withholding applies. But Saudi Arabia charges 0% personal income tax on dividends and capital gains."
   author: "Tzion Sigron"
   datePublished: "2026-09-10"

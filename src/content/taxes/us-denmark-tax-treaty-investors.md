@@ -7,7 +7,7 @@ updatedDate: 2026-08-04
 author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
-  - "US Denmark tax treaty 2026"
+  - "US Denmark tax treaty 2027"
   - "Danish investor US stocks"
   - "W-8BEN Denmark"
   - "aktiesparekonto PFIC"
@@ -147,10 +147,10 @@ W-8BEN is filed with the broker, not the IRS, and is what activates the 15% rate
 
 - **Saxo Bank:** collected during account opening for US market access; applied automatically to both regular and ASK accounts.
 - **Nordnet:** completed at onboarding for clients trading US securities.
-- **[Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/):** collected at account opening; generally reliable at applying the reduced rate from the first dividend.
+- **[Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/):** collected at account opening; generally reliable at applying the reduced rate from the first dividend.
 - **Danske Bank / Nordea brokerage divisions:** required for US equity access, typically bundled into account setup documentation.
 
-The form expires **three calendar years** after signing - a form signed in 2024 expires at the end of 2027 - and brokers revert to 30% automatically on expiry, often without a reminder. Check the withholding rate shown on the most recent dividend statement: 30% means the form is missing or lapsed; 15% confirms it is active. If a broker hasn't been settled on yet, the [broker finder](/resources/broker-finder/) tool and the guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/) cover the setup process.
+The form expires **three calendar years** after signing - a form signed in 2024 expires at the end of 2027 - and brokers revert to 30% automatically on expiry, often without a reminder. Check the withholding rate shown on the most recent dividend statement: 30% means the form is missing or lapsed; 15% confirms it is active. If a broker hasn't been settled on yet, the [broker finder](/resources/broker-finder/) tool and the guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/) cover the setup process.
 
 ---
 

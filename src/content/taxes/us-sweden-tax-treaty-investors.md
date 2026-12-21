@@ -1,6 +1,6 @@
 ---
 slug: us-sweden-tax-treaty-investors
-title: "US-Sweden Tax Treaty for Investors: ISK Explained (2026)"
+title: "US-Sweden Tax Treaty for Investors: ISK Explained (2027)"
 description: "US-Sweden tax treaty guide for individual investors. The 15% dividend rate, and how the ISK account replaces capital gains tax with a flat presumed-yield tax that still doesn't eliminate US withholding on foreign shares."
 pubDate: 2026-11-09
 updatedDate: 2026-09-07
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Sweden Tax Treaty: ISK Explained for US Stocks (2026)"
+  metaTitle: "US-Sweden Tax Treaty: ISK Explained for US Stocks (2027)"
   metaDescription: "US dividends reaching Sweden residents are withheld at the 15% treaty rate. How the ISK account's flat presumed-yield tax works for US stocks, and why it."
-  ogTitle: "US-Sweden Tax Treaty: ISK Explained for US Stocks (2026)"
+  ogTitle: "US-Sweden Tax Treaty: ISK Explained for US Stocks (2027)"
   ogDescription: "US dividends reaching Sweden residents are withheld at the 15% treaty rate. How the ISK account's flat presumed-yield tax works for US stocks, and why it."
   ogImage: "/images/blog/taxes/us-sweden-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Sweden Tax Treaty: ISK Explained for US Stocks (2026)"
+  headline: "US-Sweden Tax Treaty: ISK Explained for US Stocks (2027)"
   description: "US dividends reaching Sweden residents are withheld at the 15% treaty rate. How the ISK account's flat presumed-yield tax works for US stocks, and why it."
   author: "Tzion Sigron"
   datePublished: "2026-11-09"

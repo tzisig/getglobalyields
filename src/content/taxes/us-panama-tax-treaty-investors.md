@@ -1,6 +1,6 @@
 ---
 slug: us-panama-tax-treaty-investors
-title: "US-Panama Tax Treaty for Investors: The Territorial System That Held (2026)"
+title: "US-Panama Tax Treaty for Investors: The Territorial System That Held (2027)"
 description: "Panama investor guide to US stock taxation. No US-Panama tax treaty exists, so full 30% US dividend withholding applies. Panama's territorial tax system exempts foreign dividends and capital gains completely, with no 2026-style expansion like some neighbors."
 pubDate: 2026-10-29
 updatedDate: 2026-08-30
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Panama: The Territorial System That Held (2026)"
+  metaTitle: "US-Panama: The Territorial System That Held (2027)"
   metaDescription: "Panama has no US tax treaty, so dividends carry the full 30% withholding. Panama's territorial system exempts foreign dividends and capital gains completely."
-  ogTitle: "US-Panama Tax Treaty: The Territorial System That Held (2026)"
+  ogTitle: "US-Panama Tax Treaty: The Territorial System That Held (2027)"
   ogDescription: "Panama has no US tax treaty, so dividends carry the full 30% withholding. Panama's territorial system exempts foreign dividends and capital gains completely."
   ogImage: "/images/blog/taxes/us-panama-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Panama Tax Treaty: The Territorial System That Held (2026)"
+  headline: "US-Panama Tax Treaty: The Territorial System That Held (2027)"
   description: "Panama has no US tax treaty, so dividends carry the full 30% withholding. Panama's territorial system exempts foreign dividends and capital gains completely."
   author: "Tzion Sigron"
   datePublished: "2026-10-29"

@@ -1,6 +1,6 @@
 ---
 slug: us-oman-tax-treaty-investors
-title: "US-Oman Tax Treaty for Investors: The 2028 Deadline (2026)"
+title: "US-Oman Tax Treaty for Investors: The 2028 Deadline (2027)"
 description: "Oman investor guide to US stock taxation. No US-Oman tax treaty exists, so full 30% US dividend withholding applies. Oman becomes the first GCC country with a personal income tax on January 1, 2028 - and it will cover your US dividends and capital gains."
 pubDate: 2026-08-12
 updatedDate: 2026-08-12
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Oman Tax Treaty for Investors: The 2028 Deadline (2026)"
+  metaTitle: "US-Oman Tax Treaty for Investors: The 2028 Deadline (2027)"
   metaDescription: "There is no US-Oman tax treaty, and US dividends are withheld at the full 30%. Oman becomes the first GCC country with a personal income tax on January 1."
-  ogTitle: "US-Oman Tax Treaty for Investors: The 2028 Deadline (2026)"
+  ogTitle: "US-Oman Tax Treaty for Investors: The 2028 Deadline (2027)"
   ogDescription: "There is no US-Oman tax treaty, and US dividends are withheld at the full 30%. Oman becomes the first GCC country with a personal income tax on January 1."
   ogImage: "/images/blog/taxes/us-oman-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Oman Tax Treaty for Investors: The 2028 Deadline (2026)"
+  headline: "US-Oman Tax Treaty for Investors: The 2028 Deadline (2027)"
   description: "There is no US-Oman tax treaty, and US dividends are withheld at the full 30%. Oman becomes the first GCC country with a personal income tax on January 1."
   author: "Tzion Sigron"
   datePublished: "2026-08-12"

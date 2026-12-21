@@ -78,4 +78,4 @@ SQQQ and TQQQ share the exact same volatility-decay formula, but only one of the
 
 - [What Is SQQQ? How the 3x Inverse Nasdaq ETF Works](/strategies/what-is-sqqq-explained/)
 - [Volatility Decay in Leveraged ETFs: The Math, the Myth, and Four Strategies](/strategies/leveraged-etf-rebalancing-reduce-decay/)
-- [Risk Management for Leveraged ETF Investors](/strategies/risk-management-leveraged-etf-investors-2026/)
+- [Risk Management for Leveraged ETF Investors](/strategies/risk-management-leveraged-etf-investors-2027/)

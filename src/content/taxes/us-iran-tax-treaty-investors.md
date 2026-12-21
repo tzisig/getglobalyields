@@ -1,6 +1,6 @@
 ---
 slug: us-iran-tax-treaty-investors
-title: "US-Iran Tax Treaty and US Stocks: The Facts (2026)"
+title: "US-Iran Tax Treaty and US Stocks: The Facts (2027)"
 description: "A factual explainer on Iran and US stock investing. There is no US-Iran tax treaty, and Iran is one of only four countries under a comprehensive US sanctions embargo - meaning US brokers cannot legally provide services to persons in Iran. This is reference information, not a how-to guide."
 pubDate: 2026-10-18
 updatedDate: 2026-08-27
@@ -18,15 +18,15 @@ draft: true
 readingTime: "7 min read"
 featured: false
 seo:
-  metaTitle: "US-Iran Tax Treaty and US Stocks: The Facts (2026)"
+  metaTitle: "US-Iran Tax Treaty and US Stocks: The Facts (2027)"
   metaDescription: "There is no US-Iran tax treaty. Iran is one of only four countries under a comprehensive US sanctions embargo, meaning US brokers cannot legally serve."
-  ogTitle: "US-Iran Tax Treaty and US Stocks: The Facts (2026)"
+  ogTitle: "US-Iran Tax Treaty and US Stocks: The Facts (2027)"
   ogDescription: "There is no US-Iran tax treaty. Iran is one of only four countries under a comprehensive US sanctions embargo, meaning US brokers cannot legally serve."
   ogImage: "/images/blog/taxes/us-iran-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Iran Tax Treaty and US Stocks: The Facts (2026)"
+  headline: "US-Iran Tax Treaty and US Stocks: The Facts (2027)"
   description: "There is no US-Iran tax treaty. Iran is one of only four countries under a comprehensive US sanctions embargo, meaning US brokers cannot legally serve."
   author: "Tzion Sigron"
   datePublished: "2026-10-18"

@@ -1,6 +1,6 @@
 ---
-slug: us-israel-tax-treaty-explained-capital-gains-dividends-2026
-title: "US-Israel Tax Treaty Guide for Israeli Investors (2026)"
+slug: us-israel-tax-treaty-explained-capital-gains-dividends-2027
+title: "US-Israel Tax Treaty Guide for Israeli Investors (2027)"
 description: "US-Israel tax treaty for investors. The 25% dividend withholding rate, capital gains treatment, W-8BEN filing, and how to minimize double taxation on US assets from Israel."
 pubDate: 2026-05-12
 updatedDate: 2026-08-04
@@ -12,18 +12,18 @@ tags:
   - "dividends"
   - "W-8BEN"
   - "withholding tax"
-heroImage: "/images/blog/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026.webp"
+heroImage: "/images/blog/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027.webp"
 heroImageWidth: 840
 heroImageHeight: 560
 draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Israel Tax Treaty Guide for Israeli Investors (2026)"
+  metaTitle: "US-Israel Tax Treaty Guide for Israeli Investors (2027)"
   metaDescription: "How the US-Israel tax treaty affects Israeli residents. Understand capital gains, the 25% dividend withholding rate, W-8BEN rules, and double tax credits."
-  ogTitle: "US-Israel Tax Treaty Guide for Israeli Investors (2026)"
+  ogTitle: "US-Israel Tax Treaty Guide for Israeli Investors (2027)"
   ogDescription: "How the US-Israel tax treaty affects Israeli residents. Understand capital gains, the 25% dividend withholding rate, W-8BEN rules, and double tax credits."
-  ogImage: "/images/blog/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026.webp"
+  ogImage: "/images/blog/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027.webp"
   twitterCard: "summary_large_image"
 schema:
   faq:
@@ -38,13 +38,13 @@ schema:
     - question: "Can I get refunds for over-withholding in past years?"
       answer: "Yes, via Form 1040-NR, generally for up to three prior tax years. A cross-border tax professional is worth engaging for this given the paperwork involved."
   type: "article"
-  headline: "US-Israel Tax Treaty Guide for Israeli Investors (2026)"
+  headline: "US-Israel Tax Treaty Guide for Israeli Investors (2027)"
   description: "How the US-Israel tax treaty affects Israeli residents. Understand capital gains, the 25% dividend withholding rate, W-8BEN rules, and double tax credits."
   author: "Tzion Sigron"
   datePublished: "2026-05-12"
   dateModified: "2026-08-04"
-  image: "/images/blog/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026.webp"
-  mainEntityOfPage: "https://getglobalyields.com/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026"
+  image: "/images/blog/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027.webp"
+  mainEntityOfPage: "https://getglobalyields.com/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027"
 ---
 
 Updated: August 2026 • GetGlobalYields.com • Read time: ~9 min
@@ -69,7 +69,7 @@ The US-Israel tax treaty (signed 1975, amended by a 1993 protocol) reduces some 
 
 Most Israeli investors still don't file the paperwork that gets them even that modest reduction.
 
-## Current Treaty Rates (2026)
+## Current Treaty Rates (2027)
 
 | Income Type | Default US Rate | Treaty Rate | Notes |
 |-------------|-----------------|-------------|-------|
@@ -117,9 +117,9 @@ The form is one page. You:
 
 **Where to file it:**
 
-- **[Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/):** Account Management → Tax Forms → W-8BEN
-- **[eToro](/best-brokers/etoro-review-2026/):** Settings → Account → Tax Forms
-- **[Firstrade](/best-brokers/firstrade-review-2026/):** My Account → Tax Information → W-8BEN
+- **[Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/):** Account Management → Tax Forms → W-8BEN
+- **[eToro](/best-brokers/etoro-review-2027/):** Settings → Account → Tax Forms
+- **[Firstrade](/best-brokers/firstrade-review-2027/):** My Account → Tax Information → W-8BEN
 - **Charles Schwab:** Similar sections in account settings
 
 The form is valid for three calendar years from signing. After that, renew it - if you don't, your broker reverts to the 30% default.
@@ -192,7 +192,7 @@ Most brokers process W-8BEN within 1-3 business days; the reduced rate applies f
 | eToro | Yes | Full | Simple interface, good for beginners |
 | Firstrade | Yes | Full | Commission-free US stocks |
 | Charles Schwab | Limited | Full | International account available |
-| [Saxo Bank](/best-brokers/saxo-bank-review-2026/) | Yes | Full | European broker with US access |
+| [Saxo Bank](/best-brokers/saxo-bank-review-2027/) | Yes | Full | European broker with US access |
 
 For a broader comparison of brokers that specifically serve Israeli residents, see [Best Brokers for Israeli Investors in US Markets](/taxes/best-broker-israeli-investors-us-markets/).
 

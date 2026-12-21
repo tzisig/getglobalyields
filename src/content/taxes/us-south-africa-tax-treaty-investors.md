@@ -1,6 +1,6 @@
 ---
 slug: us-south-africa-tax-treaty-investors
-title: "US-South Africa Tax Treaty for Investors: The R10m Allowance (2026)"
+title: "US-South Africa Tax Treaty for Investors: The R10m Allowance (2027)"
 description: "US-South Africa tax treaty guide for individual investors. The 15% dividend withholding rate, the R10 million Foreign Investment Allowance, SARS capital gains inclusion rate, and Interactive Brokers/eToro access for South African residents."
 pubDate: 2026-09-23
 updatedDate: 2026-08-19
@@ -19,15 +19,15 @@ draft: false
 readingTime: "11 min read"
 featured: false
 seo:
-  metaTitle: "US-South Africa Tax Treaty Guide for Investors (2026)"
+  metaTitle: "US-South Africa Tax Treaty Guide for Investors (2027)"
   metaDescription: "The treaty rate on US dividends for South Africa residents is 15%. The R10 million Foreign Investment Allowance, SARS capital gains rules, and IBKR/eToro."
-  ogTitle: "US-South Africa Tax Treaty Guide for Investors (2026)"
+  ogTitle: "US-South Africa Tax Treaty Guide for Investors (2027)"
   ogDescription: "The treaty rate on US dividends for South Africa residents is 15%. The R10 million Foreign Investment Allowance, SARS capital gains rules, and IBKR/eToro."
   ogImage: "/images/blog/taxes/us-south-africa-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-South Africa Tax Treaty Guide for Investors (2026)"
+  headline: "US-South Africa Tax Treaty Guide for Investors (2027)"
   description: "The treaty rate on US dividends for South Africa residents is 15%. The R10 million Foreign Investment Allowance, SARS capital gains rules, and IBKR/eToro."
   author: "Tzion Sigron"
   datePublished: "2026-09-23"
@@ -151,4 +151,4 @@ The treaty itself is a solved problem once W-8BEN is filed: 15% on dividends, no
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [Interactive Brokers UAE: US Stock Tax Guide](/taxes/us-uae-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

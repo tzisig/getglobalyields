@@ -1,6 +1,6 @@
 ---
 slug: us-germany-tax-treaty-investors
-title: "Germany USA Double Taxation Tax Treaty Agreement 2026"
+title: "Germany USA Double Taxation Tax Treaty Agreement 2027"
 description: "Germany USA double taxation agreement for investors. Dividend withholding rates, W-8BEN filing, Abgeltungsteuer, and UCITS vs US ETF tax treatment explained."
 pubDate: 2026-05-24
 updatedDate: 2026-08-04
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
   - "us germany tax treaty"
-  - "us germany tax treaty 2026"
+  - "us germany tax treaty 2027"
   - "german investor US stocks"
   - "W-8BEN Germany"
   - "double taxation avoidance"
@@ -24,15 +24,15 @@ draft: false
 readingTime: "16 min read"
 featured: true
 seo:
-  metaTitle: "Germany USA Double Taxation Tax Treaty Agreement 2026"
+  metaTitle: "Germany USA Double Taxation Tax Treaty Agreement 2027"
   metaDescription: "Germany USA double taxation agreement for investors. Dividend withholding rates, W-8BEN filing, Abgeltungsteuer, and UCITS vs US ETF tax treatment explained."
-  ogTitle: "Germany USA Double Taxation Tax Treaty Agreement 2026"
+  ogTitle: "Germany USA Double Taxation Tax Treaty Agreement 2027"
   ogDescription: "Germany USA double taxation agreement for investors. Dividend withholding rates, W-8BEN filing, Abgeltungsteuer, and UCITS vs US ETF tax treatment explained."
   ogImage: "/images/blog/taxes/us-germany-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Germany USA Double Taxation Tax Treaty Agreement 2026"
+  headline: "Germany USA Double Taxation Tax Treaty Agreement 2027"
   description: "Germany USA double taxation agreement for investors. Dividend withholding rates, W-8BEN filing, Abgeltungsteuer, and UCITS vs US ETF tax treatment explained."
   author: "Tzion Sigron"
   datePublished: "2026-05-24"
@@ -193,7 +193,7 @@ For German residents receiving US-source income, **Form [W-8BEN](/taxes/w8ben-fo
 - Valid for three calendar years from the year of signing. A form signed in 2024 expires December 31, 2027.
 - Must be renewed before expiry. Brokers revert to 30% withholding automatically when the form lapses.
 - Must be updated promptly if your circumstances change - country of residence, tax status, or any other information on the form.
-- If you hold US stocks through a German broker (*Depot*), the German broker often handles W-8BEN as part of account opening. Confirm this with your broker. If you're still comparing platforms, our [best brokers for international investors](/best-brokers/best-brokers-international-investors-2026/) roundup and guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/) cover the setup process.
+- If you hold US stocks through a German broker (*Depot*), the German broker often handles W-8BEN as part of account opening. Confirm this with your broker. If you're still comparing platforms, our [best brokers for international investors](/best-brokers/best-brokers-international-investors-2027/) roundup and guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/) cover the setup process.
 - Line 9 is where you name **Germany** as your country of residence for treaty purposes. That alone is what claims the standard 15% dividend rate - Article 10 of the treaty applies automatically once residency is certified. Line 10 is reserved for claims needing conditions Line 9 does not cover, and the IRS instructions say to use it *only* in that case, so a straightforward dividend claim leaves it blank.
 
 On a €100,000 portfolio yielding 2%, not having a valid W-8BEN on file costs you approximately €300 per year in excess withholding. Over a decade, compounded, this is real money - and it takes minutes to prevent. For allocation frameworks at this portfolio size, see our [step-by-step $100K guide](/us-investing/how-to-invest-100k-step-by-step-guide/); if you're converting EUR to USD to fund the position, our [multi-currency accounts guide](/us-investing/multi-currency-investment-accounts/) covers ways to cut conversion costs.

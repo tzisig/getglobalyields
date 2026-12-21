@@ -1,6 +1,6 @@
 ---
 slug: us-hungary-tax-treaty-investors
-title: "US-Hungary Tax Treaty for Investors: Why It No Longer Exists (2026)"
+title: "US-Hungary Tax Treaty for Investors: Why It No Longer Exists (2027)"
 description: "Hungary investor guide to US stock taxation after the US terminated the US-Hungary tax treaty effective January 1, 2024. Full 30% US dividend withholding, Hungary's flat 15% PIT plus 13% Szocho, and why W-8BEN still matters even without a treaty."
 pubDate: 2026-09-20
 updatedDate: 2026-08-18
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Hungary Tax Treaty: Terminated Since 2024 (2026)"
+  metaTitle: "US-Hungary Tax Treaty: Terminated Since 2024 (2027)"
   metaDescription: "The US terminated its tax treaty with Hungary effective January 1, 2024. Full 30% US dividend withholding now applies, on top of Hungary's flat 15% PIT."
-  ogTitle: "US-Hungary Tax Treaty: Terminated Since 2024 - What It Means (2026)"
+  ogTitle: "US-Hungary Tax Treaty: Terminated Since 2024 - What It Means (2027)"
   ogDescription: "The US terminated its tax treaty with Hungary effective January 1, 2024. Full 30% US dividend withholding now applies, on top of Hungary's flat 15% PIT."
   ogImage: "/images/blog/taxes/us-hungary-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Hungary Tax Treaty: Terminated Since 2024 - What It Means (2026)"
+  headline: "US-Hungary Tax Treaty: Terminated Since 2024 - What It Means (2027)"
   description: "The US terminated its tax treaty with Hungary effective January 1, 2024. Full 30% US dividend withholding now applies, on top of Hungary's flat 15% PIT."
   author: "Tzion Sigron"
   datePublished: "2026-09-20"
@@ -53,7 +53,7 @@ Before January 1, 2024, individual investors benefited from a reduced US withhol
 
 **Why it happened:** the termination stemmed from Hungary's veto of EU-wide implementation of the OECD's global minimum tax framework, which nearly 140 countries have signed onto. The US Treasury's position was that Hungary's continued 9% corporate rate, combined with the treaty, created an opening for tax avoidance the treaty was never designed to protect. Corporate investors are affected differently (Hungarian-source dividends to US corporate holders remain untaxed under Hungarian domestic law regardless of the treaty), but that carve-out doesn't help an individual holding US stocks from Hungary.
 
-**No renegotiation is currently underway.** As of 2026, the treaty remains fully terminated, and there's no indicated timeline for a replacement.
+**No renegotiation is currently underway.** As of 2027, the treaty remains fully terminated, and there's no indicated timeline for a replacement.
 
 ---
 

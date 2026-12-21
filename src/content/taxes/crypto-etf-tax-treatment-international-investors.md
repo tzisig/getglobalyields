@@ -17,15 +17,15 @@ draft: false
 readingTime: "8 min read"
 featured: false
 seo:
-  metaTitle: "Spot Crypto ETF Tax for Non-US Investors (2026)"
+  metaTitle: "Spot Crypto ETF Tax for Non-US Investors (2027)"
   metaDescription: "IBIT, FBTC, and GBTC are grantor trusts, not regulated investment companies - a structural difference that changes their tax treatment, including for non-US."
-  ogTitle: "Spot Crypto ETF Tax Treatment for International Investors (2026)"
+  ogTitle: "Spot Crypto ETF Tax Treatment for International Investors (2027)"
   ogDescription: "IBIT, FBTC, and GBTC are grantor trusts, not regulated investment companies - a structural difference that changes their tax treatment, including for non-US."
   ogImage: "/images/blog/taxes/crypto-etf-tax-treatment-international-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Spot Crypto ETF Tax Treatment for International Investors (2026)"
+  headline: "Spot Crypto ETF Tax Treatment for International Investors (2027)"
   description: "IBIT, FBTC, and GBTC are grantor trusts, not regulated investment companies - a structural difference that changes their tax treatment, including for non-US."
   author: "Tzion Sigron"
   datePublished: "2026-09-17"

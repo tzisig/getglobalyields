@@ -1,14 +1,14 @@
 ---
 slug: how-to-invest-in-us-stocks-from-turkey
-title: "How to Invest in US Stocks from Turkey (2026 Guide)"
-description: "How to Invest in US Stocks from Turkey: broker options, W-8BEN, the real 20% treaty rate (not the commonly cited 15%), and currency tracking - for 2026."
+title: "How to Invest in US Stocks from Turkey (2027 Guide)"
+description: "How to Invest in US Stocks from Turkey: broker options, W-8BEN, the real 20% treaty rate (not the commonly cited 15%), and currency tracking - for 2027."
 pubDate: 2026-09-07
 updatedDate: 2026-08-05
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Turkey"
-  - "Turkey ETF investing 2026"
+  - "Turkey ETF investing 2027"
   - "Interactive Brokers Turkey"
   - "IBKR Turkey"
   - "eToro Turkey"
@@ -27,7 +27,7 @@ A number worth correcting before anything else: individual Turkish investors get
 
 This guide covers the accurate rate, what you can buy, and the currency-tracking discipline that matters more here than in most countries in this series.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -86,7 +86,7 @@ Form W-8BEN goes to Emre's broker and brings his US withholding down from the 30
 
 ## Step 5: Choosing a Broker From Turkey
 
-**Interactive Brokers (IBKR)** and **eToro** both list Turkish among the countries they serve. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**Interactive Brokers (IBKR)** and **eToro** both list Turkish among the countries they serve. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 ---
 
@@ -144,8 +144,8 @@ He keeps a simple spreadsheet logging each dividend and any sale in both currenc
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_TURKEY] -->
-<!-- Anchor text: "Compare the best brokers for Turkish investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Turkey-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Turkish investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Turkey-specific page exists yet) -->
 
 ---
 

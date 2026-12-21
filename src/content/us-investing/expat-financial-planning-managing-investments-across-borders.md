@@ -1,6 +1,6 @@
 ---
 slug: expat-financial-planning-managing-investments-across-borders
-title: "Expat Financial Planning: US Investing from Abroad (2026)"
+title: "Expat Financial Planning: US Investing from Abroad (2027)"
 description: "Financial planning for expats investing in US markets. Broker selection, tax treaties, W-8BEN, currency risk, and cross-border account structures explained."
 pubDate: 2026-05-20
 updatedDate: 2026-05-20
@@ -9,7 +9,7 @@ categories: ["US Investing"]
 tags:
   - "expat financial planning"
   - "cross border investing"
-  - "FBAR FATCA 2026"
+  - "FBAR FATCA 2027"
   - "PFIC rules US expats"
   - "Irish UCITS ETF"
   - "OBBBA remittance tax"
@@ -192,11 +192,11 @@ The most important criterion for expats is not the commission schedule. It's whe
 
 The honest caveat: the platform is genuinely complex. If you want something that feels like a consumer app, IBKR is not it. For investors managing serious cross-border portfolios, that complexity is the trade-off for capability and cost efficiency - and most find it worthwhile.
 
-For a more detailed breakdown of IBKR's fee structure and account setup, see our [Interactive Brokers review](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/).
+For a more detailed breakdown of IBKR's fee structure and account setup, see our [Interactive Brokers review](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/).
 
 **Saxo Bank** serves a different part of the market - larger portfolios where service quality and platform experience matter as much as the fee schedule. Access to 71,000+ instruments across 50+ exchanges, institutional-quality research, and a tiered account structure (Classic, Platinum, VIP) where better pricing unlocks at higher deposit levels. The fees are higher than IBKR, which matters less at the portfolio sizes Saxo is designed for. It is a strong choice for investors who prioritize comprehensive market access and direct client service over absolute cost minimization.
 
-Full details are in our [Saxo Bank review](/best-brokers/saxo-bank-review-2026/).
+Full details are in our [Saxo Bank review](/best-brokers/saxo-bank-review-2027/).
 
 What both platforms share: genuine cross-border functionality, multi-currency accounts, and a realistic path to maintaining your account when your country of residence changes. That reliability is worth more to an expat investor than a marginally lower commission structure on a platform that might restrict your account the moment you update your address.
 
@@ -276,7 +276,7 @@ Everything else - asset allocation, return optimization, yield maximization - wo
 
 ---
 
-*Found this useful? Our [Interactive Brokers review](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) and [Saxo Bank review](/best-brokers/saxo-bank-review-2026/) go deeper on the two platforms most recommended for internationally mobile investors.*
+*Found this useful? Our [Interactive Brokers review](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) and [Saxo Bank review](/best-brokers/saxo-bank-review-2027/) go deeper on the two platforms most recommended for internationally mobile investors.*
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 slug: us-ukraine-tax-treaty-investors
-title: "US-Ukraine Tax Treaty for Investors: Dividends vs. Gains Gap (2026)"
+title: "US-Ukraine Tax Treaty for Investors: Dividends vs. Gains Gap (2027)"
 description: "US-Ukraine tax treaty guide for individual investors. The 15% dividend rate, and why Ukraine taxes foreign dividends at 14% combined but capital gains from securities at 23% combined under the wartime military levy."
 pubDate: 2026-11-10
 updatedDate: 2026-09-08
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Ukraine Tax Treaty: The Dividends-vs-Gains Tax Gap (2026)"
+  metaTitle: "US-Ukraine Tax Treaty: The Dividends-vs-Gains Tax Gap (2027)"
   metaDescription: "A US-Ukraine tax treaty caps dividend withholding at 15%. Why Ukraine taxes foreign dividends at 14% combined but capital gains from securities at 23%."
-  ogTitle: "US-Ukraine Tax Treaty: The Dividends-vs-Gains Tax Gap (2026)"
+  ogTitle: "US-Ukraine Tax Treaty: The Dividends-vs-Gains Tax Gap (2027)"
   ogDescription: "A US-Ukraine tax treaty caps dividend withholding at 15%. Why Ukraine taxes foreign dividends at 14% combined but capital gains from securities at 23%."
   ogImage: "/images/blog/taxes/us-ukraine-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Ukraine Tax Treaty: The Dividends-vs-Gains Tax Gap (2026)"
+  headline: "US-Ukraine Tax Treaty: The Dividends-vs-Gains Tax Gap (2027)"
   description: "A US-Ukraine tax treaty caps dividend withholding at 15%. Why Ukraine taxes foreign dividends at 14% combined but capital gains from securities at 23%."
   author: "Tzion Sigron"
   datePublished: "2026-11-10"

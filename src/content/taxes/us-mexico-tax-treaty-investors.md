@@ -1,6 +1,6 @@
 ---
 slug: us-mexico-tax-treaty-investors
-title: "US-Mexico Tax Treaty for Investors: Why US Gains Miss the BMV Rate (2026)"
+title: "US-Mexico Tax Treaty for Investors: Why US Gains Miss the BMV Rate (2027)"
 description: "US-Mexico tax treaty guide for individual investors. The 10% portfolio dividend rate, why US stock gains don't get Mexico's preferential BMV rate, self-assessment with foreign brokers, and Interactive Brokers/eToro access."
 pubDate: 2026-10-08
 updatedDate: 2026-08-26
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Mexico Tax Treaty: The 10% Dividend Rate (2026)"
+  metaTitle: "US-Mexico Tax Treaty: The 10% Dividend Rate (2027)"
   metaDescription: "How the US-Mexico tax treaty caps dividend withholding at 10% for individuals. Why US stock capital gains don't get Mexico's preferential BMV rate,."
-  ogTitle: "US-Mexico Tax Treaty Guide for Investors: 10% Dividend Rate (2026)"
+  ogTitle: "US-Mexico Tax Treaty Guide for Investors: 10% Dividend Rate (2027)"
   ogDescription: "How the US-Mexico tax treaty caps dividend withholding at 10% for individuals. Why US stock capital gains don't get Mexico's preferential BMV rate,."
   ogImage: "/images/blog/taxes/us-mexico-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Mexico Tax Treaty Guide for Investors: 10% Dividend Rate (2026)"
+  headline: "US-Mexico Tax Treaty Guide for Investors: 10% Dividend Rate (2027)"
   description: "How the US-Mexico tax treaty caps dividend withholding at 10% for individuals. Why US stock capital gains don't get Mexico's preferential BMV rate,."
   author: "Tzion Sigron"
   datePublished: "2026-10-08"
@@ -143,5 +143,5 @@ The treaty delivers a solid, standard result on dividends: 10% US withholding on
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [Investing in US Stocks from Brazil](/taxes/us-brazil-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

@@ -1,6 +1,6 @@
 ---
-slug: buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2026
-title: "TQQQ vs QQQ: Which Is Right for Non-US Investors in 2026?"
+slug: buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2027
+title: "TQQQ vs QQQ: Which Is Right for Non-US Investors in 2027?"
 description: "Compare TQQQ vs QQQ for international investors. Learn about volatility decay, taxes, risks, and when to use leveraged ETFs safely."
 pubDate: 2026-04-05
 updatedDate: 2026-05-12
@@ -14,7 +14,7 @@ tags:
   - "ibkr non us investors"
   - "tqqq vs qqq"
   - "leveraged etf risks"
-heroImage: "/images/blog/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2026.webp"
+heroImage: "/images/blog/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2027.webp"
 heroImageWidth: 840
 heroImageHeight: 560
 draft: false
@@ -94,7 +94,7 @@ This is why long-term holding of TQQQ in unstable markets can fail - even if the
 ### **Dividend Withholding**
 
 - Typically 30% for non-US investors
-- Reduced via tax treaties (e.g., [Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/), EU)
+- Reduced via tax treaties (e.g., [Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/), EU)
 - Requires [W-8BEN](/taxes/w8ben-form-non-us-investors/)
 
 The default [US withholding rate](/taxes/taxes-us-dividends-foreign-investors/) is 30% - but most countries have a tax treaty that reduces this.
@@ -180,9 +180,9 @@ Before investing, you need the right broker. Key requirements:
 - Reliable execution
 - Options support
 
-For managing leveraged ETF risk, read our [Risk Management Guide](/strategies/risk-management-leveraged-etf-investors-2026/). For the long-term outlook, see [TQQQ Long-Term Outlook](/strategies/tqqq-long-term-outlook/). Use the [Broker Finder](/resources/broker-finder/) and [Broker Calculator](/resources/broker-calculator/) to compare costs.
+For managing leveraged ETF risk, read our [Risk Management Guide](/strategies/risk-management-leveraged-etf-investors-2027/). For the long-term outlook, see [TQQQ Long-Term Outlook](/strategies/tqqq-long-term-outlook/). Use the [Broker Finder](/resources/broker-finder/) and [Broker Calculator](/resources/broker-calculator/) to compare costs.
 
-We recommend IBKR for most non-US investors [here's our full review.](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+We recommend IBKR for most non-US investors [here's our full review.](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
 ## **Final Takeaway**
 

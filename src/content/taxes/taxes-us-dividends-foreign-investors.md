@@ -1,6 +1,6 @@
 ---
 slug: taxes-us-dividends-foreign-investors
-title: "US Dividend Withholding Tax for Foreign Investors (2026)"
+title: "US Dividend Withholding Tax for Foreign Investors (2027)"
 description: "How the US taxes dividends paid to non-residents. The 30% default rate, treaty reductions, ETF vs stock treatment, and how to reclaim overwithholding."
 pubDate: 2026-05-24
 updatedDate: 2026-08-04
@@ -24,15 +24,15 @@ draft: false
 readingTime: "15 min read"
 featured: true
 seo:
-  metaTitle: "US Dividend Withholding Tax for Foreign Investors (2026)"
+  metaTitle: "US Dividend Withholding Tax for Foreign Investors (2027)"
   metaDescription: "Complete guide to US dividend withholding tax for non-US residents. Learn how to claim tax treaty reductions, avoid default 30% rate, and reclaim tax."
-  ogTitle: "US Dividend Withholding Tax for Foreign Investors (2026)"
+  ogTitle: "US Dividend Withholding Tax for Foreign Investors (2027)"
   ogDescription: "Complete guide to US dividend withholding tax for non-US residents. Learn how to claim tax treaty reductions, avoid default 30% rate, and reclaim tax."
   ogImage: "/images/blog/taxes/taxes-us-dividends-foreign-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US Dividend Withholding Tax for Foreign Investors (2026)"
+  headline: "US Dividend Withholding Tax for Foreign Investors (2027)"
   description: "Complete guide to US dividend withholding tax for non-US residents. Learn how to claim tax treaty reductions, avoid default 30% rate, and reclaim tax."
   author: "Tzion Sigron"
   datePublished: "2026-05-24"
@@ -57,7 +57,7 @@ US tax law does not care about your citizenship or passport. It cares about your
 
 A nonresident alien (NRA) is any individual who is not a US citizen, does not hold a green card, and does not meet the substantial presence test - which requires being physically present in the United States for at least 31 days in the current year and 183 days over the current and prior two years (using a weighted formula).
 
-If you live in [Germany](/us-investing/how-to-invest-in-us-stocks-from-germany/), [Israel](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2026/), [Canada](/us-investing/how-to-invest-in-us-stocks-from-canada/), Japan, or anywhere else outside the US, hold US stocks through a foreign or US brokerage, and do not have a green card or meet the substantial presence test - you are an NRA for US tax purposes.
+If you live in [Germany](/us-investing/how-to-invest-in-us-stocks-from-germany/), [Israel](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2027/), [Canada](/us-investing/how-to-invest-in-us-stocks-from-canada/), Japan, or anywhere else outside the US, hold US stocks through a foreign or US brokerage, and do not have a green card or meet the substantial presence test - you are an NRA for US tax purposes.
 
 NRAs are taxed by the US only on US-source income. Worldwide income is off the table. But US-source dividends from US corporations are very much on it.
 
@@ -143,7 +143,7 @@ The table below shows verified rates for major countries based on the IRS treaty
 
 Countries without a US income tax treaty include Brazil, Singapore, UAE, Saudi Arabia, Hong Kong, and Argentina. Investors from these countries pay the full 30% default on US dividends. There is no mechanism to reduce this short of restructuring through a treaty-country entity, which raises its own anti-abuse questions.
 
-**A note on [Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/):** The US-Israel tax treaty (signed 1975, updated multiple times) is notably less favorable than the treaties with European partners. An individual portfolio investor gets the treaty's 25% rate - a reduction from the 30% statutory default, but the weakest dividend rate of any major US treaty partner. Only a corporate investor holding 10% or more reaches the lower 12.5% tier. This contrasts sharply with the 15% treaty rate that [German](/taxes/us-germany-tax-treaty-investors/), British, or [Canadian](/taxes/us-canada-tax-treaty-investors-2026/) investors enjoy. An Israeli investor who has not filed a W-8BEN faces the full 30% until they claim treaty benefits - and even then, the treaty is limited compared to Europe.
+**A note on [Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/):** The US-Israel tax treaty (signed 1975, updated multiple times) is notably less favorable than the treaties with European partners. An individual portfolio investor gets the treaty's 25% rate - a reduction from the 30% statutory default, but the weakest dividend rate of any major US treaty partner. Only a corporate investor holding 10% or more reaches the lower 12.5% tier. This contrasts sharply with the 15% treaty rate that [German](/taxes/us-germany-tax-treaty-investors/), British, or [Canadian](/taxes/us-canada-tax-treaty-investors-2027/) investors enjoy. An Israeli investor who has not filed a W-8BEN faces the full 30% until they claim treaty benefits - and even then, the treaty is limited compared to Europe.
 
 **Japan is the notable positive exception** in the table - the 2003 treaty, updated by a 2019 Protocol, delivers a 10% portfolio rate instead of the usual 15%, and a 0% rate on interest. This makes Japan one of the more favorable US treaty partners for investors.
 
@@ -291,7 +291,7 @@ For publicly traded US REITs, the FIRPTA exemption for domestically controlled e
 - [ ] Check whether your country has a US tax treaty and what the dividend rate is - use the [Tax Map](/resources/tax-map/) for a quick overview
 - [ ] Complete Form [W-8BEN](/taxes/w8ben-form-non-us-investors/) and submit it to your broker
 - [ ] Name your country of residence on Line 9 - that is what claims the treaty rate (15% for most European investors, under Article 10); leave Line 10 blank unless your claim needs conditions Line 9 does not cover
-- [ ] Choose a [broker that handles treaty documentation correctly](/best-brokers/best-brokers-international-investors-2026/) for your country
+- [ ] Choose a [broker that handles treaty documentation correctly](/best-brokers/best-brokers-international-investors-2027/) for your country
 
 **Annually:**
 - [ ] Review Form 1042-S received from your broker by March 15
@@ -354,6 +354,6 @@ Before you invest, it helps to know exactly where you stand:
 
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
-- [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2026/)
+- [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2027/)
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
 - [US-Germany Tax Treaty for Investors](/taxes/us-germany-tax-treaty-investors/)

@@ -1,7 +1,7 @@
 ---
 slug: us-russia-tax-treaty-investors
-title: "US-Russia Tax Treaty: Suspended Status and What It Means (2026)"
-description: "The US-Russia tax treaty's core provisions have been suspended since August 16, 2024, and US brokerage access for Russian residents is not realistically available under current sanctions. What the treaty covered, what's suspended, and where things stand in 2026."
+title: "US-Russia Tax Treaty: Suspended Status and What It Means (2027)"
+description: "The US-Russia tax treaty's core provisions have been suspended since August 16, 2024, and US brokerage access for Russian residents is not realistically available under current sanctions. What the treaty covered, what's suspended, and where things stand in 2027."
 pubDate: 2026-08-04
 updatedDate: 2026-08-04
 author: "Tzion Sigron"
@@ -40,7 +40,7 @@ schema:
      Recommended: Responsive AdSense display unit
      Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
-**This article is a reference, not a practical how-to guide, and that distinction matters more here than for any other country covered on this site.** As of 2026, opening or maintaining a mainstream US brokerage account as a Russian resident is not realistically available - not primarily because of the tax treaty, but because of sanctions compliance decisions major US brokers have made since 2022. Interactive Brokers has been actively closing existing accounts held by Russian residents, including clients with EU residence permits, and settled an $11.8 million OFAC enforcement action in July 2025 that covered, among other things, apparent violations of Russia sanctions programs. This is not a gap in customer service that a workaround fixes - it reflects US financial institutions' own compliance obligations under US sanctions law.
+**This article is a reference, not a practical how-to guide, and that distinction matters more here than for any other country covered on this site.** As of 2027, opening or maintaining a mainstream US brokerage account as a Russian resident is not realistically available - not primarily because of the tax treaty, but because of sanctions compliance decisions major US brokers have made since 2022. Interactive Brokers has been actively closing existing accounts held by Russian residents, including clients with EU residence permits, and settled an $11.8 million OFAC enforcement action in July 2025 that covered, among other things, apparent violations of Russia sanctions programs. This is not a gap in customer service that a workaround fixes - it reflects US financial institutions' own compliance obligations under US sanctions law.
 
 This article exists as a documented record of the treaty's terms and current suspended status, for anyone tracking the situation or revisiting it if circumstances change in the future. It is not intended, and should not be read, as guidance for circumventing broker restrictions or sanctions compliance requirements.
 
@@ -58,7 +58,7 @@ The Convention Between the United States of America and the Russian Federation f
 
 For the record, and for anyone revisiting this if the treaty's operation is ever restored, the pre-suspension treaty rates for a portfolio investor were:
 
-| Income Type | Pre-Suspension Treaty Rate | Current Status (2026) |
+| Income Type | Pre-Suspension Treaty Rate | Current Status (2027) |
 |---|---|---|
 | Dividends (portfolio) | 10% | Suspended - 30% default applies |
 | Interest | 0% | Suspended - 30% default applies |
@@ -80,7 +80,7 @@ With the treaty's dividend and interest provisions suspended, a Russian resident
 
 ## Broker Access: The Bigger Barrier
 
-Even setting the treaty suspension aside, broker-level sanctions compliance is the more immediate obstacle in 2026.
+Even setting the treaty suspension aside, broker-level sanctions compliance is the more immediate obstacle in 2027.
 
 **What's documented:** Interactive Brokers began restricting Russian clients' accounts following Russia's 2022 invasion of Ukraine - initially blocking ruble deposits, new EU securities positions, and euro-denominated transactions. Restrictions expanded through 2024, including blocking deposits in additional currencies. In November 2024, IBKR notified Russian clients holding EU residence permits that their accounts would be closed within 30 days, a move reported as connected to an October 2024 expansion of US blocking sanctions covering more individuals and entities. In July 2025, IBKR settled with OFAC for approximately $11.8 million over apparent sanctions violations spanning 2016 to January 2024, including conduct related to Russia sanctions programs.
 

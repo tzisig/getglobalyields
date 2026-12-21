@@ -9,7 +9,7 @@ categories: ["Strategies"]
 tags:
   - "TQQQ 225 day moving average"
   - "QQQ moving average strategy"
-  - "TQQQ strategy 2026"
+  - "TQQQ strategy 2027"
   - "leveraged ETF timing strategy"
   - "Masonson QQQ strategy"
   - "moving average QQQ backtest"
@@ -24,12 +24,12 @@ featured: false
 
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Top of article, before content
-     Recommended: Responsive AdSense display unit or broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/), [Saxo](/best-brokers/saxo-bank-review-2026/))
+     Recommended: Responsive AdSense display unit or broker affiliate banner ([IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/), [Saxo](/best-brokers/saxo-bank-review-2027/))
      Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
 ## Who This Article Is For
 
-Take a hypothetical [Israeli](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2026/) investor, David, with $80,000 in TQQQ, who found the 225-day SMA strategy in early 2022 - right after QQQ crossed below the line in January. He moves to cash. He avoids the 79% drawdown. He re-enters in late November 2022 when QQQ crosses back above. He captures the full 198% 2023 rally. On paper, the strategy worked exactly as advertised. For the fundamental choice between TQQQ and QQQ, see [TQQQ vs QQQ](/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2026/). Also see [TQQQ Long-Term Outlook](/strategies/tqqq-long-term-outlook/), [Dollar-Cost Averaging TQQQ](/strategies/dollar-cost-averaging-tqqq/), and [Compounding Returns with TQQQ](/strategies/compounding-returns-tqqq/).
+Take a hypothetical [Israeli](/us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2027/) investor, David, with $80,000 in TQQQ, who found the 225-day SMA strategy in early 2022 - right after QQQ crossed below the line in January. He moves to cash. He avoids the 79% drawdown. He re-enters in late November 2022 when QQQ crosses back above. He captures the full 198% 2023 rally. On paper, the strategy worked exactly as advertised. For the fundamental choice between TQQQ and QQQ, see [TQQQ vs QQQ](/strategies/buying-tqqq-vs-qqq-which-is-right-for-international-investors-in-2027/). Also see [TQQQ Long-Term Outlook](/strategies/tqqq-long-term-outlook/), [Dollar-Cost Averaging TQQQ](/strategies/dollar-cost-averaging-tqqq/), and [Compounding Returns with TQQQ](/strategies/compounding-returns-tqqq/).
 
 The catch is that one successful exit does not prove long-term superiority. Masonson's research shows lower risk-adjusted returns when the strategy is applied to TQQQ than when TQQQ is simply held, because moving-average exits can miss the rapid recoveries that drive much of its decade-long compounding.
 

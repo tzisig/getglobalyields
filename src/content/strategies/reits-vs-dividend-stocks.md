@@ -1,18 +1,18 @@
 ---
 slug: reits-vs-dividend-stocks
-title: "REITs vs Dividend Stocks: Best for Passive Income in 2026?"
-description: "REITs vs Dividend Stocks for international investors. Yield, withholding tax treatment, volatility, and which fits a non-US income portfolio better in 2026."
+title: "REITs vs Dividend Stocks: Best for Passive Income in 2027?"
+description: "REITs vs Dividend Stocks for international investors. Yield, withholding tax treatment, volatility, and which fits a non-US income portfolio better in 2027."
 pubDate: 2026-05-30
 updatedDate: 2026-05-30
 author: "Tzion Sigron"
 categories: ["Strategies"]
 tags:
   - "REITs vs Dividend Stocks"
-  - "passive income 2026"
+  - "passive income 2027"
   - "REIT investing international"
-  - "dividend stocks 2026"
+  - "dividend stocks 2027"
   - "Realty Income O"
-  - "dividend aristocrats 2026"
+  - "dividend aristocrats 2027"
   - "FIRPTA foreign investors"
   - "passive income Israel"
 heroImage: "/images/blog/strategies/reits-vs-dividend-stocks.webp"
@@ -35,7 +35,6 @@ schema:
       answer: "The historical average spread of All Equity REIT yields over the 10-year Treasury since 2000 is approximately 1.4%. At current 10-year rates of ~4.3%, quality REITs yielding 5.7%+ offer spreads in line with historical norms. Category-average yields of ~4% do not."
     - question: "Which is better for a Roth IRA?"
       answer: "REITs, clearly. Inside a Roth IRA, US withholding does not apply and distributions compound tax-free. The gross yield advantage is fully realized without any drag."
-
 ---
 
 ---
@@ -54,7 +53,7 @@ This guide works through both sides with verified 2026 data and ends with a conc
 
 ## Bottom Line Up Front
 
-For most international investors in a taxable account, **high-quality dividend stocks from US corporations end up ahead of US REITs - but not for the reason usually given**. The withholding rate is identical: the US-[Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/) treaty applies 25% to REIT distributions and ordinary corporate dividends alike, and on net income per dollar invested the REIT actually wins. The REIT disadvantage shows up at exit: share sales trigger FIRPTA withholding that standard equity sales do not, and the return-of-capital portion of distributions - while not immediately taxable - erodes cost basis and enlarges the gain you eventually pay tax on.
+For most international investors in a taxable account, **high-quality dividend stocks from US corporations end up ahead of US REITs - but not for the reason usually given**. The withholding rate is identical: the US-[Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/) treaty applies 25% to REIT distributions and ordinary corporate dividends alike, and on net income per dollar invested the REIT actually wins. The REIT disadvantage shows up at exit: share sales trigger FIRPTA withholding that standard equity sales do not, and the return-of-capital portion of distributions - while not immediately taxable - erodes cost basis and enlarges the gain you eventually pay tax on.
 
 The calculation flips in two specific situations: investors holding inside a tax-advantaged account (Roth IRA or equivalent), and Israeli olim hadashim during their 10-year tax exemption window. In both cases, the REIT yield advantage is compelling because the tax drag is eliminated or substantially reduced.
 
@@ -129,7 +128,7 @@ The US default withholding rate on dividends paid to foreign investors is 30%. F
 
 **Critical distinction - what W-8BEN actually does for Israeli investors:**
 
-- On **dividends from US corporations**: W-8BEN reduces withholding from 30% to **25%** under the [US-Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/) treaty (Article 12). The treaty's lower **12.5%** tier is reserved for a company holding at least 10% of the payer's voting stock - it is not available to an individual portfolio investor.
+- On **dividends from US corporations**: W-8BEN reduces withholding from 30% to **25%** under the [US-Israel](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/) treaty (Article 12). The treaty's lower **12.5%** tier is reserved for a company holding at least 10% of the payer's voting stock - it is not available to an individual portfolio investor.
 - On **REIT ordinary dividends**: W-8BEN also applies the **25%** portfolio rate, provided you are an individual holding less than a 10% interest in the REIT. Above that threshold the treaty rate falls away and the 30% statutory rate applies.
 - On **US interest income**: the treaty caps withholding at **17.5%** under Article 13 - the Interest article of the convention. Article 13 reduces the rate to 10% for certain banks, savings institutions, and insurance companies, and to 0% for government-backed debt. Verified from the IRS treaty technical explanation (irs.gov/pub/irs-trty/israel.pdf) and confirmed by taxesforexpats.com (April 2026).
 
@@ -137,7 +136,7 @@ The US default withholding rate on dividends paid to foreign investors is 30%. F
 
 The practical consequence matters: for an Israeli retail investor, **REIT distributions and ordinary corporate dividends are withheld at the same 25%.** There is no withholding advantage to dividend stocks here. What still separates the two is FIRPTA at exit and the basis erosion from return of capital - both covered below - not the rate on the income itself.
 
-Always verify the withholding rate your broker applies to each position. [IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) displays this in the tax detail of each security's dividend history.
+Always verify the withholding rate your broker applies to each position. [IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) displays this in the tax detail of each security's dividend history.
 
 ### Charge 2: FIRPTA on Share Sales
 

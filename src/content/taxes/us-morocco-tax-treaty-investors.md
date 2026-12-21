@@ -1,6 +1,6 @@
 ---
 slug: us-morocco-tax-treaty-investors
-title: "US-Morocco Tax Treaty for Investors: The 20% Foreign-Securities Rate (2026)"
+title: "US-Morocco Tax Treaty for Investors: The 20% Foreign-Securities Rate (2027)"
 description: "US-Morocco tax treaty guide for individual investors. The 15% dividend rate, why Morocco taxes gains on US stocks at 20% instead of the 15% domestic-listed rate, and the self-declaration requirement for foreign dividends."
 pubDate: 2026-09-14
 updatedDate: 2026-08-16
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Morocco: The 20% Foreign-Securities Rate (2026)"
+  metaTitle: "US-Morocco: The 20% Foreign-Securities Rate (2027)"
   metaDescription: "The US-Morocco tax treaty holds dividend withholding to 15%. Why Morocco taxes gains on US stocks at 20%, not the 15% rate that applies to Casablanca-listed."
-  ogTitle: "US-Morocco Tax Treaty: The 20% Foreign-Securities Rate (2026)"
+  ogTitle: "US-Morocco Tax Treaty: The 20% Foreign-Securities Rate (2027)"
   ogDescription: "The US-Morocco tax treaty holds dividend withholding to 15%. Why Morocco taxes gains on US stocks at 20%, not the 15% rate that applies to Casablanca-listed."
   ogImage: "/images/blog/taxes/us-morocco-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Morocco Tax Treaty: The 20% Foreign-Securities Rate (2026)"
+  headline: "US-Morocco Tax Treaty: The 20% Foreign-Securities Rate (2027)"
   description: "The US-Morocco tax treaty holds dividend withholding to 15%. Why Morocco taxes gains on US stocks at 20%, not the 15% rate that applies to Casablanca-listed."
   author: "Tzion Sigron"
   datePublished: "2026-09-14"

@@ -1,6 +1,6 @@
 ---
 slug: us-vietnam-tax-treaty-investors
-title: "Investing in US Stocks from Vietnam: No Treaty, New 2026 Tax Law (2026)"
+title: "Investing in US Stocks from Vietnam: No Treaty, New 2026 Tax Law (2027)"
 description: "No tax treaty covers US-Vietnam, leaving dividends withheld at the full 30%. Vietnam's new Personal Income Tax Law (effective July 1, 2026) reshapes rates - here's what's confirmed for foreign securities and what remains unclear."
 pubDate: 2026-10-25
 updatedDate: 2026-08-27
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers Vietnam: US Stock Tax Guide (2026)"
+  metaTitle: "Interactive Brokers Vietnam: US Stock Tax Guide (2027)"
   metaDescription: "No tax treaty covers US-Vietnam, leaving dividends withheld at the full 30%. Vietnam's new 2026 Personal Income Tax Law and what it means for US stock."
-  ogTitle: "Interactive Brokers Vietnam: US Stock Tax Guide (2026)"
+  ogTitle: "Interactive Brokers Vietnam: US Stock Tax Guide (2027)"
   ogDescription: "No tax treaty covers US-Vietnam, leaving dividends withheld at the full 30%. Vietnam's new 2026 Personal Income Tax Law and what it means for US stock."
   ogImage: "/images/blog/taxes/us-vietnam-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers Vietnam: US Stock Tax Guide (2026)"
+  headline: "Interactive Brokers Vietnam: US Stock Tax Guide (2027)"
   description: "No tax treaty covers US-Vietnam, leaving dividends withheld at the full 30%. Vietnam's new 2026 Personal Income Tax Law and what it means for US stock."
   author: "Tzion Sigron"
   datePublished: "2026-10-25"
@@ -115,6 +115,6 @@ The US side is simple and fixed: no treaty, 30% withholding on dividends, nothin
 
 - [US-Philippines Tax Treaty: Resident and OFW Rules](/taxes/us-philippines-tax-treaty-investors/)
 - [Interactive Brokers Singapore: US Stock Tax Guide](/taxes/us-singapore-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)

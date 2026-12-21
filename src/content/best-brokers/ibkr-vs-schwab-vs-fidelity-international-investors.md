@@ -30,7 +30,7 @@ Interactive Brokers, Charles Schwab, and Fidelity are the three names that come 
 
 ## Interactive Brokers - Built for International Access From the Ground Up
 
-[Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) accepts account applications from residents of 200+ countries and territories, with W-8BEN and treaty documentation handled digitally as part of onboarding, covered in more detail in our [multi-currency accounts guide](/us-investing/multi-currency-investment-accounts/). This is the broker's core business model, not an accommodation - IBKR was built to serve a genuinely global client base from the start, and its entire product, compliance, and support infrastructure reflects that founding orientation rather than treating international access as a secondary feature bolted onto a primarily domestic business.
+[Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) accepts account applications from residents of 200+ countries and territories, with W-8BEN and treaty documentation handled digitally as part of onboarding, covered in more detail in our [multi-currency accounts guide](/us-investing/multi-currency-investment-accounts/). This is the broker's core business model, not an accommodation - IBKR was built to serve a genuinely global client base from the start, and its entire product, compliance, and support infrastructure reflects that founding orientation rather than treating international access as a secondary feature bolted onto a primarily domestic business.
 
 **For a non-US resident:** this is the most straightforward of the three, with the broadest country eligibility and the most mature international onboarding process, built around exactly the kind of investor this site is written for.
 
@@ -111,6 +111,6 @@ These three brokers get grouped together constantly in general "best US broker" 
 
 ## Related Guides
 
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
-- [Interactive Brokers Review 2026](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
+- [Interactive Brokers Review 2027](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 - [Multi-Currency Investment Accounts Guide](/us-investing/multi-currency-investment-accounts/)

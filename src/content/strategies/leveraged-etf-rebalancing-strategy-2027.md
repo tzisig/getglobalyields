@@ -1,5 +1,5 @@
 ---
-slug: leveraged-etf-rebalancing-strategy-2026
+slug: leveraged-etf-rebalancing-strategy-2027
 title: "TQQQ Rebalancing Strategy: Timing and the Tax Trap"
 description: "A practical guide to rebalancing TQQQ and leveraged ETF portfolios: threshold bands, drift risk, and tax-efficient rebalancing strategy."
 pubDate: 2026-05-29
@@ -15,7 +15,7 @@ tags:
 - "rebalancing tax implications leveraged ETF"
 - "HFEA rebalancing frequency"
 - "UPRO portfolio rebalancing"
-heroImage: "/images/blog/strategies/leveraged-etf-rebalancing-strategy-2026.webp"
+heroImage: "/images/blog/strategies/leveraged-etf-rebalancing-strategy-2027.webp"
 heroImageWidth: 840
 heroImageHeight: 560
 draft: false
@@ -33,7 +33,6 @@ schema:
       answer: "Use new contributions to rebalance first. Direct all new capital to underweight positions before triggering any sale. In a year with large contributions relative to portfolio size, this can handle most drift without any taxable event."
     - question: "Is rebalancing into TQQQ after a large decline a good idea?"
       answer: "Mechanically, yes - if it brings your allocation back to target, it is the right action under the threshold framework. Emotionally, it is the hardest rebalancing action to execute. This is exactly why the threshold is set in advance: to remove the discretion that would otherwise cause you to avoid buying after a decline."
-
 ---
 
 ---
@@ -238,7 +237,7 @@ The rebalancing framework applies globally. What changes is the tax treatment of
 
 ### Israeli Investors
 
-[Israeli](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/) residents pay 25% capital gains tax on the real (inflation-adjusted) gain from the sale of securities, per the Income Tax Ordinance. As of 2025, investors whose annual capital income exceeds NIS 721,560 face an additional 2% surtax on top of the existing 3% general income surtax - bringing the effective rate on high-income capital gains to 30% above that threshold. Capital losses can be offset against capital gains, dividend income, and interest from other securities (provided the income was not taxed above 25%), and can be carried forward indefinitely.
+[Israeli](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/) residents pay 25% capital gains tax on the real (inflation-adjusted) gain from the sale of securities, per the Income Tax Ordinance. As of 2025, investors whose annual capital income exceeds NIS 721,560 face an additional 2% surtax on top of the existing 3% general income surtax - bringing the effective rate on high-income capital gains to 30% above that threshold. Capital losses can be offset against capital gains, dividend income, and interest from other securities (provided the income was not taxed above 25%), and can be carried forward indefinitely.
 
 **What this means in practice for a TQQQ portfolio:**
 
@@ -246,7 +245,7 @@ Consider an Israeli investor with a $300,000 portfolio, 20% TQQQ ($60,000), who 
 
 This is exactly why the contribution-first rule matters more for Israeli investors than for US investors in tax-advantaged accounts. Every NIS 100 of rebalancing gain avoided through contribution redirection saves NIS 25 in tax. For portfolios with regular contributions, most drift can be corrected without any sale.
 
-**Tax-loss harvesting in Israel:** When TQQQ falls and triggers the lower threshold, Israeli investors face the same opportunity as US investors: sell to realize the loss, hold a different instrument for 31 days to avoid the wash-sale equivalent concern under [Israeli tax](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/) practice (the Israeli Tax Authority has not issued a formal wash-sale rule identical to the US one, but best practice is to maintain a different instrument for 30+ days), then return to TQQQ. Realized losses carry forward indefinitely and offset future capital gains at the 25% rate.
+**Tax-loss harvesting in Israel:** When TQQQ falls and triggers the lower threshold, Israeli investors face the same opportunity as US investors: sell to realize the loss, hold a different instrument for 31 days to avoid the wash-sale equivalent concern under [Israeli tax](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/) practice (the Israeli Tax Authority has not issued a formal wash-sale rule identical to the US one, but best practice is to maintain a different instrument for 30+ days), then return to TQQQ. Realized losses carry forward indefinitely and offset future capital gains at the 25% rate.
 
 **New immigrant (oleh) exemption:** Israeli residents who qualify as new immigrants (olim hadashim) are exempt from Israeli tax on foreign-source capital gains for 10 years from the date of aliyah. For an oleh investing in US-listed leveraged ETFs through an overseas broker, rebalancing transactions during the exemption period generate zero Israeli tax liability. This is a significant practical advantage - rebalancing can follow the optimal threshold framework without any tax friction during the exemption window.
 
@@ -256,7 +255,7 @@ EU investors holding 2x UCITS leveraged ETFs rather than 3x US products face the
 
 ### IBKR Tools for Non-US Investors
 
-[Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)' portfolio analyst tools allow threshold monitoring across accounts. Non-US investors using IBKR can set allocation alerts that trigger when positions breach defined bands - automating the monthly check step without requiring manual calculation.
+[Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)' portfolio analyst tools allow threshold monitoring across accounts. Non-US investors using IBKR can set allocation alerts that trigger when positions breach defined bands - automating the monthly check step without requiring manual calculation.
 
 ---
 

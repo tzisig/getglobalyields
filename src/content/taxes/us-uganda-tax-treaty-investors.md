@@ -1,6 +1,6 @@
 ---
 slug: us-uganda-tax-treaty-investors
-title: "Investing in US Stocks from Uganda: Tax Rules and Broker Access (2026)"
+title: "Investing in US Stocks from Uganda: Tax Rules and Broker Access (2027)"
 description: "Without a US-Uganda tax treaty, dividend withholding stays at the full 30%. What that means in practice, whether Interactive Brokers or eToro accept Ugandan residents, W-8BEN filing, Uganda's unilateral foreign tax credit, and PFIC risk."
 pubDate: 2026-06-28
 updatedDate: 2026-08-04
@@ -20,15 +20,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers Uganda: US Stock Tax Guide (2026)"
+  metaTitle: "Interactive Brokers Uganda: US Stock Tax Guide (2027)"
   metaDescription: "No US-Uganda tax treaty means 30% dividend withholding by default. Which brokers accept Ugandan residents, W-8BEN filing, and the foreign tax credit."
-  ogTitle: "Interactive Brokers Uganda: US Stock Tax Guide (2026)"
+  ogTitle: "Interactive Brokers Uganda: US Stock Tax Guide (2027)"
   ogDescription: "No US-Uganda tax treaty means 30% dividend withholding by default. Which brokers accept Ugandan residents, W-8BEN filing, and the foreign tax credit."
   ogImage: "/images/blog/taxes/us-uganda-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers Uganda: US Stock Tax Guide (2026)"
+  headline: "Interactive Brokers Uganda: US Stock Tax Guide (2027)"
   description: "No US-Uganda tax treaty means 30% dividend withholding by default. Which brokers accept Ugandan residents, W-8BEN filing, and the foreign tax credit."
   author: "Tzion Sigron"
   datePublished: "2026-06-28"
@@ -69,13 +69,13 @@ On a $10,000 US equity position yielding 2% ($200/year in dividends), the 30% wi
 
 ---
 
-## Can You Actually Open an Account? Broker Access in 2026
+## Can You Actually Open an Account? Broker Access in 2027
 
 This is the part most guides for treaty countries skip entirely, because it's rarely in question. For Uganda, it's central.
 
 **Interactive Brokers: accepts Ugandan residents.** IBKR is consistently listed as available to Uganda-based applicants by broker-comparison services and is the platform most non-treaty-country investors in this position end up using. It offers full access to US-listed stocks, ETFs, and options, with FX conversion costs that remain among the lowest available to any retail investor globally.
 
-**eToro: does not accept Ugandan residents.** Multiple broker-tracking sources confirm Uganda is on eToro's unsupported-country list as of 2026. If you're checking whether eToro is an option, the current answer is no - this isn't a temporary restriction described inconsistently across sources; it's a clear, current exclusion.
+**eToro: does not accept Ugandan residents.** Multiple broker-tracking sources confirm Uganda is on eToro's unsupported-country list as of 2027. If you're checking whether eToro is an option, the current answer is no - this isn't a temporary restriction described inconsistently across sources; it's a clear, current exclusion.
 
 **What this means practically:** for a Ugandan investor, the broker decision is less "which of several options fits my style" and more "confirm the one realistic option actually works for me." Before funding an account, verify directly with Interactive Brokers (or any other broker claiming to serve Uganda) that account opening is currently available, since broker country-eligibility lists change without much notice. The [broker finder](/resources/broker-finder/) tool can help track which platforms currently accept Ugandan applicants.
 
@@ -161,7 +161,7 @@ The two things actually worth acting on are more mundane than a treaty rate: con
 
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
-- [Interactive Brokers Review 2026](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
-- [How to Open a US Brokerage Account as a Non-Resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/)
+- [Interactive Brokers Review 2027](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
+- [How to Open a US Brokerage Account as a Non-Resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/)
 - [TQQQ Tax Guide for International Investors](/taxes/tqqq-tax-international-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

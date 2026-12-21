@@ -1,6 +1,6 @@
 ---
 slug: leaps-options-strategy-tqqq
-title: "LEAPS on TQQQ: Long-Term Options Strategy Guide (2026)"
+title: "LEAPS on TQQQ: Long-Term Options Strategy Guide (2027)"
 description: "LEAPS are pitched as cheaper TQQQ-like exposure. The mechanics, the real cost of that leverage, and why options on a leveraged ETF compound risk instead."
 pubDate: 2026-10-01
 updatedDate: 2026-08-06

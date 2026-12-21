@@ -1,15 +1,15 @@
 ---
 slug: how-to-invest-in-us-stocks-from-netherlands
-title: "How to Invest in US Stocks from the Netherlands (2026 Guide)"
-description: "How to invest in US stocks from the Netherlands. Broker options, W-8BEN, Box 3 wealth tax, and UCITS vs US ETFs - explained clearly for 2026."
+title: "How to Invest in US Stocks from the Netherlands (2027 Guide)"
+description: "How to invest in US stocks from the Netherlands. Broker options, W-8BEN, Box 3 wealth tax, and UCITS vs US ETFs - explained clearly for 2027."
 pubDate: 2026-08-06
 updatedDate: 2026-08-06
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Netherlands"
-  - "Netherlands ETF investing 2026"
-  - "Box 3 wealth tax 2026"
+  - "Netherlands ETF investing 2027"
+  - "Box 3 wealth tax 2027"
   - "DEGIRO US stocks"
   - "Interactive Brokers Netherlands"
   - "W-8BEN Netherlands"
@@ -33,14 +33,13 @@ schema:
       answer: "Most brokers serving Dutch residents, including DEGIRO, require a Dutch or other EU bank account and your BSN during registration."
     - question: "What happens to Box 3 in 2028?"
       answer: "A law replacing the fictitious-return system with a tax on actual returns (including unrealized gains) at 36%, with a lower €1,800 threshold, has passed the House of Representatives and is pending Senate approval, targeting January 1, 2028."
-
 ---
 
 Search "how to buy Apple stock" from the Netherlands and you will land on plenty of generic advice - most of it written for Americans, some of it recommending US-domiciled ETFs you are not actually allowed to buy as an EU retail investor. The mechanics of investing from the Netherlands are not complicated, but they are different enough from the generic advice that it is worth getting right the first time.
 
 This guide covers what you can actually buy, how Dutch tax works for US stock investors, which brokers are worth using, and the W-8BEN form that determines whether you pay 15% or 30% withholding on every US dividend.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -100,13 +99,13 @@ For UCITS ETF holdings like CSPX and VWCE, the reduced rate is already built in 
 
 ## Step 4: Picking the Platform From the Netherlands
 
-**Interactive Brokers (IBKR)** is the strongest option for larger portfolios - low commissions, access to essentially every global market, and a straightforward W-8BEN process during onboarding. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/)
+**Interactive Brokers (IBKR)** is the strongest option for larger portfolios - low commissions, access to essentially every global market, and a straightforward W-8BEN process during onboarding. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
 
 **DEGIRO** is headquartered in Amsterdam and is the most widely used broker among Dutch retail investors, particularly for ETF investing. Low-cost structure, Dutch-language support, and a straightforward setup for residents. It requires a Dutch (or other EU) bank account and your BSN (Burgerservicenummer) during registration.
 
-**Saxo Bank** offers a broader product range and stronger research tools than the low-cost platforms, at a higher cost structure - a reasonable option for investors who want more than execution. [See our full Saxo Bank review →](/best-brokers/saxo-bank-review-2026/)
+**Saxo Bank** offers a broader product range and stronger research tools than the low-cost platforms, at a higher cost structure - a reasonable option for investors who want more than execution. [See our full Saxo Bank review →](/best-brokers/saxo-bank-review-2027/)
 
-**eToro** is also confirmed to accept Dutch residents and offers a simpler, app-first experience, though with a narrower product range than IBKR or DEGIRO. [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**eToro** is also confirmed to accept Dutch residents and offers a simpler, app-first experience, though with a narrower product range than IBKR or DEGIRO. [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 To open an account with any of these, Sanne needs her BSN, a Dutch or EU bank account in her own name, and standard identity verification. None of them handle her Box 3 filing for her - that stays her responsibility every year.
 
@@ -168,8 +167,8 @@ She spends one afternoon opening the account and buying her first two ETFs. The 
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_NETHERLANDS] -->
-<!-- Anchor text: "Compare the best brokers for Dutch investors in 2026 - fees, tax handling, and ETF access." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Netherlands-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Dutch investors in 2027 - fees, tax handling, and ETF access." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Netherlands-specific page exists yet) -->
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 slug: rolling-covered-calls-when-how
-title: "Rolling Covered Calls: When and How (2026)"
+title: "Rolling Covered Calls: When and How (2027)"
 description: "Rolling closes a covered call and opens a new one before assignment. Rolling up, out and up-and-out - when it helps, when it just delays, and the tax effect."
 pubDate: 2026-10-07
 updatedDate: 2026-08-06

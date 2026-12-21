@@ -1,6 +1,6 @@
 ---
 slug: us-serbia-tax-treaty-investors
-title: "US-Serbia Tax Treaty for Investors: The 10-Year Exemption (2026)"
+title: "US-Serbia Tax Treaty for Investors: The 10-Year Exemption (2027)"
 description: "Serbia investor guide to US stock taxation. No US-Serbia tax treaty exists, so full 30% US dividend withholding applies. Serbia taxes worldwide income, but capital gains become fully exempt after a 10-year holding period."
 pubDate: 2026-11-08
 updatedDate: 2026-09-06
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Serbia Tax Treaty: The 10-Year Exemption (2026)"
+  metaTitle: "US-Serbia Tax Treaty: The 10-Year Exemption (2027)"
   metaDescription: "There is no US-Serbia tax treaty, and US dividends are withheld at the full 30%. Serbia taxes worldwide income, but capital gains become exempt after 10."
-  ogTitle: "US-Serbia Tax Treaty: The 10-Year Exemption (2026)"
+  ogTitle: "US-Serbia Tax Treaty: The 10-Year Exemption (2027)"
   ogDescription: "There is no US-Serbia tax treaty, and US dividends are withheld at the full 30%. Serbia taxes worldwide income, but capital gains become exempt after 10."
   ogImage: "/images/blog/taxes/us-serbia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Serbia Tax Treaty: The 10-Year Exemption (2026)"
+  headline: "US-Serbia Tax Treaty: The 10-Year Exemption (2027)"
   description: "There is no US-Serbia tax treaty, and US dividends are withheld at the full 30%. Serbia taxes worldwide income, but capital gains become exempt after 10."
   author: "Tzion Sigron"
   datePublished: "2026-11-08"

@@ -1,6 +1,6 @@
 ---
 slug: us-dominican-republic-tax-treaty-investors
-title: "US-Dominican Republic Tax Treaty for Investors: The 3-Year Clock (2026)"
+title: "US-Dominican Republic Tax Treaty for Investors: The 3-Year Clock (2027)"
 description: "Dominican Republic investor guide to US stock taxation. No US-DR tax treaty exists, so full 30% US dividend withholding applies. Foreign dividends and capital gains are exempt for new residents' first 3 years - then worldwide income taxation kicks in."
 pubDate: 2026-09-21
 updatedDate: 2026-08-19
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Dominican Republic Tax Treaty: The 3-Year Clock (2026)"
+  metaTitle: "US-Dominican Republic Tax Treaty: The 3-Year Clock (2027)"
   metaDescription: "With no US-Dominican Republic tax treaty, US dividends face the full 30% withholding. Foreign dividends and capital gains are exempt for new residents' first."
-  ogTitle: "US-Dominican Republic Tax Treaty: The 3-Year Clock (2026)"
+  ogTitle: "US-Dominican Republic Tax Treaty: The 3-Year Clock (2027)"
   ogDescription: "With no US-Dominican Republic tax treaty, US dividends face the full 30% withholding. Foreign dividends and capital gains are exempt for new residents' first."
   ogImage: "/images/blog/taxes/us-dominican-republic-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Dominican Republic Tax Treaty: The 3-Year Clock (2026)"
+  headline: "US-Dominican Republic Tax Treaty: The 3-Year Clock (2027)"
   description: "With no US-Dominican Republic tax treaty, US dividends face the full 30% withholding. Foreign dividends and capital gains are exempt for new residents' first."
   author: "Tzion Sigron"
   datePublished: "2026-09-21"

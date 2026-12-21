@@ -1,6 +1,6 @@
 ---
 slug: us-iraq-tax-treaty-investors
-title: "US-Iraq Tax Treaty for Investors: Check Your Bank First (2026)"
+title: "US-Iraq Tax Treaty for Investors: Check Your Bank First (2027)"
 description: "Iraq investor guide to US stock taxation. No US-Iraq tax treaty exists, so full 30% US dividend withholding applies. US Federal Reserve restrictions on specific Iraqi banks' dollar access - not sanctions on Iraq - make checking your bank's status essential."
 pubDate: 2026-10-08
 updatedDate: 2026-08-26
@@ -19,15 +19,15 @@ draft: false
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Iraq Tax Treaty: Check Your Bank First (2026)"
+  metaTitle: "US-Iraq Tax Treaty: Check Your Bank First (2027)"
   metaDescription: "With no US-Iraq tax treaty, US dividends face the full 30% withholding. Federal Reserve restrictions on specific Iraqi banks' dollar access make checking."
-  ogTitle: "US-Iraq Tax Treaty: Check Your Bank First (2026)"
+  ogTitle: "US-Iraq Tax Treaty: Check Your Bank First (2027)"
   ogDescription: "With no US-Iraq tax treaty, US dividends face the full 30% withholding. Federal Reserve restrictions on specific Iraqi banks' dollar access make checking."
   ogImage: "/images/blog/taxes/us-iraq-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Iraq Tax Treaty: Check Your Bank First (2026)"
+  headline: "US-Iraq Tax Treaty: Check Your Bank First (2027)"
   description: "With no US-Iraq tax treaty, US dividends face the full 30% withholding. Federal Reserve restrictions on specific Iraqi banks' dollar access make checking."
   author: "Tzion Sigron"
   datePublished: "2026-10-08"

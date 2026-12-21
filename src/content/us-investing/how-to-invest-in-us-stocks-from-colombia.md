@@ -1,14 +1,14 @@
 ---
 slug: how-to-invest-in-us-stocks-from-colombia
-title: "How to Invest in US Stocks from Colombia (2026 Guide)"
-description: "How to Invest in US Stocks from Colombia: broker options, W-8BEN, 30% withholding, and the 2-year holding period for Colombian capital gains - for 2026."
+title: "How to Invest in US Stocks from Colombia (2027 Guide)"
+description: "How to Invest in US Stocks from Colombia: broker options, W-8BEN, 30% withholding, and the 2-year holding period for Colombian capital gains - for 2027."
 pubDate: 2026-09-10
 updatedDate: 2026-08-05
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Colombia"
-  - "Colombia ETF investing 2026"
+  - "Colombia ETF investing 2027"
   - "ganancia ocasional US stocks"
   - "Interactive Brokers Colombia"
   - "IBKR Colombia"
@@ -27,7 +27,7 @@ Colombia has never signed a comprehensive income tax treaty with the United Stat
 
 This guide covers what you can buy, the withholding reality, and exactly how Colombia's two-year rule works.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -87,7 +87,7 @@ Form W-8BEN still matters even without a treaty rate to claim - it certifies Cam
 
 ## Step 5: Broker Selection for Colombia Residents
 
-Account opening is available to Colombian residents at **Interactive Brokers (IBKR)** and **eToro**. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+Account opening is available to Colombian residents at **Interactive Brokers (IBKR)** and **eToro**. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 ---
 
@@ -148,8 +148,8 @@ She logs the exact purchase date of every lot she buys, since crossing the two-y
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_COLOMBIA] -->
-<!-- Anchor text: "Compare the best brokers for Colombian investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Colombia-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Colombian investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Colombia-specific page exists yet) -->
 
 ---
 

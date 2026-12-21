@@ -18,15 +18,15 @@ draft: false
 readingTime: "11 min read"
 featured: false
 seo:
-  metaTitle: "W-8BEN vs W-8BEN-E: Which Form Do You Need? (2026)"
+  metaTitle: "W-8BEN vs W-8BEN-E: Which Form Do You Need? (2027)"
   metaDescription: "W-8BEN is for individuals. W-8BEN-E is for entities holding a US brokerage account - trusts, LLCs, companies. How to tell which applies and what actually."
-  ogTitle: "W-8BEN vs W-8BEN-E: Which Form Do You Need? (2026)"
+  ogTitle: "W-8BEN vs W-8BEN-E: Which Form Do You Need? (2027)"
   ogDescription: "W-8BEN is for individuals. W-8BEN-E is for entities holding a US brokerage account - trusts, LLCs, companies. How to tell which applies and what actually."
   ogImage: "/images/blog/taxes/w8ben-vs-w8ben-e-which-form-do-you-need.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "W-8BEN vs W-8BEN-E: Which Form Do You Need? (2026)"
+  headline: "W-8BEN vs W-8BEN-E: Which Form Do You Need? (2027)"
   description: "W-8BEN is for individuals. W-8BEN-E is for entities holding a US brokerage account - trusts, LLCs, companies. How to tell which applies and what actually."
   author: "Tzion Sigron"
   datePublished: "2026-09-14"

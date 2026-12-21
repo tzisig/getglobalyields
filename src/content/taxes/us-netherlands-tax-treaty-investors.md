@@ -1,6 +1,6 @@
 ---
 slug: us-netherlands-tax-treaty-investors
-title: "US-Netherlands Tax Treaty for Investors: Box 3 Explained (2026)"
+title: "US-Netherlands Tax Treaty for Investors: Box 3 Explained (2027)"
 description: "US-Netherlands tax treaty guide for individual investors. The 15% dividend rate, and why Box 3 taxes a fictitious deemed return on US stocks regardless of your actual gains or losses - plus the 2028 reform to watch."
 pubDate: 2026-11-03
 updatedDate: 2026-09-01
@@ -19,15 +19,15 @@ draft: true
 readingTime: "10 min read"
 featured: false
 seo:
-  metaTitle: "US-Netherlands Tax Treaty: Box 3 Wealth Tax Explained (2026)"
+  metaTitle: "US-Netherlands Tax Treaty: Box 3 Wealth Tax Explained (2027)"
   metaDescription: "The US-Netherlands treaty cuts dividend withholding from 30% to 15%. Why Box 3 taxes a fictitious deemed return on US stocks regardless of actual."
-  ogTitle: "US-Netherlands Tax Treaty: Box 3 Wealth Tax Explained (2026)"
+  ogTitle: "US-Netherlands Tax Treaty: Box 3 Wealth Tax Explained (2027)"
   ogDescription: "The US-Netherlands treaty cuts dividend withholding from 30% to 15%. Why Box 3 taxes a fictitious deemed return on US stocks regardless of actual."
   ogImage: "/images/blog/taxes/us-netherlands-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Netherlands Tax Treaty: Box 3 Wealth Tax Explained (2026)"
+  headline: "US-Netherlands Tax Treaty: Box 3 Wealth Tax Explained (2027)"
   description: "The US-Netherlands treaty cuts dividend withholding from 30% to 15%. Why Box 3 taxes a fictitious deemed return on US stocks regardless of actual."
   author: "Tzion Sigron"
   datePublished: "2026-11-03"

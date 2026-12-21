@@ -1,22 +1,22 @@
 ---
-slug: best-high-yield-etfs-2026
-title: "Largest Actively Managed ETFs by AUM List: JEPI (2025-2026)"
-description: "2025-2026 list of largest actively managed high-yield ETFs by AUM: JEPI, JEPQ, SCHD, SPYI, QQQI, JNK - yields, NAV erosion, and tax rules for non-US investors."
+slug: best-high-yield-etfs-2027
+title: "Largest Actively Managed ETFs by AUM List: JEPI (2026-2027)"
+description: "2026-2027 list of largest actively managed high-yield ETFs by AUM: JEPI, JEPQ, SCHD, SPYI, QQQI, JNK - yields, NAV erosion, and tax rules for non-US investors."
 pubDate: 2026-05-24
 updatedDate: 2026-05-24
 author: "Tzion Sigron"
 categories: ["Strategies"]
 tags:
-  - "best high yield etf 2026"
-  - "income etf 2026"
-  - "JEPI JEPQ SCHD 2026"
+  - "best high yield etf 2027"
+  - "income etf 2027"
+  - "JEPI JEPQ SCHD 2027"
   - "covered call etf"
   - "SPYI QQQI NEOS"
   - "high yield bond etf"
   - "dividend etf international investors"
   - "NAV erosion covered call"
   - "ELN equity linked notes"
-heroImage: "/images/blog/strategies/best-high-yield-etfs-2026.webp"
+heroImage: "/images/blog/strategies/best-high-yield-etfs-2027.webp"
 heroImageWidth: 840
 heroImageHeight: 560
 draft: false
@@ -404,7 +404,7 @@ SCHD and VYM distributions are qualified dividends - the treaty rate of 15% appl
 
 ## The Net Position on Best High-Yield ETFs for Income Investors in
 
-High-yield ETFs in 2026 offer genuine income opportunities across a wide yield spectrum, but the yield number alone does not determine which fund is appropriate.
+High-yield ETFs in 2027 offer genuine income opportunities across a wide yield spectrum, but the yield number alone does not determine which fund is appropriate.
 
 The framework:
 

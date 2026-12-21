@@ -1,6 +1,6 @@
 ---
 slug: us-finland-tax-treaty-investors
-title: "US-Finland Tax Treaty for Investors: The 30%/34% Split (2026)"
+title: "US-Finland Tax Treaty for Investors: The 30%/34% Split (2027)"
 description: "US-Finland tax treaty guide for individual investors. The 15% dividend rate, and how Finland's two-tier capital income tax (30% up to EUR 30,000, 34% above) applies to combined dividends and capital gains from US stocks."
 pubDate: 2026-08-06
 updatedDate: 2026-08-06
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Finland Tax Treaty: Dividend & Capital Split (2026)"
+  metaTitle: "US-Finland Tax Treaty: Dividend & Capital Split (2027)"
   metaDescription: "A US-Finland tax treaty caps dividend withholding at 15%. Finland's two-tier capital income tax runs 30% up to EUR 30,000, then 34% above that."
-  ogTitle: "US-Finland Tax Treaty: Dividend & Capital Split (2026)"
+  ogTitle: "US-Finland Tax Treaty: Dividend & Capital Split (2027)"
   ogDescription: "A US-Finland tax treaty caps dividend withholding at 15%. Finland's two-tier capital income tax runs 30% up to EUR 30,000, then 34% above that."
   ogImage: "/images/blog/taxes/us-finland-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Finland Tax Treaty: Dividend & Capital Split (2026)"
+  headline: "US-Finland Tax Treaty: Dividend & Capital Split (2027)"
   description: "A US-Finland tax treaty caps dividend withholding at 15%. Finland's two-tier capital income tax runs 30% up to EUR 30,000, then 34% above that."
   author: "Tzion Sigron"
   datePublished: "2026-08-06"

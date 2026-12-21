@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-canada
-title: "How to Invest in US Stocks from Canada (2026 Guide)"
+title: "How to Invest in US Stocks from Canada (2027 Guide)"
 description: "How to Invest in US Stocks from Canada: broker options, US-Canada treaty withholding, RRSP treatment of dividends, and PFIC rules for Canadians."
 pubDate: 2026-05-24
 updatedDate: 2026-05-24
@@ -35,7 +35,6 @@ schema:
       answer: "It certifies you are a Canadian resident eligible for the 15% treaty withholding rate instead of 30%. File it with your broker when you open your account. Renew every three years."
     - question: "Is Norbert's Gambit legal?"
       answer: "Completely. It is a widely-used, well-documented technique supported by most major Canadian brokers. It uses the DLR/DLR.U ETF to convert CAD to USD at near-spot rates."
-
 ---
 
 A Canadian investor who put $50,000 into the S&P 500 ten years ago and let it sit - doing nothing - ended up with roughly $205,000 today, based on the index's approximately 313% ten-year total return with dividends reinvested. The TSX Composite has trailed the S&P 500 by a wide margin over the same stretch - directionally the same $50,000 would be worth meaningfully less there, though the exact multiple depends on the specific window measured. Same country, same investor, one decision: which market to be in.
@@ -60,7 +59,7 @@ Most Canadian investors open a TFSA, dump US dividend stocks into it, and never 
 
 ### RRSP - The Right Home for US Dividend Stocks
 
-The RRSP gets a specific exemption under the [Canada-US Tax Treaty](/taxes/us-canada-tax-treaty-investors-2026/). US dividends earned inside an RRSP are exempt from the standard 15% US [withholding tax](/taxes/taxes-us-dividends-foreign-investors/). That exemption is real money - on $100,000 in US dividend-paying stocks with a 3% yield, it is $450 per year that you keep instead of losing to withholding.
+The RRSP gets a specific exemption under the [Canada-US Tax Treaty](/taxes/us-canada-tax-treaty-investors-2027/). US dividends earned inside an RRSP are exempt from the standard 15% US [withholding tax](/taxes/taxes-us-dividends-foreign-investors/). That exemption is real money - on $100,000 in US dividend-paying stocks with a 3% yield, it is $450 per year that you keep instead of losing to withholding.
 
 One critical detail most guides miss: this exemption applies only to **direct US securities** and **US-listed ETFs**. If you hold a Canadian-listed ETF like ZSP or XUS inside your RRSP instead of buying VTI directly on the NYSE, the withholding tax is still applied at the fund level before distributions reach you. The treaty benefit disappears.
 
@@ -115,7 +114,7 @@ Every time you buy a US-listed stock with CAD, your broker converts the currency
 |---|---|
 | Wealthsimple | 1.5% (waived with Premium at $3/month or Generation at $500K+) |
 | Questrade | ~1.75-2% unless using Norbert's Gambit |
-| [Interactive Brokers](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) | ~0.002% (effectively spot rate) |
+| [Interactive Brokers](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) | ~0.002% (effectively spot rate) |
 | Bank brokerages | 1.5-2.5% |
 
 A 1.5% FX fee on a $50,000 US stock purchase costs $750 before the investment even begins working. That $750 needs to be earned back before you are at breakeven.

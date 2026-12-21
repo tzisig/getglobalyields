@@ -1,6 +1,6 @@
 ---
 slug: us-iceland-tax-treaty-investors
-title: "US-Iceland Tax Treaty for Investors: The Flat 22% Capital Income Tax (2026)"
+title: "US-Iceland Tax Treaty for Investors: The Flat 22% Capital Income Tax (2027)"
 description: "US-Iceland tax treaty guide for individual investors. The 15% dividend rate, Iceland's flat 22% capital income tax on both dividends and capital gains, and a 2026 change eliminating the personal deduction offset against it."
 pubDate: 2026-09-23
 updatedDate: 2026-08-20
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Iceland Tax Treaty: The 22% Capital Income Tax (2026)"
+  metaTitle: "US-Iceland Tax Treaty: The 22% Capital Income Tax (2027)"
   metaDescription: "US dividends reaching Iceland residents are withheld at the 15% treaty rate. Iceland's flat 22% capital income tax on both dividends and gains, and a 2026."
-  ogTitle: "US-Iceland Tax Treaty: The 22% Capital Income Tax (2026)"
+  ogTitle: "US-Iceland Tax Treaty: The 22% Capital Income Tax (2027)"
   ogDescription: "US dividends reaching Iceland residents are withheld at the 15% treaty rate. Iceland's flat 22% capital income tax on both dividends and gains, and a 2026."
   ogImage: "/images/blog/taxes/us-iceland-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Iceland Tax Treaty: The 22% Capital Income Tax (2026)"
+  headline: "US-Iceland Tax Treaty: The 22% Capital Income Tax (2027)"
   description: "US dividends reaching Iceland residents are withheld at the 15% treaty rate. Iceland's flat 22% capital income tax on both dividends and gains, and a 2026."
   author: "Tzion Sigron"
   datePublished: "2026-09-23"

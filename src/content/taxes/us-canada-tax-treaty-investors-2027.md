@@ -1,6 +1,6 @@
 ---
-slug: us-canada-tax-treaty-investors-2026
-title: "Does Canada Have a Tax Treaty with the US? (2026)"
+slug: us-canada-tax-treaty-investors-2027
+title: "Does Canada Have a Tax Treaty with the US? (2027)"
 description: "A complete guide to the US-Canada tax treaty for Canadian investors holding US assets. Withholding rates, account-by-account breakdown, RRSP exemption, TFSA trap, and how to keep more of what you earn."
 pubDate: 2026-06-01
 updatedDate: 2026-08-04
@@ -12,10 +12,10 @@ tags:
   - "RRSP US dividends withholding"
   - "TFSA withholding tax"
   - "W-8BEN Canada"
-  - "Canadian investor withholding tax 2026"
+  - "Canadian investor withholding tax 2027"
   - "US capital gains Canada"
   - "Article X dividends treaty"
-heroImage: "/images/blog/taxes/us-canada-tax-treaty-investors-2026.webp"
+heroImage: "/images/blog/taxes/us-canada-tax-treaty-investors-2027.webp"
 heroImageWidth: 840
 heroImageHeight: 560
 draft: false
@@ -23,11 +23,11 @@ readingTime: "13 min read"
 featured: false
 rating: 4.6
 seo:
-  metaTitle: "Does Canada Have a Tax Treaty with the US? (2026)"
+  metaTitle: "Does Canada Have a Tax Treaty with the US? (2027)"
   metaDescription: "Does Canada have a tax treaty with the US? Yes - see how it affects RRSP, TFSA, and taxable accounts, and how to reduce withholding tax to 15%."
-  ogTitle: "Does Canada Have a Tax Treaty with the US? (2026)"
+  ogTitle: "Does Canada Have a Tax Treaty with the US? (2027)"
   ogDescription: "Does Canada have a tax treaty with the US? Yes - see how it affects RRSP, TFSA, and taxable accounts, and how to reduce withholding tax to 15%."
-  ogImage: "/images/blog/taxes/us-canada-tax-treaty-investors-2026.webp"
+  ogImage: "/images/blog/taxes/us-canada-tax-treaty-investors-2027.webp"
   twitterCard: "summary_large_image"
 schema:
   faq:
@@ -46,13 +46,13 @@ schema:
     - question: "What if I hold US stocks through a Canadian-listed ETF - does withholding still apply?"
       answer: "Yes. Canadian-domiciled ETFs that hold US stocks (such as XUS, VFV, ZSP) receive US dividends subject to US withholding at the fund level. The treaty partially reduces this withholding at the fund level when the ETF is held in an RRSP, but the mechanics differ from holding the US ETF directly. For full RRSP withholding efficiency, holding US-domiciled ETFs (SPY, VTI, VYM) directly inside your RRSP captures the complete Article XXI(7) exemption."
   type: "article"
-  headline: "Does Canada Have a Tax Treaty with the US? (2026)"
+  headline: "Does Canada Have a Tax Treaty with the US? (2027)"
   description: "Does Canada have a tax treaty with the US? Yes - see how it affects RRSP, TFSA, and taxable accounts, and how to reduce withholding tax to 15%."
   author: "Tzion Sigron"
   datePublished: "2026-06-01"
   dateModified: "2026-08-04"
-  image: "/images/blog/taxes/us-canada-tax-treaty-investors-2026.webp"
-  mainEntityOfPage: "https://getglobalyields.com/taxes/us-canada-tax-treaty-investors-2026"
+  image: "/images/blog/taxes/us-canada-tax-treaty-investors-2027.webp"
+  mainEntityOfPage: "https://getglobalyields.com/taxes/us-canada-tax-treaty-investors-2027"
 ---
 
 ---
@@ -198,7 +198,7 @@ What W-8BEN does not do:
 - It does not protect TFSA, RESP, or FHSA income from withholding. Those accounts are not exempt under the treaty regardless of the form filed.
 - It does not affect capital gains treatment. Capital gains from US securities are exempt from US withholding by treaty (Article XIII) for any Canadian resident, W-8BEN or not.
 
-The W-8BEN must be renewed every three years. If it expires, your broker reverts to the 30% default rate. Most major Canadian brokers (Questrade, RBC Direct, TD Direct Investing, [IBKR](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) Canada) prompt renewal automatically - but it is worth verifying the status of the form in your account if you have been holding US securities for more than three years.
+The W-8BEN must be renewed every three years. If it expires, your broker reverts to the 30% default rate. Most major Canadian brokers (Questrade, RBC Direct, TD Direct Investing, [IBKR](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) Canada) prompt renewal automatically - but it is worth verifying the status of the form in your account if you have been holding US securities for more than three years.
 
 ---
 

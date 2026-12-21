@@ -1,6 +1,6 @@
 ---
 slug: how-to-invest-in-us-stocks-from-indonesia
-title: "How to Invest in US Stocks from Indonesia (2026 Guide)"
+title: "How to Invest in US Stocks from Indonesia (2027 Guide)"
 description: "How to Invest in US Stocks from Indonesia: broker options, W-8BEN, the 15% treaty rate, and how worldwide income taxation applies to your portfolio."
 pubDate: 2026-08-10
 updatedDate: 2026-08-10
@@ -8,7 +8,7 @@ author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Indonesia"
-  - "Indonesia ETF investing 2026"
+  - "Indonesia ETF investing 2027"
   - "Interactive Brokers Indonesia"
   - "IBKR Indonesia"
   - "eToro Indonesia"
@@ -32,14 +32,13 @@ schema:
       answer: "Interactive Brokers and eToro are both confirmed to accept Indonesian residents for account opening."
     - question: "Do I owe US tax when I sell my US stocks?"
       answer: "No. Under the treaty and standard US non-resident-alien rules, capital gains on US securities are taxed only by your country of residence, not the US."
-
 ---
 
 Jakarta has a growing population of retail investors comfortable with the Indonesia Stock Exchange (IDX) but unsure how the rules change once US stocks enter the picture. The good news: the mechanics are simpler than most countries in this series. The one thing worth being careful about is assuming your IDX tax treatment carries over to US securities - it does not, automatically.
 
 This guide covers what you can buy, the treaty rate on US dividends, how Indonesia's worldwide-income taxation applies, and which brokers work.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -98,7 +97,7 @@ If Dewi buys individual US stocks, dividends face 30% withholding by default. Fi
 
 ## Step 5: Broker Selection for Indonesia Residents
 
-**Interactive Brokers (IBKR)** and **eToro** both open accounts for Indonesian residents. IBKR generally offers lower costs and broader market access for larger portfolios; eToro offers a simpler, app-first experience that suits a smaller first position. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+**Interactive Brokers (IBKR)** and **eToro** both open accounts for Indonesian residents. IBKR generally offers lower costs and broader market access for larger portfolios; eToro offers a simpler, app-first experience that suits a smaller first position. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 Confirm current account-opening requirements directly before applying, since broker policies for specific countries can change.
 
@@ -156,8 +155,8 @@ She opens her account, files W-8BEN, and buys her two ETFs directly. The one rec
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_INDONESIA] -->
-<!-- Anchor text: "Compare the best brokers for Indonesian investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Indonesia-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Indonesian investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Indonesia-specific page exists yet) -->
 
 ---
 

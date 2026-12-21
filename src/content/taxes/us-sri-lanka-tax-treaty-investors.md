@@ -1,6 +1,6 @@
 ---
 slug: us-sri-lanka-tax-treaty-investors
-title: "US-Sri Lanka Tax Treaty for Investors: The New 15% CGT Rate (2026)"
+title: "US-Sri Lanka Tax Treaty for Investors: The New 15% CGT Rate (2027)"
 description: "US-Sri Lanka tax treaty guide for individual investors. The flat 15% dividend rate, a fresh June 2026 capital gains tax hike from 10% to 15%, and the Outward Investment Account mechanism for funding a foreign brokerage account."
 pubDate: 2026-09-27
 updatedDate: 2026-08-20
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Sri Lanka Tax Treaty: The New 15% CGT Rate (2026)"
+  metaTitle: "US-Sri Lanka Tax Treaty: The New 15% CGT Rate (2027)"
   metaDescription: "US-Sri Lanka: a 15% treaty rate on dividends instead of the 30% default. Sri Lanka just raised its capital gains tax for individuals from 10% to 15% in June."
-  ogTitle: "US-Sri Lanka Tax Treaty: The New 15% CGT Rate (2026)"
+  ogTitle: "US-Sri Lanka Tax Treaty: The New 15% CGT Rate (2027)"
   ogDescription: "US-Sri Lanka: a 15% treaty rate on dividends instead of the 30% default. Sri Lanka just raised its capital gains tax for individuals from 10% to 15% in June."
   ogImage: "/images/blog/taxes/us-sri-lanka-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Sri Lanka Tax Treaty: The New 15% CGT Rate (2026)"
+  headline: "US-Sri Lanka Tax Treaty: The New 15% CGT Rate (2027)"
   description: "US-Sri Lanka: a 15% treaty rate on dividends instead of the 30% default. Sri Lanka just raised its capital gains tax for individuals from 10% to 15% in June."
   author: "Tzion Sigron"
   datePublished: "2026-09-27"

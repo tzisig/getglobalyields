@@ -1,6 +1,6 @@
 ---
 slug: us-turkey-tax-treaty-investors
-title: "US-Turkey Tax Treaty for Investors: It's 20%, Not 15% (2026)"
+title: "US-Turkey Tax Treaty for Investors: It's 20%, Not 15% (2027)"
 description: "US-Turkey tax treaty guide for individual investors. The 20% portfolio dividend rate (not 15%, a figure often cited incorrectly), how Turkish residents are taxed on foreign investment income, and Interactive Brokers/eToro access."
 pubDate: 2026-11-10
 updatedDate: 2026-09-08
@@ -19,15 +19,15 @@ draft: true
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Turkey Tax Treaty Guide: The 20% Rate Explained (2026)"
+  metaTitle: "US-Turkey Tax Treaty Guide: The 20% Rate Explained (2027)"
   metaDescription: "The US-Turkey tax treaty caps individual dividend withholding at 20%, not the 15% often cited. How Turkish residents are taxed on foreign investment income."
-  ogTitle: "US-Turkey Tax Treaty Guide: The 20% Rate Explained (2026)"
+  ogTitle: "US-Turkey Tax Treaty Guide: The 20% Rate Explained (2027)"
   ogDescription: "The US-Turkey tax treaty caps individual dividend withholding at 20%, not the 15% often cited. How Turkish residents are taxed on foreign investment income."
   ogImage: "/images/blog/taxes/us-turkey-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Turkey Tax Treaty Guide: The 20% Rate Explained (2026)"
+  headline: "US-Turkey Tax Treaty Guide: The 20% Rate Explained (2027)"
   description: "The US-Turkey tax treaty caps individual dividend withholding at 20%, not the 15% often cited. How Turkish residents are taxed on foreign investment income."
   author: "Tzion Sigron"
   datePublished: "2026-11-10"
@@ -133,5 +133,5 @@ The single most important correction in this guide is the rate itself: individua
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
-- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [US-Israel Tax Treaty Explained](/taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

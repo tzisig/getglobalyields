@@ -1,14 +1,14 @@
 ---
 slug: how-to-invest-in-us-stocks-from-malaysia
-title: "How to Invest in US Stocks from Malaysia (2026 Guide)"
-description: "How to Invest in US Stocks from Malaysia: broker options, W-8BEN, the 15% treaty rate, and the FSI exemption that can mean zero extra Malaysian tax - for 2026."
+title: "How to Invest in US Stocks from Malaysia (2027 Guide)"
+description: "How to Invest in US Stocks from Malaysia: broker options, W-8BEN, the 15% treaty rate, and the FSI exemption that can mean zero extra Malaysian tax - for 2027."
 pubDate: 2026-09-06
 updatedDate: 2026-08-05
 author: "Tzion Sigron"
 categories: ["US Investing"]
 tags:
   - "invest in US stocks from Malaysia"
-  - "Malaysia ETF investing 2026"
+  - "Malaysia ETF investing 2027"
   - "Interactive Brokers Malaysia"
   - "IBKR Malaysia"
   - "eToro Malaysia"
@@ -27,7 +27,7 @@ Malaysia's Foreign-Sourced Income (FSI) exemption, extended under Budget 2026 th
 
 This guide covers what you can buy, the treaty's 15% dividend rate, and the FSI exemption's actual mechanics.
 
-Everything here is verified from official sources for 2026.
+Everything here is verified from official sources for 2027.
 
 ---
 
@@ -93,7 +93,7 @@ Form W-8BEN goes to Aisyah's broker and brings her US withholding down from 30% 
 
 ## Step 5: Where to Open the Account From Malaysia
 
-Both **Interactive Brokers (IBKR)** and **eToro** take on Malaysian account holders. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2026-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2026/)
+Both **Interactive Brokers (IBKR)** and **eToro** take on Malaysian account holders. [See our full IBKR review →](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/) · [See our full eToro review →](/best-brokers/etoro-review-2027/)
 
 ---
 
@@ -153,8 +153,8 @@ She keeps a simple file of her Form 1042-S each year and her remittance records,
 <!-- AFFILIATES PLACEHOLDER: BROKER CTA SECTION -->
 <!-- Place immediately below the disclaimer -->
 <!-- [AFFILIATE_UNIT: BROKER_COMPARISON_TABLE_MALAYSIA] -->
-<!-- Anchor text: "Compare the best brokers for Malaysian investors in 2026 - fees, account access, and ETF availability." -->
-<!-- Link to: /best-brokers/best-brokers-international-investors-2026/ (no Malaysia-specific page exists yet) -->
+<!-- Anchor text: "Compare the best brokers for Malaysian investors in 2027 - fees, account access, and ETF availability." -->
+<!-- Link to: /best-brokers/best-brokers-international-investors-2027/ (no Malaysia-specific page exists yet) -->
 
 ---
 

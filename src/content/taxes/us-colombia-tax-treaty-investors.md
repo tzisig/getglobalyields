@@ -1,6 +1,6 @@
 ---
 slug: us-colombia-tax-treaty-investors
-title: "Investing in US Stocks from Colombia: No Treaty, the 2-Year Rule (2026)"
+title: "Investing in US Stocks from Colombia: No Treaty, the 2-Year Rule (2027)"
 description: "US dividends are withheld at the full 30% - no US-Colombia tax treaty reduces it. Colombia's 183-day residency test, the ganancia ocasional 2-year rule, the TRM basis for valuing US holdings, and the 2,000 UVT threshold that triggers Formulario 160."
 pubDate: 2026-09-13
 updatedDate: 2026-08-16
@@ -19,15 +19,15 @@ draft: false
 readingTime: "13 min read"
 featured: false
 seo:
-  metaTitle: "Interactive Brokers Colombia: US Stock Tax Guide (2026)"
+  metaTitle: "Interactive Brokers Colombia: US Stock Tax Guide (2027)"
   metaDescription: "The US and Colombia have no tax treaty, so dividends are withheld at 30%. Colombia's 2-year ganancia ocasional rule for capital gains, and IBKR/eToro access."
-  ogTitle: "Interactive Brokers Colombia: US Stock Tax Guide (2026)"
+  ogTitle: "Interactive Brokers Colombia: US Stock Tax Guide (2027)"
   ogDescription: "The US and Colombia have no tax treaty, so dividends are withheld at 30%. Colombia's 2-year ganancia ocasional rule for capital gains, and IBKR/eToro access."
   ogImage: "/images/blog/taxes/us-colombia-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Interactive Brokers Colombia: US Stock Tax Guide (2026)"
+  headline: "Interactive Brokers Colombia: US Stock Tax Guide (2027)"
   description: "The US and Colombia have no tax treaty, so dividends are withheld at 30%. Colombia's 2-year ganancia ocasional rule for capital gains, and IBKR/eToro access."
   author: "Tzion Sigron"
   datePublished: "2026-09-13"
@@ -159,5 +159,5 @@ No treaty means the 30% US withholding on dividends is fixed - there's no form t
 - [Investing in US Stocks from Argentina](/taxes/us-argentina-tax-treaty-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [US-Chile Tax Treaty for Investors](/taxes/us-chile-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)

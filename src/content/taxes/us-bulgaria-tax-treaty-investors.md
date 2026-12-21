@@ -1,13 +1,13 @@
 ---
 slug: us-bulgaria-tax-treaty-investors
-title: "Bulgaria Foreign Income Tax Guide for Investors (2026)"
+title: "Bulgaria Foreign Income Tax Guide for Investors (2027)"
 description: "US-Bulgaria tax treaty guide for individual investors. Withholding rates on dividends, interest, and capital gains, W-8BEN filing, the Art. 13 ZDDFL exemption dispute over US exchanges, and the full picture for Bulgarian residents investing in US stocks."
 pubDate: 2026-06-01
 updatedDate: 2026-08-04
 author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
-  - "US Bulgaria tax treaty 2026"
+  - "US Bulgaria tax treaty 2027"
   - "Bulgarian investor US stocks"
   - "W-8BEN Bulgaria"
   - "Bulgaria dividend tax US"
@@ -27,15 +27,15 @@ readingTime: "15 min read"
 featured: false
 rating: 4.6
 seo:
-  metaTitle: "Bulgaria Foreign Income Tax Guide for Investors (2026)"
+  metaTitle: "Bulgaria Foreign Income Tax Guide for Investors (2027)"
   metaDescription: "Bulgaria foreign income tax and US-Bulgaria tax treaty guide for investors. Dividend withholding rates, W-8BEN filing, and the Art. 13 ZDDFL exemption dispute."
-  ogTitle: "Bulgaria Foreign Income Tax Guide for Investors (2026)"
+  ogTitle: "Bulgaria Foreign Income Tax Guide for Investors (2027)"
   ogDescription: "Bulgaria foreign income tax and US-Bulgaria tax treaty guide for investors. Dividend withholding rates, W-8BEN filing, and the Art. 13 ZDDFL exemption dispute."
   ogImage: "/images/blog/taxes/us-bulgaria-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "Bulgaria Foreign Income Tax Guide for Investors (2026)"
+  headline: "Bulgaria Foreign Income Tax Guide for Investors (2027)"
   description: "Bulgaria foreign income tax and US-Bulgaria tax treaty guide for investors. Dividend withholding rates, W-8BEN filing, and the Art. 13 ZDDFL exemption dispute."
   author: "Tzion Sigron"
   datePublished: "2026-06-01"
@@ -46,7 +46,7 @@ schema:
 
 <!-- ADSENSE / AFFILIATE PLACEHOLDER
      Position: Top of article, before content
-     Recommended: Responsive AdSense display unit or broker affiliate banner (or [Saxo Bank](/best-brokers/saxo-bank-review-2026/))
+     Recommended: Responsive AdSense display unit or broker affiliate banner (or [Saxo Bank](/best-brokers/saxo-bank-review-2027/))
      Replace this comment block with your AdSense tag or affiliate banner HTML -->
 
 Bulgaria's Personal Income Tax Act exempts capital gains on shares traded on an EU or EEA regulated market - no holding period, no cap on the amount. That single line, Art. 13(1)(3) ZDDFL, is the most valuable tax provision available to a Bulgarian investor in this entire treaty series. Whether it reaches shares bought on the New York Stock Exchange or NASDAQ is a genuinely disputed question right now, with two respected sources - PwC and a Bulgarian law firm citing the National Revenue Agency's own published position - reading the same statutory language differently. This guide sets out both positions plainly, because guessing wrong on this one is the single most expensive mistake a Bulgarian investor holding US stocks can make.
@@ -141,7 +141,7 @@ The credit fully absorbs the 5% Bulgarian layer because the 10% US withholding a
 
 Form W-8BEN goes to the broker, not the IRS, and does two things: certifies non-US person status, and claims the treaty rate under Article 10.
 
-Most brokers used by Bulgarian investors - IBKR, Firstrade, [Saxo Bank](/best-brokers/saxo-bank-review-2026/) - collect W-8BEN during account opening. If not completed then, it's available through the broker's document center. The [broker finder](/resources/broker-finder/) tool and the guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2026-guide/) cover the setup process if a broker hasn't been chosen yet.
+Most brokers used by Bulgarian investors - IBKR, Firstrade, [Saxo Bank](/best-brokers/saxo-bank-review-2027/) - collect W-8BEN during account opening. If not completed then, it's available through the broker's document center. The [broker finder](/resources/broker-finder/) tool and the guide to [opening a US brokerage account as a non-resident](/best-brokers/how-to-open-a-us-brokerage-account-as-a-non-resident-2027-guide/) cover the setup process if a broker hasn't been chosen yet.
 
 **Check your dividend statement:** 10% confirms the correct Bulgaria-specific rate is applied. **15%** means the broker has defaulted to the generic major-treaty rate rather than Bulgaria's 10% - this happens more often than investors expect and is worth catching, since it means overpaying by the same 5 percentage points as having no form at all, relative to what the treaty actually allows. **30%** means no form is on file at all.
 
@@ -275,4 +275,4 @@ The capital gains side is where real judgment is required. The Art. 13(1)(3) exe
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-Czech Republic Tax Treaty for Investors](/taxes/us-czech-republic-tax-treaty-investors/)
 - [US-China Tax Treaty for Investors](/taxes/us-china-tax-treaty-investors/)
-- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2026/)
+- [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

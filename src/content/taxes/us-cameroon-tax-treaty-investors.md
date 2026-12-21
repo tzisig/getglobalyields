@@ -1,6 +1,6 @@
 ---
 slug: us-cameroon-tax-treaty-investors
-title: "US-Cameroon Tax Treaty for Investors: The Euro-Pegged Franc (2026)"
+title: "US-Cameroon Tax Treaty for Investors: The Euro-Pegged Franc (2027)"
 description: "Cameroon investor guide to US stock taxation. No US-Cameroon tax treaty exists, so full 30% US dividend withholding applies. Cameroon taxes worldwide dividends and capital gains at a flat 16.5%, and the CFA franc is pegged to the euro, not the dollar."
 pubDate: 2026-08-05
 updatedDate: 2026-08-16
@@ -19,15 +19,15 @@ draft: false
 readingTime: "9 min read"
 featured: false
 seo:
-  metaTitle: "US-Cameroon Tax Treaty: The Euro-Pegged Franc (2026)"
+  metaTitle: "US-Cameroon Tax Treaty: The Euro-Pegged Franc (2027)"
   metaDescription: "No US-Cameroon tax treaty means the full 30% withholding on US dividends. Cameroon taxes worldwide dividends and gains at 16.5%"
-  ogTitle: "US-Cameroon Tax Treaty: The Euro-Pegged Franc (2026)"
+  ogTitle: "US-Cameroon Tax Treaty: The Euro-Pegged Franc (2027)"
   ogDescription: "No US-Cameroon tax treaty means the full 30% withholding on US dividends. Cameroon taxes worldwide dividends and gains at 16.5%"
   ogImage: "/images/blog/taxes/us-cameroon-tax-treaty-investors.webp"
   twitterCard: "summary_large_image"
 schema:
   type: "article"
-  headline: "US-Cameroon Tax Treaty: The Euro-Pegged Franc (2026)"
+  headline: "US-Cameroon Tax Treaty: The Euro-Pegged Franc (2027)"
   description: "No US-Cameroon tax treaty means the full 30% withholding on US dividends. Cameroon taxes worldwide dividends and gains at 16.5%"
   author: "Tzion Sigron"
   datePublished: "2026-08-05"
