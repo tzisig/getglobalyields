@@ -71,7 +71,7 @@ The US-Mexico income tax treaty (1992, amended by protocols) caps US withholding
 
 Form W-8BEN is what turns the default rate into the treaty rate. Valentina checks her first dividend statement to confirm 10%, not 30%, was withheld.
 
-For the full treaty mechanics, see our US-Mexico tax treaty guide.
+For the full treaty mechanics, see our [US-Mexico tax treaty guide](/taxes/us-mexico-tax-treaty-investors/).
 
 ---
 
