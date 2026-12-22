@@ -6,6 +6,14 @@ export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);
 
+  if (
+    (request.method === 'GET' || request.method === 'HEAD') &&
+    url.pathname.replace(/\/$/, '') === '/resources/weekly-update'
+  ) {
+    url.pathname = '/weekly-update/';
+    return Response.redirect(url.toString(), 301);
+  }
+
   // Enforce one canonical URL form (trailing slash) so Google doesn't index
   // /page and /page/ as two separate pages and split ranking signal between them.
   // Every internal link and the sitemap already use the trailing-slash form.
