@@ -80,7 +80,7 @@ If a non-resident alien's US-situs assets exceed the $60,000 threshold at death,
 ## Frequently Asked Questions
 
 **Does the $60,000 exemption apply per person, or per couple/family?**
-Per person - each non-resident alien individual has their own separate $60,000 exemption; there's no combined or portable exemption between spouses the way US citizen spouses can access certain marital deduction provisions, a distinction covered in more detail in our joint accounts guide.
+Per person - each non-resident alien individual has their own separate $60,000 exemption; there's no combined or portable exemption between spouses the way US citizen spouses can access certain marital deduction provisions, a distinction covered in more detail in our [joint accounts guide](/estate-planning/joint-accounts-estate-tax-exposure/).
 
 **Does the $60,000 threshold ever get adjusted, or has it truly never changed?**
 The figure has remained fixed for a long period without inflation indexing, unlike many other tax thresholds that adjust periodically - while tax law can always change through future legislation, this specific figure's history of remaining static is itself part of why it catches investors off guard, since a portfolio that felt modest years ago may have grown well past a threshold that never moved.
