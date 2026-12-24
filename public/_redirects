@@ -57,3 +57,17 @@
 /taxes/us-canada-tax-treaty-investors-2026* /taxes/us-canada-tax-treaty-investors-2027/ 301
 /taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2026* /taxes/us-israel-tax-treaty-explained-capital-gains-dividends-2027/ 301
 /us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2026* /us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2027/ 301
+
+# Legacy URLs still in Google index (Search Console 2026-12-24)
+/taxes/dividend-withholding-tax-by-country/ /resources/tax-map/ 301
+/taxes/tax-treaty-countries-list/ /resources/tax-map/ 301
+/taxes/us-dividend-withholding-tax-rates/ /taxes/taxes-us-dividends-foreign-investors/ 301
+/strategies/tqqq-long-term-strategy/ /strategies/tqqq-long-term-strategy-buy-and-hold/ 301
+/options-income/covered-calls-guide/ /options-income/selling-covered-calls-tqqq/ 301
+/best-brokers/interactive-brokers-review/ /best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/ 301
+/taxes/w8ben-form-guide/ /taxes/w8ben-form-non-us-investors/ 301
+/best-brokers/best-broker-israeli-investors/ /taxes/best-broker-israeli-investors-us-markets/ 301
+/best-brokers/best-broker-israeli-investors-2026/ /taxes/best-broker-israeli-investors-us-markets/ 301
+/us-investing/invest-us-stocks-israel/ /us-investing/how-to-invest-in-us-stocks-from-israel-step-by-step-2027/ 301
+/case-study/tqqq-recovery-2026-200-percent1/ /case-study/from-minus-70-to-plus-492k-real-tqqq-recovery-case-study/ 301
+/us-investing/expat-financial-planning-managing-investments-across-border/ /us-investing/expat-financial-planning-managing-investments-across-borders/ 301
