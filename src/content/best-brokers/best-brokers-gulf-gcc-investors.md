@@ -44,7 +44,7 @@ Saxo Bank is available to both UAE and broader GCC residents and offers a signif
 
 ## The One Genuine Advantage: No PRIIPs Restriction
 
-Unlike investors in the EU, UK, or other jurisdictions covered on this site with a UCITS ETF workaround, Gulf-based investors can buy VOO, VTI, QQQ, and any other US-domiciled ETF directly - the same products available to a US-based investor, on the same terms. This simplifies broker selection considerably: the question is purely cost, platform quality, and account-opening ease, not product availability, removing an entire layer of decision-making (UCITS vs US-domiciled, covered in our [UCITS comparison guide](/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison/)) that dominates broker selection for European investors specifically.
+Unlike investors in the EU, UK, or other jurisdictions covered on this site with a UCITS ETF workaround, Gulf-based investors can buy VOO, VTI, QQQ, and any other US-domiciled ETF directly - the same products available to a US-based investor, on the same terms. This simplifies broker selection considerably: the question is purely cost, platform quality, and account-opening ease, not product availability, removing an entire layer of decision-making (UCITS vs US-domiciled, covered in our UCITS comparison guide) that dominates broker selection for European investors specifically.
 
 ---
 
@@ -58,7 +58,7 @@ Broker choice does not affect the underlying tax picture. UAE has no domestic in
 
 ## US Estate Tax Exposure - A Genuinely Relevant Consideration for This Region
 
-**Given direct access to US-domiciled funds without a PRIIPs-driven push toward UCITS alternatives, Gulf investors face a genuine choice European investors don't: whether to voluntarily choose non-US-domiciled fund equivalents anyway, specifically for US estate tax mitigation purposes**, covered in detail throughout our [estate-planning category](/estate-planning/). Since neither the UAE nor Saudi Arabia appears on the [US estate tax treaty countries list](/estate-planning/us-estate-tax-treaty-countries/), the standard $60,000 non-resident alien exemption applies in full, without treaty relief - making the fund-domicile choice covered in our [avoiding US estate tax guide](/estate-planning/avoiding-us-estate-tax-brokerage-account/) a genuinely relevant consideration for Gulf investors building a substantial US-domiciled position, even though broker access itself isn't restricted the way it is in Europe.
+**Given direct access to US-domiciled funds without a PRIIPs-driven push toward UCITS alternatives, Gulf investors face a genuine choice European investors don't: whether to voluntarily choose non-US-domiciled fund equivalents anyway, specifically for US estate tax mitigation purposes**, covered in detail throughout our [estate-planning category](/estate-planning/). Since neither the UAE nor Saudi Arabia appears on the US estate tax treaty countries list, the standard $60,000 non-resident alien exemption applies in full, without treaty relief - making the fund-domicile choice covered in our [avoiding US estate tax guide](/estate-planning/avoiding-us-estate-tax-brokerage-account/) a genuinely relevant consideration for Gulf investors building a substantial US-domiciled position, even though broker access itself isn't restricted the way it is in Europe.
 
 ---
 

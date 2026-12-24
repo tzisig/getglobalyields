@@ -26,7 +26,7 @@ The FIRE (Financial Independence, Retire Early) movement's core framework - accu
 
 **The core mathematical logic** - save aggressively, invest in low-cost diversified funds, let compounding do the work, target a portfolio large enough to sustain withdrawals indefinitely - is not US-specific at all. This is sound financial logic regardless of nationality, and nothing about being a non-US investor changes the underlying math of accumulation and sustainable withdrawal rates, which are grounded in general principles of investment returns and compounding rather than any specific country's tax code.
 
-**Access to the underlying investments** - broad US index funds like VOO or QQQ, or their UCITS equivalents for EU-based investors covered in our [UCITS vs US-domiciled comparison](/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison/) - is genuinely available to international investors, covered throughout this site's [us-investing](/us-investing/) and [best-brokers](/best-brokers/) content. There's no structural barrier preventing an international investor from building the same underlying portfolio a US-based FIRE practitioner would.
+**Access to the underlying investments** - broad US index funds like VOO or QQQ, or their UCITS equivalents for EU-based investors covered in our UCITS vs US-domiciled comparison - is genuinely available to international investors, covered throughout this site's [us-investing](/us-investing/) and [best-brokers](/best-brokers/) content. There's no structural barrier preventing an international investor from building the same underlying portfolio a US-based FIRE practitioner would.
 
 ---
 
@@ -54,7 +54,7 @@ The widely-cited 4% withdrawal rule was derived from historical US market return
 
 ## Sequence of Returns Risk Applies With Extra Force
 
-FIRE plans, by definition, involve an extended withdrawal period - often decades longer than a traditional retirement timeline, given the "early" in FIRE. This makes [sequence of returns risk](/strategies/sequence-of-returns-risk-leveraged-etf-withdrawals/) - covered in depth elsewhere on this site - genuinely more consequential for a FIRE-timed retirement than a traditional-age one, simply because there is more time for an adverse early sequence to compound and because the withdrawal period itself is longer, giving more opportunities for a bad sequence to occur at all. This is not unique to international investors, but it's worth flagging specifically here since FIRE's longer horizon amplifies it, and the currency-risk layer discussed above adds an additional dimension of sequence risk beyond the pure market-return sequence a US-based FIRE plan would face.
+FIRE plans, by definition, involve an extended withdrawal period - often decades longer than a traditional retirement timeline, given the "early" in FIRE. This makes sequence of returns risk - covered in depth elsewhere on this site - genuinely more consequential for a FIRE-timed retirement than a traditional-age one, simply because there is more time for an adverse early sequence to compound and because the withdrawal period itself is longer, giving more opportunities for a bad sequence to occur at all. This is not unique to international investors, but it's worth flagging specifically here since FIRE's longer horizon amplifies it, and the currency-risk layer discussed above adds an additional dimension of sequence risk beyond the pure market-return sequence a US-based FIRE plan would face.
 
 ---
 
@@ -101,6 +101,6 @@ FIRE's core accumulation-and-withdrawal logic is genuinely universal, but the sp
 
 ## Related Guides
 
-- [Sequence of Returns Risk in the Withdrawal Phase](/strategies/sequence-of-returns-risk-leveraged-etf-withdrawals/)
+- Sequence of Returns Risk in the Withdrawal Phase
 - [401(k) and IRA Access for Non-US Citizens](/retirement-pension/401k-ira-access-non-us-citizens/)
 - [What Happens to Your US Brokerage Account When You Retire Abroad](/retirement-pension/us-brokerage-account-retiring-abroad/)

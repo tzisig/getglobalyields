@@ -85,7 +85,7 @@ This varies - some brokers pay interest on uninvested cash balances (mentioned f
 It genuinely depends on your specific contribution size, frequency, and home currency - the worked comparison in this guide is designed to help you run the numbers for your own situation rather than pointing to a single universal winner, since the ranking can change based on how much and how often you're converting currency.
 
 **Do withdrawal fees factor into this comparison as well as deposit/conversion fees?**
-Yes, in principle - some platforms apply their FX spread symmetrically to both deposits and withdrawals, meaning the total round-trip cost (funding the account, and eventually withdrawing or repatriating funds, covered in our [repatriating gains guide](/currency-banking/repatriating-us-investment-gains-home-currency/)) can be higher than a deposit-only comparison suggests - worth checking both directions before finalizing your comparison.
+Yes, in principle - some platforms apply their FX spread symmetrically to both deposits and withdrawals, meaning the total round-trip cost (funding the account, and eventually withdrawing or repatriating funds, covered in our repatriating gains guide) can be higher than a deposit-only comparison suggests - worth checking both directions before finalizing your comparison.
 
 ---
 

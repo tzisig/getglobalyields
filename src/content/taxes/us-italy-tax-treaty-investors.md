@@ -138,5 +138,5 @@ The treaty rate is standard - 15% on dividends, claimed with W-8BEN. What makes 
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
-- [US-Spain Tax Treaty for Investors](/taxes/us-spain-tax-treaty-investors/)
-- [US-Switzerland Tax Treaty for Investors](/taxes/us-switzerland-tax-treaty-investors/)
+- US-Spain Tax Treaty for Investors
+- US-Switzerland Tax Treaty for Investors

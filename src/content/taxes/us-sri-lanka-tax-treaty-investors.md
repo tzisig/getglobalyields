@@ -132,6 +132,6 @@ The treaty rate is a flat 15% on dividends - simpler than most peers in this ser
 
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
-- [US-Bangladesh Tax Treaty for Investors](/taxes/us-bangladesh-tax-treaty-investors/)
-- [US-Pakistan Tax Treaty for Investors](/taxes/us-pakistan-tax-treaty-investors/)
+- US-Bangladesh Tax Treaty for Investors
+- US-Pakistan Tax Treaty for Investors
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)

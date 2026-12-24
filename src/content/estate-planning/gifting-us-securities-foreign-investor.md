@@ -99,4 +99,4 @@ The asymmetry between US gift tax treatment (generally exempt for intangible pro
 
 - [US Estate Tax for Non-Resident Aliens: The $60,000 Exemption Trap](/estate-planning/us-estate-tax-non-resident-aliens-60000-exemption/)
 - [Avoiding US Estate Tax on a Brokerage Account](/estate-planning/avoiding-us-estate-tax-brokerage-account/)
-- [US Estate Tax Treaty Countries](/estate-planning/us-estate-tax-treaty-countries/)
+- US Estate Tax Treaty Countries

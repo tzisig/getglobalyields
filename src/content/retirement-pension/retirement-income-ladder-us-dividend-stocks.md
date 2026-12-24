@@ -62,7 +62,7 @@ This is where the international dimension changes the math meaningfully compared
 
 **A dividend ladder's smoothed USD income still needs to be converted to your spending currency**, bringing in the currency-conversion cost-minimization principles covered throughout our [currency-banking category](/currency-banking/) - a monthly dividend stream arriving in USD creates more frequent, smaller conversion events than a quarterly lump-sum approach would, worth weighing against the funding-side batching logic covered in our [USD cash holding guide](/currency-banking/usd-cash-holding-strategy-international-investors/), applied here to the withdrawal side rather than the funding side.
 
-**A dividend ladder is a form of withdrawal strategy, not a substitute for thinking through sequence of returns risk** - covered in our [sequence of returns risk guide](/strategies/sequence-of-returns-risk-leveraged-etf-withdrawals/) - since a portfolio structured around dividend income still carries the underlying market risk of its equity holdings, regardless of how smoothly the dividend cash flow itself is distributed across the calendar.
+**A dividend ladder is a form of withdrawal strategy, not a substitute for thinking through sequence of returns risk** - covered in our sequence of returns risk guide - since a portfolio structured around dividend income still carries the underlying market risk of its equity holdings, regardless of how smoothly the dividend cash flow itself is distributed across the calendar.
 
 ---
 
@@ -78,7 +78,7 @@ This is a genuine trade-off distinct from the timing question this guide focuses
 There's no fixed minimum, but more holdings generally allow finer control over calendar distribution - a ladder built from only three or four stocks can still leave some months without income, while a more diversified set of holdings across all three payment cycles offers more flexibility to smooth the calendar more completely.
 
 **Does this strategy make sense to combine with a leveraged position like TQQQ, which doesn't pay meaningful dividends?**
-Not directly - TQQQ's dividend characteristics are covered in our [does TQQQ pay dividends guide](/strategies/does-tqqq-pay-dividends/), and a leveraged growth-focused position like TQQQ generally serves a different portfolio role (growth/satellite) than a dividend income ladder (income/stability), rather than being combined within the same income-generation strategy.
+Not directly - TQQQ's dividend characteristics are covered in our does TQQQ pay dividends guide, and a leveraged growth-focused position like TQQQ generally serves a different portfolio role (growth/satellite) than a dividend income ladder (income/stability), rather than being combined within the same income-generation strategy.
 
 ---
 
@@ -105,4 +105,4 @@ A dividend income ladder can genuinely smooth the calendar timing of retirement 
 
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [How the Foreign Tax Credit Works for US Dividend Withholding](/taxes/foreign-tax-credit-us-dividend-withholding/)
-- [Sequence of Returns Risk in the Withdrawal Phase](/strategies/sequence-of-returns-risk-leveraged-etf-withdrawals/)
+- Sequence of Returns Risk in the Withdrawal Phase

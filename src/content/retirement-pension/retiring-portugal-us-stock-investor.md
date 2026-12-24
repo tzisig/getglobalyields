@@ -32,7 +32,7 @@ The replacement scheme, **IFICI** (informally "NHR 2.0"), is targeted specifical
 
 ## What Actually Applies Now: The Standard Treaty Rate
 
-Without NHR or IFICI eligibility, a retiree establishing Portuguese tax residency now faces the **standard** treatment: the US-Portugal tax treaty's ordinary 15% dividend withholding rate, claimed with [W-8BEN](/taxes/w8ben-form-non-us-investors/), plus whatever Portugal's ordinary domestic tax rules impose on the resulting income under standard Portuguese resident taxation - covered in full detail in our [US-Portugal tax treaty guide](/taxes/us-portugal-tax-treaty-investors/).
+Without NHR or IFICI eligibility, a retiree establishing Portuguese tax residency now faces the **standard** treatment: the US-Portugal tax treaty's ordinary 15% dividend withholding rate, claimed with [W-8BEN](/taxes/w8ben-form-non-us-investors/), plus whatever Portugal's ordinary domestic tax rules impose on the resulting income under standard Portuguese resident taxation - covered in full detail in our US-Portugal tax treaty guide.
 
 **A worked illustration of the difference this makes:** an investor generating $30,000 in annual US dividend income, under the old NHR regime's favorable foreign-income treatment, might have kept the large majority of that income after only the 15% US withholding, with Portugal's domestic tax on the foreign-source portion substantially reduced or exempted under NHR's specific terms. The same investor establishing Portuguese residency today, without NHR or IFICI eligibility, faces the 15% US withholding *plus* Portugal's standard resident tax rates on investment income on top of that - a meaningfully larger total tax burden on the identical income stream, purely as a function of when residency was established relative to NHR's 2024 closure.
 
@@ -100,6 +100,6 @@ Portugal's reputation as a tax-favorable retirement destination for internationa
 
 ## Related Guides
 
-- [US-Portugal Tax Treaty for Investors](/taxes/us-portugal-tax-treaty-investors/)
+- US-Portugal Tax Treaty for Investors
 - [What Happens to Your US Brokerage Account When You Retire Abroad](/retirement-pension/us-brokerage-account-retiring-abroad/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

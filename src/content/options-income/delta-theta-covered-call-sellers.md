@@ -50,9 +50,9 @@ Delta measures how much an option's price moves for a $1 move in the underlying 
 
 Theta measures how much an option's price decays per day, all else being equal, as it approaches expiration. For an option **buyer**, theta is a cost - value erodes every day they hold the position. For an option **seller** - which is what you are, selling covered calls or cash-secured puts - theta works in your favor: the option you sold loses value every day simply from the passage of time, moving it closer to expiring worthless, which is the outcome you generally want if your goal is to keep the premium without the shares being called away.
 
-**Theta accelerates as expiration approaches.** This is the mathematical basis for the weekly-vs-monthly trade-off covered in our [weekly vs monthly options guide](/options-income/weekly-vs-monthly-options-income-strategies/) - options closer to expiration decay faster as a percentage of their remaining value, which is why consistently selling short-dated options can be more premium-efficient per unit of time, at the cost of more frequent management.
+**Theta accelerates as expiration approaches.** This is the mathematical basis for the weekly-vs-monthly trade-off covered in our weekly vs monthly options guide - options closer to expiration decay faster as a percentage of their remaining value, which is why consistently selling short-dated options can be more premium-efficient per unit of time, at the cost of more frequent management.
 
-**Theta is not linear and not guaranteed day-to-day.** While theta describes the expected decay holding everything else constant, actual day-to-day option prices also move with the underlying stock and with changes in implied volatility - a stock that moves sharply, or a spike in implied volatility (see our [VIX and leveraged ETF pricing guide](/options-income/vix-leveraged-etf-options-pricing/)), can easily overwhelm a single day's theta decay in either direction.
+**Theta is not linear and not guaranteed day-to-day.** While theta describes the expected decay holding everything else constant, actual day-to-day option prices also move with the underlying stock and with changes in implied volatility - a stock that moves sharply, or a spike in implied volatility (see our VIX and leveraged ETF pricing guide), can easily overwhelm a single day's theta decay in either direction.
 
 ---
 
@@ -92,7 +92,7 @@ For the specific covered call and cash-secured put strategies at the core of thi
 
 - [ ] Check the delta of any strike you're considering before selling - it's a genuinely useful, intuitive proxy for assignment probability, available on virtually every broker's options chain
 - [ ] Understand that theta works in your favor as a seller - the position's value should erode in your favor simply from time passing, all else equal
-- [ ] Remember theta accelerates near expiration - this is why shorter-dated options are more premium-efficient per day, at the cost of more frequent management (covered in our [weekly vs monthly guide](/options-income/weekly-vs-monthly-options-income-strategies/))
+- [ ] Remember theta accelerates near expiration - this is why shorter-dated options are more premium-efficient per day, at the cost of more frequent management (covered in our weekly vs monthly guide)
 - [ ] Don't expect theta alone to explain a single day's price movement - implied volatility changes and the underlying's own price movement can easily dominate on any given day
 - [ ] Match your strike selection (delta level) to your actual priority - maximizing income versus minimizing the chance of losing your shares
 
@@ -109,5 +109,5 @@ You do not need to master the full Greek alphabet to sell covered calls competen
 ## Related Guides
 
 - [Selling Covered Calls on TQQQ](/options-income/selling-covered-calls-tqqq/)
-- [Weekly vs Monthly Options for Income Strategies](/options-income/weekly-vs-monthly-options-income-strategies/)
-- [VIX and Leveraged ETF Options Pricing](/options-income/vix-leveraged-etf-options-pricing/)
+- Weekly vs Monthly Options for Income Strategies
+- VIX and Leveraged ETF Options Pricing

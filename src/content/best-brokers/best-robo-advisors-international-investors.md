@@ -54,7 +54,7 @@ Betterment, Wealthfront, and Schwab Intelligent Portfolios are built around US r
 
 For many international investors, the practical alternative to a true robo-advisor is simpler than it sounds: a small number of broad ETFs (covered in our [strategies](/strategies/) and [index-funds](/index-funds/) categories), bought on a regular schedule, rebalanced once or twice a year. This does not offer automatic tax-loss harvesting or algorithmic rebalancing, but it achieves most of what a robo-advisor's core value proposition actually is - diversified, low-cost, hands-off investing - without needing a platform that may not accept your country of residence in the first place, and without paying an ongoing management fee on top of the underlying funds' own expense ratios.
 
-**A simple structure many investors adopt as a manual alternative:** the [3-fund portfolio](/index-funds/building-3-fund-portfolio-international-investor/) covered elsewhere on this site - a small number of broad, low-cost funds, purchased on a regular schedule, with an annual rebalancing check-in - captures most of a robo-advisor's practical benefit for a fraction of the ongoing cost and without any country-eligibility risk.
+**A simple structure many investors adopt as a manual alternative:** the 3-fund portfolio covered elsewhere on this site - a small number of broad, low-cost funds, purchased on a regular schedule, with an annual rebalancing check-in - captures most of a robo-advisor's practical benefit for a fraction of the ongoing cost and without any country-eligibility risk.
 
 ---
 
@@ -100,4 +100,4 @@ Most "best robo-advisor" content is written for an audience this site doesn't se
 
 - [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
 - [Interactive Brokers Review 2027](/best-brokers/interactive-brokers-review-2027-the-best-broker-for-international-investors/)
-- [Building a 3-Fund Portfolio as an International Investor](/index-funds/building-3-fund-portfolio-international-investor/)
+- Building a 3-Fund Portfolio as an International Investor

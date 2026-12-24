@@ -24,7 +24,7 @@ Choosing a broker as a European investor comes with one constraint that does not
 
 ## What Every European Investor Needs to Know First
 
-Regardless of broker, the PRIIPs regulation means you will be buying Irish-domiciled UCITS ETFs (like CSPX for the S&P 500 or VWCE for global equity) instead of their US-domiciled equivalents - covered in full mechanical detail in our [UCITS vs US-domiciled comparison](/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison/), including the genuine dividend withholding and estate tax advantages this restriction incidentally provides on top of being a forced compliance requirement. This is also covered in our country-specific guides for [Germany](/us-investing/how-to-invest-in-us-stocks-from-germany/), [Netherlands](/us-investing/how-to-invest-in-us-stocks-from-netherlands/), [Spain](/us-investing/how-to-invest-in-us-stocks-from-spain/), [Italy](/us-investing/how-to-invest-in-us-stocks-from-italy/), and [Poland](/us-investing/how-to-invest-in-us-stocks-from-poland/). Individual US stocks remain fully accessible - the restriction is specifically on packaged products.
+Regardless of broker, the PRIIPs regulation means you will be buying Irish-domiciled UCITS ETFs (like CSPX for the S&P 500 or VWCE for global equity) instead of their US-domiciled equivalents - covered in full mechanical detail in our UCITS vs US-domiciled comparison, including the genuine dividend withholding and estate tax advantages this restriction incidentally provides on top of being a forced compliance requirement. This is also covered in our country-specific guides for [Germany](/us-investing/how-to-invest-in-us-stocks-from-germany/), [Netherlands](/us-investing/how-to-invest-in-us-stocks-from-netherlands/), [Spain](/us-investing/how-to-invest-in-us-stocks-from-spain/), [Italy](/us-investing/how-to-invest-in-us-stocks-from-italy/), and [Poland](/us-investing/how-to-invest-in-us-stocks-from-poland/). Individual US stocks remain fully accessible - the restriction is specifically on packaged products.
 
 ---
 
@@ -120,5 +120,5 @@ For most European investors with a meaningful portfolio size, Interactive Broker
 ## Related Guides
 
 - [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
-- [UCITS vs US-Domiciled ETFs: The Complete Tax Comparison](/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison/)
+- UCITS vs US-Domiciled ETFs: The Complete Tax Comparison
 - [How to Invest in US Stocks from Germany](/us-investing/how-to-invest-in-us-stocks-from-germany/)

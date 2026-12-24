@@ -55,9 +55,9 @@ Moving to a new country of tax residence means your ongoing investment income is
 
 ## Currency and Withdrawal Planning as Part of the Relocation
 
-**A retirement relocation often coincides with a shift in spending currency** - the currency-conversion and repatriation mechanics covered throughout our [currency-banking category](/currency-banking/), particularly our [repatriating gains guide](/currency-banking/repatriating-us-investment-gains-home-currency/), become directly relevant at exactly this transition point, since a retiree beginning to draw down a portfolio for spending in a new home currency faces both the currency-conversion cost questions and the tax questions covered throughout this guide simultaneously.
+**A retirement relocation often coincides with a shift in spending currency** - the currency-conversion and repatriation mechanics covered throughout our [currency-banking category](/currency-banking/), particularly our repatriating gains guide, become directly relevant at exactly this transition point, since a retiree beginning to draw down a portfolio for spending in a new home currency faces both the currency-conversion cost questions and the tax questions covered throughout this guide simultaneously.
 
-**Sequence of returns risk** also deserves specific attention around a retirement relocation timeline - covered in our [sequence of returns risk guide](/strategies/sequence-of-returns-risk-leveraged-etf-withdrawals/) - since a relocation often marks the actual transition from accumulation to withdrawal phase, making this exactly the point where de-risking considerations become most relevant, not merely a logistics-only moment.
+**Sequence of returns risk** also deserves specific attention around a retirement relocation timeline - covered in our sequence of returns risk guide - since a relocation often marks the actual transition from accumulation to withdrawal phase, making this exactly the point where de-risking considerations become most relevant, not merely a logistics-only moment.
 
 ---
 
@@ -101,4 +101,4 @@ A US brokerage account generally survives an international retirement relocation
 
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [Tax Treaty Tie-Breaker Rules Explained](/taxes/tax-treaty-tie-breaker-rules-explained/)
-- [Repatriating US Investment Gains: What to Consider](/currency-banking/repatriating-us-investment-gains-home-currency/)
+- Repatriating US Investment Gains: What to Consider

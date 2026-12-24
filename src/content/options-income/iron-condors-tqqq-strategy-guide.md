@@ -39,7 +39,7 @@ You collect net premium from the four legs combined. If TQQQ closes between your
 
 ## Why TQQQ Specifically Makes This Harder
 
-**The premium is fat, and so is the reason for it.** TQQQ's implied volatility runs consistently higher than QQQ's - a direct function of 3x daily leverage on an already-volatile index, covered in more depth in our [VIX and leveraged ETF options pricing guide](/options-income/vix-leveraged-etf-options-pricing/). Higher implied volatility means bigger premiums for both the call and put sides of the condor, which is the entire appeal. It also means TQQQ is statistically far more likely to actually reach either of your short strikes than a lower-volatility underlying would be, which is the entire risk.
+**The premium is fat, and so is the reason for it.** TQQQ's implied volatility runs consistently higher than QQQ's - a direct function of 3x daily leverage on an already-volatile index, covered in more depth in our VIX and leveraged ETF options pricing guide. Higher implied volatility means bigger premiums for both the call and put sides of the condor, which is the entire appeal. It also means TQQQ is statistically far more likely to actually reach either of your short strikes than a lower-volatility underlying would be, which is the entire risk.
 
 **Leveraged decay works against a static range-bound thesis in choppy markets.** TQQQ's daily rebalancing means volatility itself - independent of direction - erodes the fund's value over time relative to a simple 3x multiple of QQQ, a mechanic covered throughout this site's [strategies category](/strategies/). In a genuinely choppy, sideways market, TQQQ can actually decay below where a 3x static multiple would place it, which can work in favor of a tightly centered condor - but this is a subtle, second-order effect, not a reason to expect TQQQ to sit still in the way the underlying strategy assumes.
 
@@ -128,4 +128,4 @@ Iron condors on TQQQ offer genuinely attractive premium because of the fund's el
 
 - [Selling Covered Calls on TQQQ](/options-income/selling-covered-calls-tqqq/)
 - [Options Trading Tax Treatment for Non-US Residents](/taxes/options-trading-tax-treatment-non-us-residents/)
-- [VIX and Leveraged ETF Options Pricing](/options-income/vix-leveraged-etf-options-pricing/)
+- VIX and Leveraged ETF Options Pricing
