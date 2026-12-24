@@ -141,7 +141,7 @@ In my 4.5+ years of actively trading and managing a multi-currency portfolio bet
 
 ## **Options Trading at IBKR**
 
-For investors interested in options income strategies - [covered calls](/options-income/selling-covered-calls-tqqq/), [cash-secured puts](/options-income/cash-secured-puts-high-iv/), [the Wheel](/options-income/wheel-strategy-tqqq/) - IBKR is one of the strongest platforms available to international investors.
+For investors interested in options income strategies - [covered calls](/options-income/selling-covered-calls-tqqq/), [cash-secured puts](/options-income/cash-secured-puts-high-iv/), [the Wheel](/options-income/wheel-strategy-tqqq/), and [high-yield options strategies compared](/options-income/high-yield-options-strategies/) - IBKR is one of the strongest platforms available to international investors.
 
 **What works well:**
 

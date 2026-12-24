@@ -352,7 +352,7 @@ The wash-sale rule is the critical constraint: buying back the identical fund wi
 
 ## The Realistic Financial Freedom Calculation
 
-If the goal is $3,000,000 in portfolio value - sufficient to generate $10,000/month at a 4% withdrawal rate - and the starting point is $100,000:
+If the goal is $3,000,000 in portfolio value - sufficient to generate $10,000/month at a 4% withdrawal rate (see [building a $10K/month passive income portfolio](/strategies/build-10k-month-passive-income/)) - and the starting point is $100,000:
 
 **Without leverage (SPY, 13% CAGR, $2,000/month contributions):**
 - Time to $3,000,000: approximately 22-25 years

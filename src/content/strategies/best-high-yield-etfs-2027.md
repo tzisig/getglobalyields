@@ -385,7 +385,7 @@ SCHD and VYM distributions are qualified dividends - the treaty rate of 15% appl
 
 ## Matching Fund to Investor Profile
 
-**Income is the primary objective now (retirees, distribution-dependent investors):** JEPI as the core monthly income position (lower volatility, $45B liquidity, 8.3% yield). Consider adding JEPQ as a satellite for additional yield with explicit awareness of the Nasdaq concentration. Total covered call allocation should not exceed 40% of the equity sleeve. Pair with SCHD for the long-term dividend growth component.
+**Income is the primary objective now (retirees, distribution-dependent investors):** JEPI as the core monthly income position (lower volatility, $45B liquidity, 8.3% yield). Consider adding JEPQ as a satellite for additional yield with explicit awareness of the Nasdaq concentration. Total covered call allocation should not exceed 40% of the equity sleeve. Pair with SCHD for the long-term dividend growth component. For worked examples, see [$10K/month passive income portfolio models](/strategies/build-10k-month-passive-income/).
 
 **Maximum monthly yield, U.S. taxable account, higher tax bracket:** SPYI or QQQI over JEPI/JEPQ. The Section 1256 treatment meaningfully improves after-tax yield. The 0.68% expense ratio partially offsets this, but the net advantage is material in the 32-37% bracket. Allocate in a taxable account; hold JEPI/JEPQ in the IRA.
 

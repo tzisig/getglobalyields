@@ -20,7 +20,7 @@ featured: false
 
 > **Before you read further:** This article compares covered calls and cash-secured puts as income strategies. It is educational content, not a trading recommendation. Losses on options positions can be severe and are not right for all portfolios.
 
-[Covered calls](/options-income/selling-covered-calls-tqqq/) and [cash-secured puts](/options-income/cash-secured-puts-high-iv/) are the two foundational strategies behind virtually everything else in this category - the [wheel strategy](/options-income/wheel-strategy-tqqq/) is literally just alternating between them. They get discussed together so often that it's easy to lose track of what actually distinguishes them and when one genuinely suits your situation better than the other.
+[Covered calls](/options-income/selling-covered-calls-tqqq/) and [cash-secured puts](/options-income/cash-secured-puts-high-iv/) are the two foundational strategies behind virtually everything else in this category - the [wheel strategy](/options-income/wheel-strategy-tqqq/) is literally just alternating between them. They get discussed together so often that it's easy to lose track of what actually distinguishes them and when one genuinely suits your situation better than the other. For a wider view of the category, see [high-yield options strategies side by side](/options-income/high-yield-options-strategies/).
 
 ---
 
