@@ -70,7 +70,7 @@ Three factors make it look appealing for wheel traders:
 
 **1. High implied volatility = high premiums.** Because TQQQ moves 3x the Nasdaq daily, its options market prices in significant uncertainty. That translates directly to higher option premiums. A 30-day at-the-money put on TQQQ can yield 4-7% of the current share price - substantially more than the same trade on QQQ or SPY.
 
-**2. Liquid options chain.** TQQQ has an active options market with weekly expirations, reasonable bid-ask spreads, and enough open interest to enter and exit positions without significant slippage.
+**2. Liquid options chain.** TQQQ has an active options market with weekly expirations, reasonable bid-ask spreads, and enough open interest to enter and exit positions without significant slippage. Our [TQQQ options chain analysis](/options-income/tqqq-options-chain-analysis/) shows how to read IV, spreads, and open interest before entering a trade.
 
 **3. Lower nominal share price than QQQ.** At around $73, one lot (100 shares) requires roughly $7,300 in cash to be fully secured. QQQ trades around $729, meaning a fully cash-secured put there requires $72,900. For smaller accounts, TQQQ seems accessible.
 

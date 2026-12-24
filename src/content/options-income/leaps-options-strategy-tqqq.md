@@ -28,7 +28,7 @@ LEAPS - Long-term Equity AnticiPation Securities - are simply options with more 
 
 A LEAPS call option gives the holder the right to buy 100 shares of the underlying at a fixed strike price, at any point before an expiration date more than a year out (some brokers, including IBKR, offer TQQQ LEAPS with expirations extending roughly two to three years, though the available range varies and should be confirmed on your specific broker's options chain). Because of the extended time until expiration, LEAPS carry meaningfully more time value (and cost) than short-dated options, but far less than the capital required to buy 100 shares outright.
 
-**The basic appeal:** a deep-in-the-money LEAPS call behaves somewhat like owning the shares themselves - moving roughly in tandem with the underlying's price - while tying up a fraction of the capital, freeing the rest for other use, an approach sometimes called a "poor man's" leveraged position for exactly this capital-efficiency reason.
+**The basic appeal:** a deep-in-the-money LEAPS call behaves somewhat like owning the shares themselves - moving roughly in tandem with the underlying's price - while tying up a fraction of the capital, freeing the rest for other use, an approach sometimes called a "poor man's" leveraged position for exactly this capital-efficiency reason. When that LEAPS call replaces shares under a short call, it becomes the [poor man's covered call on TQQQ](/options-income/poor-mans-covered-call-tqqq/).
 
 ---
 
