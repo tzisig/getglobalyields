@@ -122,4 +122,5 @@ This is one of the more actively moving situations covered in this series: a gen
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [US-Chile Tax Treaty for Investors](/taxes/us-chile-tax-treaty-investors/)
 - [US-Italy Tax Treaty for Investors](/taxes/us-italy-tax-treaty-investors/)
+- [Czech Republic: US Dividend Withholding and Treaty Rates](/taxes/us-czech-republic-tax-treaty-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

@@ -133,3 +133,4 @@ Hungary stands apart from every other country in this series: there is no treaty
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-Russia Tax Treaty for Investors](/taxes/us-russia-tax-treaty-investors/)
 - [US-Slovakia Tax Treaty for Investors](/taxes/us-slovakia-tax-treaty-investors/)
+- [US-Czech Republic Tax Treaty for Investors](/taxes/us-czech-republic-tax-treaty-investors/)
