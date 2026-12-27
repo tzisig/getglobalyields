@@ -1,21 +1,16 @@
 source	target	anchor
 taxes/us-estonia-tax-treaty-investors.md	/taxes/us-sweden-tax-treaty-investors	US-Sweden Tax Treaty for Investors
-taxes/us-finland-tax-treaty-investors.md	/taxes/us-norway-tax-treaty-investors	US-Norway Tax Treaty for Investors
 us-investing/how-to-invest-in-us-stocks-from-netherlands.md	/taxes/us-netherlands-tax-treaty-investors	US-Netherlands tax treaty
 us-investing/how-to-invest-in-us-stocks-from-netherlands.md	/taxes/us-netherlands-tax-treaty-investors	US-Netherlands tax treaty guide
-us-investing/how-to-invest-in-us-stocks-from-saudi-arabia.md	/estate-planning/us-estate-tax-treaty-countries	estate tax treaty countries guide
 us-investing/how-to-invest-in-us-stocks-from-spain.md	/taxes/us-spain-tax-treaty-investors	US-Spain tax treaty
 us-investing/how-to-invest-in-us-stocks-from-spain.md	/taxes/us-spain-tax-treaty-investors	US-Spain tax treaty guide
-us-investing/how-to-invest-in-us-stocks-from-uae.md	/estate-planning/us-estate-tax-treaty-countries	estate tax treaty countries guide
 currency-banking/avoiding-double-currency-conversion-fees.md	/currency-banking/swift-wire-vs-local-transfer-rails-explained	SWIFT vs local rails guide
 currency-banking/currency-risk-vs-market-risk-international-investors.md	/currency-banking/hedging-usd-exposure-international-investors	USD hedging guide
 currency-banking/currency-risk-vs-market-risk-international-investors.md	/currency-banking/exchange-rate-timing-effective-returns	timing guide
 currency-banking/usd-cash-holding-strategy-international-investors.md	/currency-banking/hedging-usd-exposure-international-investors	hedging guide
 estate-planning/avoiding-us-estate-tax-brokerage-account.md	/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison	UCITS vs US-domiciled comparison
 estate-planning/avoiding-us-estate-tax-brokerage-account.md	/estate-planning/life-insurance-vs-brokerage-assets-estate-planning	life insurance vs brokerage assets guide
-estate-planning/avoiding-us-estate-tax-brokerage-account.md	/estate-planning/us-estate-tax-treaty-countries	dedicated guide
 estate-planning/us-estate-tax-non-resident-aliens-60000-exemption.md	/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison	UCITS vs US-domiciled comparison
-estate-planning/us-estate-tax-non-resident-aliens-60000-exemption.md	/estate-planning/us-estate-tax-treaty-countries	estate tax treaty countries guide
 index-funds/accumulating-vs-distributing-etfs.md	/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison	UCITS vs US-domiciled comparison
 index-funds/bond-etfs-compared-bnd-agg-tlt.md	/strategies/barbell-portfolio-tqqq-core-bond-ballast	barbell portfolio guide
 index-funds/voo-vs-spy-vs-ivv-sp500-etf-comparison.md	/strategies/qqq-vs-qqqm-vs-vgt-comparison	QQQ vs QQQM comparison
@@ -29,11 +24,9 @@ us-investing/how-to-invest-in-us-stocks-from-turkey.md	/taxes/us-turkey-tax-trea
 best-brokers/best-brokers-european-investors.md	/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison	UCITS vs US-domiciled comparison
 best-brokers/best-brokers-european-investors.md	/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison	UCITS vs US-Domiciled ETFs: The Complete Tax Comparison
 best-brokers/best-brokers-gulf-gcc-investors.md	/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison	UCITS comparison guide
-best-brokers/best-brokers-gulf-gcc-investors.md	/estate-planning/us-estate-tax-treaty-countries	US estate tax treaty countries list
 best-brokers/best-robo-advisors-international-investors.md	/index-funds/building-3-fund-portfolio-international-investor	3-fund portfolio
 best-brokers/best-robo-advisors-international-investors.md	/index-funds/building-3-fund-portfolio-international-investor	Building a 3-Fund Portfolio as an International Investor
 best-brokers/best-zero-commission-brokers-international-investors.md	/currency-banking/repatriating-us-investment-gains-home-currency	repatriating gains guide
-estate-planning/gifting-us-securities-foreign-investor.md	/estate-planning/us-estate-tax-treaty-countries	US Estate Tax Treaty Countries
 options-income/delta-theta-covered-call-sellers.md	/options-income/weekly-vs-monthly-options-income-strategies	weekly vs monthly options guide
 options-income/delta-theta-covered-call-sellers.md	/options-income/vix-leveraged-etf-options-pricing	VIX and leveraged ETF pricing guide
 options-income/delta-theta-covered-call-sellers.md	/options-income/weekly-vs-monthly-options-income-strategies	weekly vs monthly guide

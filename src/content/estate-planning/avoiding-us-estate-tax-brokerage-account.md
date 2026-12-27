@@ -54,7 +54,7 @@ Once you understand the [$60,000 non-resident alien estate tax exemption](/estat
 
 ## Estate Tax Treaties - Covered Separately
 
-If your country of residence has a US estate tax treaty - a shorter list than income tax treaties, covered in our dedicated guide - treaty provisions can meaningfully change your exposure, sometimes significantly, potentially including a higher effective exemption or different situs rules than the standard NRA framework described in this guide. This is worth checking specifically before assuming the standard $60,000 exemption is your only option, since treaty relief (where available) can be a simpler mitigation path than restructuring your entire portfolio into non-US-domiciled funds.
+If your country of residence has a US estate tax treaty - a shorter list than income tax treaties, covered in our [dedicated guide](/estate-planning/us-estate-tax-treaty-countries/) - treaty provisions can meaningfully change your exposure, sometimes significantly, potentially including a higher effective exemption or different situs rules than the standard NRA framework described in this guide. This is worth checking specifically before assuming the standard $60,000 exemption is your only option, since treaty relief (where available) can be a simpler mitigation path than restructuring your entire portfolio into non-US-domiciled funds.
 
 ---
 

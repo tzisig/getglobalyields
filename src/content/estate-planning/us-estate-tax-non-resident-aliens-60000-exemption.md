@@ -89,7 +89,7 @@ The figure has remained fixed for a long period without inflation indexing, unli
 Yes - the US NRA estate tax exemption is based specifically on US-situs asset value, entirely independent of your total worldwide estate size or your home country's own estate tax rules and thresholds. A modest worldwide estate with a meaningful US-situs component can still generate US estate tax exposure even if the same investor's home country would never tax an estate of that total size.
 
 **Is there any way to reduce this exposure without giving up US stock exposure entirely?**
-Yes - several structural approaches exist, covered throughout this category, including holding through non-US-domiciled funds, specific account structuring, and treaty-based relief for investors from certain countries, covered in our [avoiding US estate tax guide](/estate-planning/avoiding-us-estate-tax-brokerage-account/) and estate tax treaty countries guide.
+Yes - several structural approaches exist, covered throughout this category, including holding through non-US-domiciled funds, specific account structuring, and treaty-based relief for investors from certain countries, covered in our [avoiding US estate tax guide](/estate-planning/avoiding-us-estate-tax-brokerage-account/) and [estate tax treaty countries guide](/estate-planning/us-estate-tax-treaty-countries/).
 
 ---
 
