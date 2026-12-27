@@ -1,7 +1,7 @@
 ---
 slug: wheel-strategy-tqqq
-title: "Wheeling TQQQ: Wheel Strategy Step-by-Step Guide (2027)"
-description: "How to run the Wheel Strategy on TQQQ as a non-US investor. Cash-secured puts, covered calls, assignment handling, and the real risks of wheeling a 3x ETF."
+title: "TQQQ Wheel Strategy: Premiums, Risks and the 2022 Test (2027)"
+description: "Can the wheel strategy work on TQQQ? See the premium math, assignment risk, volatility decay and what a 2022-style crash does to a 3x ETF wheel."
 pubDate: 2026-05-24
 updatedDate: 2026-05-24
 author: "Tzion Sigron"
