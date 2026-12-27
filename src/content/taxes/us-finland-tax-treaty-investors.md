@@ -149,5 +149,5 @@ The treaty rate is standard - 15% on dividends, claimed with W-8BEN, credited cl
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
-- US-Norway Tax Treaty for Investors
+- [US-Norway Tax Treaty for Investors](/taxes/us-norway-tax-treaty-investors/)
 - [US-Denmark Tax Treaty for Investors](/taxes/us-denmark-tax-treaty-investors/)

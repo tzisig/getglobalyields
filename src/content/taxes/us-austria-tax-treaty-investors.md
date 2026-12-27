@@ -345,4 +345,5 @@ For a full side-by-side view across every US treaty country, the [tax map](/reso
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
 - [US-Germany Tax Treaty for Investors](/taxes/us-germany-tax-treaty-investors/)
+- [US-Czech Republic Tax Treaty for Investors](/taxes/us-czech-republic-tax-treaty-investors/)
 - [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)

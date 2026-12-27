@@ -134,7 +134,7 @@ Who does not need it:
 
 Always verify current treaty rates because they can change.
 
-For a full breakdown of each country's treaty with the US, see our detailed guides for [Austria](/taxes/us-austria-tax-treaty-investors/), [Belgium](/taxes/us-belgium-tax-treaty-investors/), [Bulgaria](/taxes/us-bulgaria-tax-treaty-investors/), [China](/taxes/us-china-tax-treaty-investors/), [Czech Republic](/taxes/us-czech-republic-tax-treaty-investors/), [Denmark](/taxes/us-denmark-tax-treaty-investors/), and other jurisdictions with active treaty agreements.
+For a full breakdown of each country's treaty with the US, see our detailed guides for [Austria](/taxes/us-austria-tax-treaty-investors/), [Belgium](/taxes/us-belgium-tax-treaty-investors/), [Bulgaria](/taxes/us-bulgaria-tax-treaty-investors/), [China](/taxes/us-china-tax-treaty-investors/), [Czech Republic](/taxes/us-czech-republic-tax-treaty-investors/), [Denmark](/taxes/us-denmark-tax-treaty-investors/), [Egypt](/taxes/us-egypt-tax-treaty-investors/), [Norway](/taxes/us-norway-tax-treaty-investors/), and other jurisdictions with active treaty agreements.
 
 ## How to Fill Out the W-8BEN
 

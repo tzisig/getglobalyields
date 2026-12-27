@@ -147,7 +147,7 @@ Countries without a US income tax treaty include Brazil, Singapore, UAE, Saudi A
 
 **Japan is the notable positive exception** in the table - the 2003 treaty, updated by a 2019 Protocol, delivers a 10% portfolio rate instead of the usual 15%, and a 0% rate on interest. This makes Japan one of the more favorable US treaty partners for investors.
 
-For the full details on how each treaty applies, see our country-specific guides for [Austria](/taxes/us-austria-tax-treaty-investors/), [Belgium](/taxes/us-belgium-tax-treaty-investors/), [Bulgaria](/taxes/us-bulgaria-tax-treaty-investors/), [China](/taxes/us-china-tax-treaty-investors/), [Czech Republic](/taxes/us-czech-republic-tax-treaty-investors/), and [Denmark](/taxes/us-denmark-tax-treaty-investors/).
+For the full details on how each treaty applies, see our country-specific guides for [Austria](/taxes/us-austria-tax-treaty-investors/), [Belgium](/taxes/us-belgium-tax-treaty-investors/), [Bulgaria](/taxes/us-bulgaria-tax-treaty-investors/), [China](/taxes/us-china-tax-treaty-investors/), [Czech Republic](/taxes/us-czech-republic-tax-treaty-investors/), [Denmark](/taxes/us-denmark-tax-treaty-investors/), [Egypt](/taxes/us-egypt-tax-treaty-investors/), and [Norway](/taxes/us-norway-tax-treaty-investors/).
 
 ---
 
