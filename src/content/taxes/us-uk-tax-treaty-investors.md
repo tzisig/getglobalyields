@@ -341,3 +341,4 @@ The March 2025 HMRC position on US pension lump sums remains the most significan
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-Canada Tax Treaty for Investors](/taxes/us-canada-tax-treaty-investors-2027/)
 - [US-Germany Tax Treaty for Investors](/taxes/us-germany-tax-treaty-investors/)
+- [US-Denmark Tax Treaty Guide for Danish Investors](/taxes/us-denmark-tax-treaty-investors/)

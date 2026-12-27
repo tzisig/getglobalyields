@@ -333,6 +333,7 @@ The area to watch in 2026 is the BZSt's evolving position on disregarded entitie
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
 - [US-Austria Tax Treaty for Investors](/taxes/us-austria-tax-treaty-investors/)
+- [US-Denmark Tax Treaty for Investors](/taxes/us-denmark-tax-treaty-investors/)
 - [Expat Financial Planning: Managing Investments Across Borders](/us-investing/expat-financial-planning-managing-investments-across-borders/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)

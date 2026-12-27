@@ -136,3 +136,4 @@ The treaty rate is unremarkable and solved once W-8BEN is filed: 15% on dividend
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
 - [US-Japan Tax Treaty for Investors](/taxes/us-japan-tax-treaty-investors/)
+- [US-Denmark Tax Treaty for Investors](/taxes/us-denmark-tax-treaty-investors/)

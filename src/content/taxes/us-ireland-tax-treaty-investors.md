@@ -129,5 +129,6 @@ The treaty rate is standard and solved once W-8BEN is filed: 15% on dividends. T
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
 - [US-Belgium Tax Treaty for Investors](/taxes/us-belgium-tax-treaty-investors/)
+- [Denmark: US Dividend Withholding and Treaty Rates](/taxes/us-denmark-tax-treaty-investors/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
