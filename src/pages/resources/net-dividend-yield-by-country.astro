@@ -1,0 +1,234 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { taxTreatyCountries } from '../../data/tax-treaty-countries';
+
+// Same single source of truth as the tax map and the withholding tax calculator.
+const publishedSlugs = new Set(
+  (await getCollection('taxes')).filter(p => !p.data.draft).map(p => p.id)
+);
+
+const rows = taxTreatyCountries
+  .filter(([iso3]) => iso3 !== 'USA')
+  .map(([iso3, name, flag, status, rate, slug, note]) => {
+    const disputed = !/^\d+(\.\d+)?%$/.test(rate);
+    // Disputed rates are estimated at the 30% default, with a warning in the table.
+    const rateNum = disputed ? 30 : parseFloat(rate);
+    const netYield = (gross: number) => gross * (1 - rateNum / 100);
+    return {
+      iso3,
+      name,
+      flag,
+      status,
+      rate,
+      rateNum,
+      disputed,
+      guide: slug && publishedSlugs.has(slug) ? `/taxes/${slug}/` : null,
+      note: note ?? null,
+      net2: netYield(2),
+      net3: netYield(3),
+      net4: netYield(4),
+      netOn10k: 10000 * netYield(3) / 100,
+    };
+  })
+  .sort((a, b) => a.rateNum - b.rateNum || a.name.localeCompare(b.name));
+
+const fmtYield = (v: number) => v.toFixed(2) + '%';
+const fmtMoney = (v: number) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const updatedDate = 'December 27, 2026';
+---
+
+<BaseLayout
+  title="Net Dividend Yield After US Withholding Tax by Country (2027)"
+  description="What a US dividend yield is really worth after withholding tax, by country of residence: net yield at 2%, 3% and 4% gross, and net income on a $10,000 portfolio."
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Net Dividend Yield After US Withholding Tax by Country (2027)",
+    "description": "What a US dividend yield is really worth after withholding tax, by country of residence: net yield at 2%, 3% and 4% gross, and net income on a $10,000 portfolio.",
+    "url": "https://getglobalyields.com/resources/net-dividend-yield-by-country/",
+    "dateModified": "2026-12-27",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://getglobalyields.com/#website",
+      "name": "Get Global Yields",
+      "url": "https://getglobalyields.com/"
+    }
+  })} />
+
+  <section class="w-full px-4 pt-10 pb-14 sm:px-6 sm:pt-12 sm:pb-16 lg:px-8 lg:pt-14 lg:pb-20">
+    <div class="ndy-container">
+      <div class="ndy-header">
+        <h1>Net Dividend Yield After US <span>Withholding Tax</span> by Country</h1>
+        <p>A 3% dividend yield is not 3% everywhere. US withholding tax takes a cut before the money reaches you, and the size of that cut depends on where you live. This table shows what the same gross yield is worth after US withholding, country by country.</p>
+        <p class="ndy-intro-links">
+          Rates come from the same data as our <a href="/resources/tax-map/">withholding tax table by country</a>.
+          For your own numbers, use the <a href="/tools/withholding-tax-calculator/">withholding tax calculator</a>.
+        </p>
+        <p class="ndy-updated">Last updated: {updatedDate}</p>
+      </div>
+
+      <div class="ndy-search">
+        <label for="ndy-filter">Find your country</label>
+        <input type="search" id="ndy-filter" placeholder="Type a country name..." autocomplete="off" />
+      </div>
+
+      <div class="ndy-table-wrap">
+        <table class="ndy-table" id="ndy-table">
+          <thead>
+            <tr>
+              <th>Country</th>
+              <th>Treaty Rate</th>
+              <th>Net at 2% Gross</th>
+              <th>Net at 3% Gross</th>
+              <th>Net at 4% Gross</th>
+              <th>Net per Year on $10,000 at 3%</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr data-country={r.name.toLowerCase()}>
+                <td>
+                  {r.flag}{' '}
+                  {r.guide ? <a href={r.guide}>{r.name}</a> : r.name}
+                  {r.disputed && <span class="ndy-warn"> *</span>}
+                </td>
+                <td>{r.disputed ? 'Disputed*' : r.rate}</td>
+                <td>{fmtYield(r.net2)}</td>
+                <td>{fmtYield(r.net3)}</td>
+                <td>{fmtYield(r.net4)}</td>
+                <td>{fmtMoney(r.netOn10k)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="ndy-empty" id="ndy-empty" hidden>No country matches that search.</p>
+      </div>
+
+      <div class="ndy-method">
+        <h2>How this table is calculated</h2>
+        <p>Net yield = gross yield x (1 - withholding rate). A resident of a 15% treaty country holding a stock that yields 3% keeps 3% x 0.85 = 2.55% after US withholding. On a $10,000 portfolio that is $255 a year instead of $300 gross. A resident of a country with no treaty keeps 3% x 0.70 = 2.10%, or $210 on $10,000. Same stock, same dividend, $45 a year apart purely because of residence.</p>
+        <p>The table assumes a valid W-8BEN is on file with your broker, which is what unlocks the treaty rate. Without one, the full 30% default applies to everyone, whatever the table says for your country. Countries with no US tax treaty in force are shown at the 30% default rate.</p>
+        <p>* Greece is marked disputed: the 1950 treaty predates modern dividend provisions and sources disagree on the exact individual rate, so Greece is estimated at the 30% default here. Confirm your rate directly before relying on it.</p>
+        <p>This is US withholding at source only. Your home country may tax the dividend again, often with a foreign tax credit for the US tax already withheld, so your final net can differ. Each country name links to its full treaty guide where one is published, with the local tax interaction explained.</p>
+        <p>Want the same math on your actual dividends? Run it through the <a href="/tools/withholding-tax-calculator/">withholding tax calculator</a>, or browse every rate in the <a href="/resources/tax-map/">withholding tax table by country</a>.</p>
+      </div>
+    </div>
+
+    <div class="ndy-disclaimer-wrapper">
+      <div class="ndy-disclaimer">
+        <strong>Disclaimer:</strong> Educational estimate only, based on treaty rates in our <a href="/resources/tax-map/">tax table</a>. It covers US withholding at source on ordinary dividends, not home-country tax, REIT or MLP distributions, or estate tax. Rates change - verify yours and consult a qualified tax professional.
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function() {
+      const input = document.getElementById('ndy-filter');
+      const rows = document.querySelectorAll('#ndy-table tbody tr');
+      const empty = document.getElementById('ndy-empty');
+      input.addEventListener('input', function() {
+        const q = input.value.trim().toLowerCase();
+        let visible = 0;
+        rows.forEach(function(row) {
+          const show = !q || row.getAttribute('data-country').indexOf(q) !== -1;
+          row.style.display = show ? '' : 'none';
+          if (show) visible++;
+        });
+        empty.hidden = visible !== 0;
+      });
+    })();
+  </script>
+</BaseLayout>
+
+<style>
+  .ndy-container {
+    --bg-primary: #0f172a;
+    --bg-secondary: #1e293b;
+    --border: #334155;
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --accent: #D4B95A;
+    width: 100%;
+    max-width: 900px;
+    background: var(--bg-secondary);
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    padding: 40px 36px;
+    box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.6);
+    margin: 24px auto 0;
+    color: var(--text-primary);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+  .ndy-disclaimer-wrapper { width: 100%; max-width: 900px; margin: 16px auto 24px; }
+  .ndy-disclaimer {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 14px 18px;
+    font-size: 0.78rem;
+    color: #94a3b8;
+    line-height: 1.6;
+  }
+  .ndy-disclaimer a { color: #D4B95A; }
+  .ndy-header { text-align: center; margin-bottom: 28px; }
+  .ndy-header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.02em; }
+  .ndy-header h1 span { color: var(--accent); }
+  .ndy-header p { color: var(--text-muted); font-size: 0.95rem; max-width: 640px; margin: 0 auto; line-height: 1.6; }
+  .ndy-intro-links { margin-top: 12px !important; font-size: 0.9rem !important; }
+  .ndy-intro-links a, .ndy-method a, .ndy-table a { color: var(--accent); }
+  .ndy-updated { margin-top: 10px !important; font-size: 0.82rem !important; }
+  .ndy-search { display: flex; flex-direction: column; margin-bottom: 18px; }
+  .ndy-search label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .ndy-search input {
+    width: 100%;
+    padding: 13px 16px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+  .ndy-search input:hover { border-color: #64748b; }
+  .ndy-search input:focus { border-color: var(--accent); }
+  .ndy-table-wrap { overflow-x: auto; }
+  .ndy-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  .ndy-table th {
+    text-align: left;
+    color: var(--text-secondary);
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 10px 12px;
+    border-bottom: 2px solid var(--border);
+    white-space: nowrap;
+  }
+  .ndy-table td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  .ndy-table td:first-child { color: var(--text-primary); }
+  .ndy-warn { color: #ef4444; font-weight: 700; }
+  .ndy-empty { color: var(--text-muted); font-size: 0.92rem; padding: 16px 0; }
+  .ndy-method { margin-top: 36px; }
+  .ndy-method h2 { font-size: 1.3rem; font-weight: 700; margin-bottom: 14px; }
+  .ndy-method p { color: var(--text-secondary); font-size: 0.94rem; line-height: 1.75; margin-bottom: 14px; }
+  @media (max-width: 640px) {
+    .ndy-container { padding: 28px 18px; }
+    .ndy-header h1 { font-size: 1.45rem; }
+  }
+</style>
