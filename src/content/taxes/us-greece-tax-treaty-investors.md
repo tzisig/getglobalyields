@@ -99,3 +99,5 @@ Greece's tax relationship with the US is unusual among the countries in this ser
 - [US-Italy Tax Treaty for Investors](/taxes/us-italy-tax-treaty-investors/)
 
 - [Best Brokers for International Investors](/best-brokers/best-brokers-international-investors-2027/)
+
+- [US-Egypt Tax Treaty for Investors](/taxes/us-egypt-tax-treaty-investors/)

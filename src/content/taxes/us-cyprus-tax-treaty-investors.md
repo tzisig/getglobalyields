@@ -141,3 +141,4 @@ The treaty rate is standard on paper - 15% on dividends, claimed with W-8BEN - b
 - [PFIC Rules for International Investors](/taxes/pfic-rules-international-investors/)
 - [US-UAE Tax Treaty for Investors](/taxes/us-uae-tax-treaty-investors/)
 - [US-Singapore Tax Treaty for Investors](/taxes/us-singapore-tax-treaty-investors/)
+- [US-Egypt Tax Treaty Guide for Egyptian Investors](/taxes/us-egypt-tax-treaty-investors/)

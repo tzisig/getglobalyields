@@ -126,3 +126,4 @@ There's no US-Saudi Arabia tax treaty, so the full 30% US withholding applies to
 - [US-UAE Tax Treaty for Investors](/taxes/us-uae-tax-treaty-investors/)
 - [US-Hungary Tax Treaty for Investors](/taxes/us-hungary-tax-treaty-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
+- [Egypt: US Dividend Withholding and Treaty Rates](/taxes/us-egypt-tax-treaty-investors/)

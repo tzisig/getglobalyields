@@ -250,3 +250,4 @@ The US-Israel treaty is real, but it is not one of the generous ones - understan
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
 - [TQQQ Tax Guide for International Investors](/taxes/tqqq-tax-international-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
+- [US-Egypt Tax Treaty for Investors](/taxes/us-egypt-tax-treaty-investors/)

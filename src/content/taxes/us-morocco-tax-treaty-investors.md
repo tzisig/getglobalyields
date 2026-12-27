@@ -133,3 +133,4 @@ The treaty rate is standard - 15% on dividends, claimed with W-8BEN. The two thi
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [US-Kenya Tax Treaty for Investors](/taxes/us-kenya-tax-treaty-investors/)
 - [US-Nigeria Tax Treaty for Investors](/taxes/us-nigeria-tax-treaty-investors/)
+- [US-Egypt Tax Treaty: Dividend Withholding Rates](/taxes/us-egypt-tax-treaty-investors/)
