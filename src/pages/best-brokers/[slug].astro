@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { parseFaqFromBody } from '../../lib/faq';
 import Sidebar from '../../components/Sidebar.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
 import InlineNewsletterAfterThirdParagraph from '../../components/InlineNewsletterAfterThirdParagraph.astro';
@@ -42,7 +43,7 @@ const cons = post.data.cons ?? [];
   pubDate={post.data.pubDate?.toISOString()}
   updatedDate={post.data.updatedDate?.toISOString()}
   author={post.data.author}
-  faq={post.data.schema?.faq}
+  faq={post.data.schema?.faq?.length ? post.data.schema.faq : parseFaqFromBody(post.body)}
   schema={post.data.schema}
 >
   <article class="py-16 lg:py-24 bg-primary-900 border-b border-primary-700">

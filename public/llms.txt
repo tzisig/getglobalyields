@@ -1,0 +1,13 @@
+# GetGlobalYields
+
+> GetGlobalYields is an educational publishing site for non-US investors in US stocks and ETFs. It covers US dividend withholding tax and tax treaties country by country, W-8BEN forms, broker reviews for international investors, and options income strategies with risks stated plainly. Content is researched from primary sources such as tax treaty texts, IRS publications, and brokers' own published fees and eligibility rules. It is not personalized financial, tax, or legal advice.
+
+## Key resources
+
+- [US Dividend Withholding Tax Rates by Country](https://getglobalyields.com/resources/tax-map/): Free table of US dividend withholding tax rates by country of residence, treaty rate with a valid W-8BEN next to the 30% default.
+- [US Dividend Withholding Tax Calculator by Country](https://getglobalyields.com/tools/withholding-tax-calculator/): Calculator for the withholding rate, tax withheld, and net dividend by country of residence, with and without a valid W-8BEN.
+- [Net Dividend Yield After US Withholding Tax by Country](https://getglobalyields.com/resources/net-dividend-yield-by-country/): What a 2%, 3%, or 4% gross dividend yield becomes after US withholding tax in each country.
+- [US Dividend Withholding Tax for Foreign Investors](https://getglobalyields.com/taxes/taxes-us-dividends-foreign-investors/): Guide to claiming treaty reductions, avoiding the default 30% rate, and reclaiming over-withheld tax.
+- [W-8BEN Form Guide for Non-US Investors](https://getglobalyields.com/taxes/w8ben-form-non-us-investors/): How to complete and file Form W-8BEN, common mistakes, and renewal rules.
+- [Broker Calculator](https://getglobalyields.com/resources/broker-calculator/): Compare broker costs for international investors.
+- [About the Author](https://getglobalyields.com/about/): Tzion Sigron, founder and editor, background, research method, update and corrections policy, and affiliate disclosure.

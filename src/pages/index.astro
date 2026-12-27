@@ -14,11 +14,19 @@ const allPosts = [
 const latestPosts = allPosts
   .sort((a, b) => new Date(b.data.pubDate).getTime() - new Date(a.data.pubDate).getTime())
   .slice(0, 3);
+const homeFaqs = [
+          { q: 'Can I invest in US stocks if I live outside the US?', a: 'Yes. Non-US residents can legally hold US stocks and ETFs through brokers that accept international accounts, such as Interactive Brokers, eToro, and Saxo. You file a W-8BEN with the broker so any reduced treaty rate can be applied to dividends.' },
+          { q: 'Which broker works best for non-US investors?', a: 'For most people, Interactive Brokers offers the strongest combination of low fees, broad market access (150+ markets, 200+ countries), and serious tools. eToro is simpler to start with. The right fit depends on your country of residence, the assets you need, and how active you plan to be.' },
+          { q: 'How much US tax applies to dividends for non-residents?', a: 'The default US withholding on dividends paid to non-residents is 30%. A valid W-8BEN combined with a tax treaty can reduce that rate, often to 15%. Your country of residence may still tax the same dividend separately, so the effective rate depends on both jurisdictions.' },
+          { q: 'Is TQQQ safe to hold long term?', a: 'TQQQ is a 3x leveraged ETF. It can compound strongly during sustained uptrends, but volatility decay and deep drawdowns in bear markets are real. It is not a passive buy-and-forget holding and needs active position sizing and risk management.' },
+          { q: 'Is the site actually independent?', a: 'Yes. No broker pays for ranking or placement. Some links are affiliate links and may earn a commission if you sign up, but that does not change what gets ranked first or what the content says.' },
+];
 ---
 
 <BaseLayout
   title="Premium Yields Investing Strategies for Non-US Investors"
   description="Premium yields, real case studies, broker reviews, and tax guides for investors outside the US. Based on actual portfolios and public data."
+  faq={homeFaqs.map(f => ({ question: f.q, answer: f.a }))}
 >
   <!-- Hero Section -->
   <section class="relative bg-primary-900 border-b border-primary-700 overflow-hidden">
@@ -286,13 +294,7 @@ const latestPosts = allPosts
         </h2>
       </div>
       <div class="space-y-4">
-        {[
-          { q: 'Can I invest in US stocks if I live outside the US?', a: 'Yes. Non-US residents can legally hold US stocks and ETFs through brokers that accept international accounts, such as Interactive Brokers, eToro, and Saxo. You file a W-8BEN with the broker so any reduced treaty rate can be applied to dividends.' },
-          { q: 'Which broker works best for non-US investors?', a: 'For most people, Interactive Brokers offers the strongest combination of low fees, broad market access (150+ markets, 200+ countries), and serious tools. eToro is simpler to start with. The right fit depends on your country of residence, the assets you need, and how active you plan to be.' },
-          { q: 'How much US tax applies to dividends for non-residents?', a: 'The default US withholding on dividends paid to non-residents is 30%. A valid W-8BEN combined with a tax treaty can reduce that rate, often to 15%. Your country of residence may still tax the same dividend separately, so the effective rate depends on both jurisdictions.' },
-          { q: 'Is TQQQ safe to hold long term?', a: 'TQQQ is a 3x leveraged ETF. It can compound strongly during sustained uptrends, but volatility decay and deep drawdowns in bear markets are real. It is not a passive buy-and-forget holding and needs active position sizing and risk management.' },
-          { q: 'Is the site actually independent?', a: 'Yes. No broker pays for ranking or placement. Some links are affiliate links and may earn a commission if you sign up, but that does not change what gets ranked first or what the content says.' },
-        ].map(item => (
+        {homeFaqs.map(item => (
           <details class="group bg-primary-800 border border-primary-700 rounded-xl overflow-hidden hover:border-accent-500/50 transition-colors">
             <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
               <span class="font-semibold text-slate-100 group-hover:text-accent-500 transition-colors pr-4">{item.q}</span>
