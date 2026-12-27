@@ -270,4 +270,5 @@ The account side is where a Danish investor's choices actually matter. For someo
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
 - [US-UK Tax Treaty for Investors](/taxes/us-uk-tax-treaty-investors/)
 - [US-Austria Tax Treaty for Investors](/taxes/us-austria-tax-treaty-investors/)
+- [US-Norway Tax Treaty for Investors](/taxes/us-norway-tax-treaty-investors/)
 - [Expat Financial Planning: Managing Investments Across Borders](/us-investing/expat-financial-planning-managing-investments-across-borders/)

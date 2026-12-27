@@ -335,6 +335,7 @@ The area to watch in 2026 is the BZSt's evolving position on disregarded entitie
 - [US-Austria Tax Treaty for Investors](/taxes/us-austria-tax-treaty-investors/)
 - [US-Denmark Tax Treaty for Investors](/taxes/us-denmark-tax-treaty-investors/)
 - [US-Czech Republic Tax Treaty: The 3-Year Exemption](/taxes/us-czech-republic-tax-treaty-investors/)
+- [Norway: US Dividend Withholding and Treaty Rates](/taxes/us-norway-tax-treaty-investors/)
 - [Expat Financial Planning: Managing Investments Across Borders](/us-investing/expat-financial-planning-managing-investments-across-borders/)
 - [US Dividend Withholding Tax for Foreign Investors](/taxes/taxes-us-dividends-foreign-investors/)
 - [W-8BEN Form Complete Guide for International Investors](/taxes/w8ben-form-non-us-investors/)
