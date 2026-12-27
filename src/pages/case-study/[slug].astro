@@ -113,7 +113,7 @@ const recoveryCandles = useOldChart ? await getRecoveryCandles() : [];
                 {post.data.pubDate.toLocaleDateString('en-us', { year: 'numeric', month: 'long', day: 'numeric' })}
               </time>
               <span>&bull;</span>
-              <span>By {post.data.author}</span>
+              <span>By <a href="/about/" class="hover:text-accent-400 transition-colors">{post.data.author}</a></span>
             </div>
           </header>
 

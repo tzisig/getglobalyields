@@ -74,7 +74,12 @@ const articleSchema = type === "article" ? {
   "image": articleImageUrl,
   "datePublished": schema?.datePublished || pubDate,
   "dateModified": schema?.dateModified || updatedDate || pubDate,
-  "author": { "@type": "Organization", "name": schema?.author || author || "Tzion Sigron" },
+  "author": {
+    "@type": "Person",
+    "name": schema?.author || author || "Tzion Sigron",
+    "url": "https://getglobalyields.com/about/",
+    "sameAs": ["https://www.linkedin.com/in/tzion-sigron/"]
+  },
   "mainEntityOfPage": schema?.mainEntityOfPage || canonicalURL.toString(),
   "publisher": {
     "@type": "Organization",
