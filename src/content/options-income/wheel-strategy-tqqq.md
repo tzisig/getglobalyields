@@ -124,7 +124,7 @@ This isn't theoretical. In 2022, TQQQ fell from approximately $91 in January to 
 
 Run the math on a wheel trader who got assigned during that decline at, say, $70 with a $65.50 effective cost basis. They're now running covered calls on a position that, at the December 2022 low, was worth $16.47. Their total premium collected across 11 months of covered calls - realistically $1,500-2,000 at shrinking premiums on a declining underlying - did not come close to offsetting the $4,903 paper loss per 100 shares.
 
-The wheel is not a hedge. It doesn't stop losses. It slows them down slightly while keeping you exposed to the full downside of ownership.
+The wheel is not a hedge. It doesn't stop losses. It slows them down slightly while keeping you exposed to the full downside of ownership. That is exactly why put selling needs a crash plan before the crash - see [selling puts in a market crash without blowing up](/options-income/sell-puts-market-crash/).
 
 ### Problem 3: TQQQ Is Not a Stock - It's a Temporary Instrument
 

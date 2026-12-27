@@ -149,7 +149,7 @@ Even on well-chosen stocks, positions will occasionally go in the money before e
 
 **Closing at a loss.** If the stock has changed fundamentally - the drop is driven by a real earnings miss, a guidance cut, or structural deterioration rather than market noise - closing the position at a loss and moving on is sometimes the correct decision. A $500 loss taken decisively is better than a $2,000 loss accepted passively while waiting for a recovery that may not come.
 
-The critical question is always the same: has anything changed about why you were comfortable owning this stock at this price? If the answer is no, manage the position. If the answer is yes, close it.
+The critical question is always the same: has anything changed about why you were comfortable owning this stock at this price? If the answer is no, manage the position. If the answer is yes, close it. When the drop is market-wide rather than stock-specific, the playbook changes - see [how to sell puts during a market crash](/options-income/sell-puts-market-crash/).
 
 ---
 

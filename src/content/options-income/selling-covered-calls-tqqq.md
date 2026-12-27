@@ -99,7 +99,7 @@ The Greeks measure how an option's price responds to changes in the underlying, 
 
 **Delta** measures how much the option price changes for every $1 move in TQQQ. An at-the-money (ATM) call on TQQQ has a delta of approximately 0.50. A 5% OTM call might have a delta of 0.30-0.35. Because TQQQ itself moves roughly 3x the Nasdaq-100, a 2% move in QQQ translates to approximately 6% in TQQQ - and your delta exposure moves significantly during those swings. This makes position management more urgent than on a standard ETF. For a deeper breakdown of how Greeks behave on TQQQ, see the [TQQQ Options Chain Analysis](/options-income/tqqq-options-chain-analysis/).
 
-**Theta** (time decay) works in your favor as a seller. Options lose value as expiration approaches, and you keep that decay as income. TQQQ's high implied volatility means theta is larger in absolute dollar terms than on a comparable non-leveraged position. A 30-day ATM option on TQQQ decays faster in dollar terms than the same-delta option on QQQ.
+**Theta** (time decay) works in your favor as a seller. Options lose value as expiration approaches, and you keep that decay as income. TQQQ's high implied volatility means theta is larger in absolute dollar terms than on a comparable non-leveraged position. A 30-day ATM option on TQQQ decays faster in dollar terms than the same-delta option on QQQ. Together, delta and theta decide most of a seller's daily profit and loss - see [delta and theta for covered call sellers](/options-income/delta-theta-covered-call-sellers/).
 
 **Vega** measures sensitivity to changes in implied volatility. As a call seller, rising IV hurts you - the option you sold becomes more expensive to buy back if you need to exit. TQQQ's IV is persistently elevated and can spike sharply during tech sell-offs, Fed announcements, or during the earnings season of major Nasdaq-100 components (Apple, Microsoft, Nvidia, Meta). A volatility spike from 55% to 80% can significantly increase the value of the short call even if the underlying barely moves.
 
@@ -146,7 +146,7 @@ The goal is to collect enough new premium from the roll to offset the loss on bu
 
 **When to roll and when to accept assignment:** This is a judgment call. If your cost basis in TQQQ is well below the current price and assignment at the strike would generate a satisfactory overall profit, accepting assignment and reinvesting elsewhere is often cleaner. Rolling indefinitely to avoid assignment on a position that has moved significantly against you can lead to compounding losses on the buy-back side.
 
-**The TQQQ-specific complication:** Because TQQQ is highly volatile, a position that requires rolling today may reverse dramatically by next week. Paying a significant debit to roll, only to see TQQQ fall 15% the following week, is a common frustration in this strategy.
+**The TQQQ-specific complication:** Because TQQQ is highly volatile, a position that requires rolling today may reverse dramatically by next week. Paying a significant debit to roll, only to see TQQQ fall 15% the following week, is a common frustration in this strategy. For the full decision framework, see [when and how to roll covered calls](/options-income/rolling-covered-calls-when-how/).
 
 ---
 
