@@ -338,6 +338,7 @@ The 30% default is a starting point, not a ceiling and not always a floor. Under
 Before you invest, it helps to know exactly where you stand:
 
 - **[Tax Map](/resources/tax-map/)** - See your country's treaty rate, dividend withholding, and capital gains treatment at a glance.
+- **[Withholding Tax Calculator](/tools/withholding-tax-calculator/)** - Enter your country and annual dividends to see your rate, tax withheld, and net amount.
 - **[Broker Finder](/resources/broker-finder/)** - Find the right broker for your country and investment style.
 - **[Broker Fee Calculator](/resources/broker-calculator/)** - Compare the real cost of different brokers, including FX conversion and custody fees.
 
