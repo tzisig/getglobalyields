@@ -40,7 +40,7 @@ Once you understand the [$60,000 non-resident alien estate tax exemption](/estat
 
 ## Life Insurance as a Genuine, Separate Mitigation Tool
 
-**Life insurance proceeds on a non-resident alien's life are generally treated as non-US-situs property**, an entirely separate mitigation angle from fund domicile choice, covered in more depth in our life insurance vs brokerage assets guide. For an investor with US-situs exposure that can't easily be restructured into non-US-domiciled funds - individual US stocks held for specific reasons, for instance - a life insurance policy sized to cover the anticipated estate tax liability can serve as a practical funding mechanism, ensuring the estate has liquidity to actually pay any US estate tax due without needing to force a sale of the underlying US assets at an inopportune time.
+**Life insurance proceeds on a non-resident alien's life are generally treated as non-US-situs property**, an entirely separate mitigation angle from fund domicile choice, covered in more depth in our [life insurance vs brokerage assets guide](/estate-planning/life-insurance-vs-brokerage-assets-estate-planning/). For an investor with US-situs exposure that can't easily be restructured into non-US-domiciled funds - individual US stocks held for specific reasons, for instance - a life insurance policy sized to cover the anticipated estate tax liability can serve as a practical funding mechanism, ensuring the estate has liquidity to actually pay any US estate tax due without needing to force a sale of the underlying US assets at an inopportune time.
 
 ---
 
