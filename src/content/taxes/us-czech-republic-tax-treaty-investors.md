@@ -3,7 +3,7 @@ slug: us-czech-republic-tax-treaty-investors
 title: "US-Czech Republic Tax Treaty for Investors: The 3-Year Exemption (2027)"
 description: "US-Czech Republic tax treaty guide for individual investors. Withholding rates on dividends, the 3-year capital gains exemption (unlimited from 2026), W-8BEN filing, and how Czech tax law interacts with US rules explained."
 pubDate: 2026-06-16
-updatedDate: 2026-08-04
+updatedDate: 2026-12-28
 author: "Tzion Sigron"
 categories: ["Taxes"]
 tags:
@@ -209,6 +209,46 @@ Article 1 of the treaty (the saving clause) preserves the US right to tax its ow
 
 ---
 
+## Brokers Czech Investors Actually Use
+
+The treaty rate only helps if the broker applies it, so the practical question is which brokers serve Czech residents, collect W-8BEN, and support the account type you want.
+
+**XTB** operates a Czech branch and offers real stocks and ETFs with no commission up to EUR 100,000 of monthly turnover, then 0.2% with a EUR 10 minimum, plus a 0.5% currency conversion fee. W-8BEN is signed in the app, which is what brings US dividend withholding from 30% down to the 15% treaty rate. XTB does not offer a DIP account. See our [XTB review](/best-brokers/xtb-review-2027/) for the full fee picture, or <a href="https://geolink.xtb.com/4xcQo" target="_blank" rel="noopener noreferrer sponsored">open an XTB account</a>.
+
+**Fio banka (e-Broker)** is a Czech bank broker with Prague and US market access and, unlike the international brokers, it offers a DIP account. US trades cost more than at XTB or Interactive Brokers, so it suits investors who want the DIP wrapper and Czech-language service in one place.
+
+**Patria Finance**, part of the CSOB group, is the other established Czech broker, with broad market access, recurring ETF purchases, and a DIP option. Its foreign-market commissions and currency conversion are higher than the low-cost international brokers.
+
+**DEGIRO** serves Czech residents with low ETF fees, including a core selection with only a handling fee, but offers no DIP and no automatic savings plan for Czech clients.
+
+**Interactive Brokers** remains the widest-access option, with W-8BEN collected at account opening as described above, and the cheapest currency conversion. It offers no DIP, so Czech investors often split: DIP contributions at a Czech provider for the tax deduction, and investing above that limit at a low-cost international broker.
+
+Whichever broker you choose, verify the 15% withholding on your first US dividend statement. A 30% deduction means W-8BEN is missing or has lapsed, regardless of what the account-opening screens suggested.
+
+---
+
+## DIP and Penzijni Sporeni vs a Regular Account
+
+Czech retirement saving has two tax-supported wrappers, and they interact with the 3-year exemption differently than many investors expect.
+
+**DIP (dlouhodoby investicni produkt)**, the long-term investment product available since January 1, 2024, is a contract with a bank, securities dealer, or investment company on the Czech National Bank list. Contributions are deductible from your tax base up to CZK 48,000 per year, a cap shared with supplementary pension savings, private life insurance, and long-term care insurance. At the 15% rate that is worth up to CZK 7,200 a year. Employer contributions are tax-exempt up to a combined CZK 50,000 per year. The condition is strict: money can be withdrawn without repaying the relief only after 120 months and no earlier than the calendar year you turn 60. Withdraw earlier and deductions from up to 10 prior years become taxable income.
+
+Crucially, a DIP does not exempt investment gains. Selling securities inside a DIP follows the normal rules, so the 3-year holding test and the CZK 100,000 annual exemption still decide whether a gain is taxed. The DIP adds a deduction on the way in; the 3-year rule still does the work on the way out.
+
+**Doplnkove penzijni sporeni (DPS)**, supplementary pension savings with a licensed pension company, works differently: the state adds 20% of monthly contributions between CZK 500 and CZK 1,700, up to CZK 340 a month, and only contributions above CZK 1,700 a month count toward the shared CZK 48,000 deduction cap. You do not pick individual US stocks in a DPS - the pension company invests through its participation funds.
+
+**Versus a regular account:** a regular brokerage account has no deduction and no withdrawal lock, but gains are fully exempt after three years with no cap. For money you will not touch until 60, the DIP deduction is a real annual saving on top of the same 3-year exemption. For money you may need earlier, the 120-month and age-60 conditions make the regular account the flexible default, and many Czech investors use both: DIP up to the deduction cap, regular account for everything above it.
+
+---
+
+## PRIIPs, UCITS, and US Estate Tax
+
+**Why you cannot buy most US ETFs:** as an EU retail investor, your broker must give you a PRIIPs key information document (KID) before selling you a packaged product such as an ETF. US-domiciled ETF issuers generally do not produce a KID, so EU brokers cannot sell those ETFs to retail clients. Direct US stocks are not packaged products and are unaffected. The standard substitute is an Ireland-domiciled UCITS ETF tracking the same index, which pairs well with Czech law: an accumulating UCITS ETF creates no annual Czech tax event while held, and the gain is exempt after three years.
+
+**US estate tax:** the income tax treaty does not cover estate tax, and there is no US-Czech estate tax treaty. US-situs assets, including US stocks and US-domiciled ETFs, above $60,000 can expose a non-US citizen's estate to US estate tax at rates reaching 40% on the excess, with Form 706-NA required. Ireland-domiciled UCITS ETFs are not US-situs assets, which is a second reason, beyond PRIIPs, that Czech investors holding large US equity exposure usually hold it through UCITS rather than US-domiciled funds. Direct US stock positions above $60,000 deserve a deliberate decision, not a default.
+
+---
+
 ## The Czech Investor's Running List
 
 Each item below folds in the mistake it's meant to prevent - these are the errors that actually cost Czech investors money in this guide's research.
@@ -246,7 +286,7 @@ The dividend side of this treaty is a solved problem once W-8BEN is filed correc
 
 *The purpose here is to explain investing from the Czech Republic, not to advise you on it. Treaty rates are based on the US-Czech Republic Income Tax Convention (September 16, 1993). Czech personal income tax rates and the 3-year capital gains exemption reflect Czech law effective January 1, 2026. FBAR and FATCA thresholds reflect IRS and FinCEN guidance for the 2025 tax year. Czech and US tax law changes. Always consult a qualified cross-border tax professional about your own position.*
 
-*Sources: US-Czech Republic Income Tax Convention (September 16, 1993); IRS Tax Treaty Tables; PwC Czech Republic Individual Tax Summary (2026); ARROWS Law Firm - Czech 2026 Progressive Tax Thresholds and Czech Taxation of Shares and ETFs in 2026 (2026); CLA Czech Republic - Tax and Accounting Updates for 2026; Crowe Czech Republic - Change in Investment Tax Exemption Limits (2026); Expat Tax CZ - Major Tax Update: No More Capital Gains Tax Cap from 2026; Interactive Brokers - Tax Information and Reporting for Non-US Persons; IRS Form W-8BEN instructions; IRS Publication 515 (2026); FinCEN FBAR guidance (2025).*
+*Sources: US-Czech Republic Income Tax Convention (September 16, 1993); IRS Tax Treaty Tables; PwC Czech Republic Individual Tax Summary (2026); ARROWS Law Firm - Czech 2026 Progressive Tax Thresholds and Czech Taxation of Shares and ETFs in 2026 (2026); CLA Czech Republic - Tax and Accounting Updates for 2026; Crowe Czech Republic - Change in Investment Tax Exemption Limits (2026); Expat Tax CZ - Major Tax Update: No More Capital Gains Tax Cap from 2026; Interactive Brokers - Tax Information and Reporting for Non-US Persons; IRS Form W-8BEN instructions; IRS Publication 515 (2026); FinCEN FBAR guidance (2025); Act No. 462/2023 Coll. and Czech Income Tax Act Sections 15 and 15b (DIP, from January 1, 2024); Act No. 427/2011 Coll. Section 14 (DPS state contribution); PRIIPs Regulation (EU) No 1286/2014; IRS estate tax guidance for nonresident aliens (Form 706-NA, $60,000 threshold); XTB fee tables (2026); BrokerChooser Czech broker data (December 2026).*
 
 ## Related Guides
 
