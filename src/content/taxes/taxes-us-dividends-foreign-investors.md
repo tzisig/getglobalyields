@@ -130,9 +130,9 @@ The table below shows verified rates for major countries based on the IRS treaty
 |---|---|---|---|
 | Germany | 15% | 5% | 10% voting |
 | [United Kingdom](/us-investing/invest-us-stocks-uk/) | 15% | 5% | 10% voting |
-| Ireland | 15% | 5% | 10% voting |
+| [Ireland](/taxes/us-ireland-tax-treaty-investors/) | 15% | 5% | 10% voting |
 | Netherlands | 15% | 5% | 10% voting |
-| France | 15% | 5% | 10% voting |
+| [France](/taxes/us-france-tax-treaty-investors/) | 15% | 5% | 10% voting |
 | Canada | 15% | 5% | 10% voting |
 | [Australia](/us-investing/how-to-invest-in-us-stocks-from-australia/) | 15% | 5% | 10% voting |
 | Japan | 10% | 5% | 10% voting |

@@ -116,9 +116,9 @@ These rates are standard across comparable US treaties. The [US-UK](/taxes/us-uk
 | [United Kingdom](/taxes/us-uk-tax-treaty-investors/) | 15% | 5% | 0% | 0% |
 | [Belgium](/taxes/us-belgium-tax-treaty-investors/) | 15% | 5% | 0% | 0% |
 | [Austria](/taxes/us-austria-tax-treaty-investors/) | 15% | 5% | 0% | 0% |
-| Ireland | 15% | 5% | 0% | 0% |
+| [Ireland](/taxes/us-ireland-tax-treaty-investors/) | 15% | 5% | 0% | 0% |
 | Netherlands | 15% | 5% | 0% | 0% |
-| France | 15% | 5% | 0% | 0% |
+| [France](/taxes/us-france-tax-treaty-investors/) | 15% | 5% | 0% | 0% |
 
 The headline rates are identical across these five major EU treaty partners. Where differences emerge is in:
 
