@@ -52,7 +52,7 @@ Theta measures how much an option's price decays per day, all else being equal, 
 
 **Theta accelerates as expiration approaches.** This is the mathematical basis for the weekly-vs-monthly trade-off covered in our weekly vs monthly options guide - options closer to expiration decay faster as a percentage of their remaining value, which is why consistently selling short-dated options can be more premium-efficient per unit of time, at the cost of more frequent management.
 
-**Theta is not linear and not guaranteed day-to-day.** While theta describes the expected decay holding everything else constant, actual day-to-day option prices also move with the underlying stock and with changes in implied volatility - a stock that moves sharply, or a spike in implied volatility (see our VIX and leveraged ETF pricing guide), can easily overwhelm a single day's theta decay in either direction.
+**Theta is not linear and not guaranteed day-to-day.** While theta describes the expected decay holding everything else constant, actual day-to-day option prices also move with the underlying stock and with changes in implied volatility - a stock that moves sharply, or a spike in implied volatility (see our [VIX and leveraged ETF pricing guide](/options-income/vix-leveraged-etf-options-pricing/)), can easily overwhelm a single day's theta decay in either direction.
 
 ---
 
