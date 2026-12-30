@@ -13,7 +13,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const contentRoot = path.join(__dirname, '..', 'src', 'content');
+const repoRoot = path.join(__dirname, '..');
+const contentRoot = path.join(repoRoot, 'src', 'content');
+const queuePath = path.join(repoRoot, 'relink-when-published.tsv');
 
 // crypto, insurance-planning, and real-estate were briefly added here and
 // then deliberately pulled back out: they're a different vertical from the
@@ -90,12 +92,76 @@ for (const category of ROLLOUT_CATEGORIES) {
 // Oldest first, then alphabetically so the order is stable across runs.
 due.sort((a, b) => (a.pubDate === b.pubDate ? a.slug.localeCompare(b.slug) : a.pubDate.localeCompare(b.pubDate)));
 
+// Map every content article URL -> draft status, same as check-draft-links,
+// so a newly published article never ships a live link to a still-draft
+// article (a 404 for visitors). Such links become plain anchor text and a
+// relink-when-published.tsv row, restored by relink-published.mjs on the
+// target's publish day.
+const draftStatusByPath = new Map();
+const walkMd = (dir, out = []) => {
+  if (!fs.existsSync(dir)) return out;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkMd(p, out);
+    else if (entry.name.endsWith('.md')) out.push(p);
+  }
+  return out;
+};
+for (const file of walkMd(contentRoot)) {
+  const text = fs.readFileSync(file, 'utf8');
+  const fm = (text.match(/^---\r?\n([\s\S]*?)\r?\n---/) || [])[1];
+  if (!fm) continue;
+  const slugMatch = fm.match(/^slug:\s*"?([^"\n]+)"?/m);
+  if (!slugMatch) continue;
+  const collection = path.relative(contentRoot, path.dirname(file)).replace(/\\/g, '/');
+  draftStatusByPath.set(`/${collection}/${slugMatch[1].trim()}/`, /^draft:\s*true\s*$/m.test(fm));
+}
+
+const toPublish = due.slice(0, DAILY_LIMIT);
+for (const item of toPublish) {
+  const fm = (item.content.match(/^---\r?\n([\s\S]*?)\r?\n---/) || [])[1] || '';
+  const slugMatch = fm.match(/^slug:\s*"?([^"\n]+)"?/m);
+  if (slugMatch) {
+    const collection = path.relative(contentRoot, path.dirname(item.filePath)).replace(/\\/g, '/');
+    draftStatusByPath.set(`/${collection}/${slugMatch[1].trim()}/`, false);
+  }
+}
+
+const queueRows = fs.existsSync(queuePath)
+  ? fs.readFileSync(queuePath, 'utf8').split(/\r?\n/).filter((l) => l.trim() !== '')
+  : ['source\ttarget\tanchor'];
+const queued = new Set(queueRows.slice(1));
+let queueChanged = false;
+
+const stripDraftLinks = (item) => {
+  const source = path.relative(contentRoot, item.filePath).replace(/\\/g, '/');
+  let content = item.content;
+  const convert = (anchor, target) => {
+    const targetPath = target.endsWith('/') ? target : target + '/';
+    if (draftStatusByPath.get(targetPath) !== true) return null;
+    const cleanAnchor = anchor.replace(/[\t\r\n]+/g, ' ').trim();
+    const row = `${source}\t${targetPath.slice(0, -1)}\t${cleanAnchor}`;
+    if (!queued.has(row)) { queued.add(row); queueRows.push(row); queueChanged = true; }
+    console.log(`Draft link queued for relink: ${source} -> ${targetPath.slice(0, -1)} ("${cleanAnchor}")`);
+    return anchor;
+  };
+  content = content.replace(/\[([^\]]+)\]\((\/[a-z0-9-]+\/[a-z0-9-]+)\/?\)/gi,
+    (m, anchor, target) => convert(anchor, target) ?? m);
+  content = content.replace(/<a\s[^>]*href="(\/[a-z0-9-]+\/[a-z0-9-]+)\/?"[^>]*>([\s\S]*?)<\/a>/gi,
+    (m, target, anchor) => convert(anchor.replace(/<[^>]+>/g, ''), target) ?? m);
+  return content;
+};
+
 const published = [];
 
-for (const item of due.slice(0, DAILY_LIMIT)) {
-  const updated = item.content.replace(/^draft: true$/m, 'draft: false');
+for (const item of toPublish) {
+  const updated = stripDraftLinks(item).replace(/^draft: true$/m, 'draft: false');
   fs.writeFileSync(item.filePath, updated, 'utf8');
   published.push(item.slug);
+}
+
+if (queueChanged) {
+  fs.writeFileSync(queuePath, queueRows.join('\n') + '\n', 'utf8');
 }
 
 const waiting = Math.max(0, due.length - published.length);
