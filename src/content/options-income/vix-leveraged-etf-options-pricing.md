@@ -73,7 +73,7 @@ Not necessarily - given TQQQ's structurally elevated implied volatility relative
 Yes - a Nasdaq-100 volatility index exists as a more direct proxy for Nasdaq-specific volatility than the S&P 500-based VIX, worth checking as a closer comparison point than the standard VIX if you want a broad-index volatility gauge more aligned with TQQQ's underlying index specifically, though TQQQ's own options-chain-derived IV remains the most direct and specific number for pricing TQQQ options themselves.
 
 **Does implied volatility affect cash-secured puts and covered calls symmetrically?**
-Generally yes - both strategies' premium is driven by the same underlying implied volatility level, since both involve selling an option (a call for covered calls, a put for cash-secured puts) and collecting premium tied to the same IV-driven pricing mechanics, covered in more depth in our [covered calls vs cash-secured puts comparison](/options-income/covered-calls-vs-cash-secured-puts-compared/).
+Generally yes - both strategies' premium is driven by the same underlying implied volatility level, since both involve selling an option (a call for covered calls, a put for cash-secured puts) and collecting premium tied to the same IV-driven pricing mechanics, covered in more depth in our covered calls vs cash-secured puts comparison.
 
 **Can I trade VIX-related products directly instead of trading TQQQ options, to express a volatility view?**
 VIX-linked products exist as a separate category of tradeable instruments, distinct from TQQQ options themselves - this is a genuinely different strategy and risk profile than the TQQQ-focused options income strategies covered throughout this category, and beyond the scope of this specific guide.
@@ -102,4 +102,4 @@ The VIX is a useful general market-sentiment gauge, but it is not what actually 
 
 - [TQQQ Implied Volatility Strategies](/options-income/tqqq-implied-volatility-strategies/)
 - [Selling Covered Calls on TQQQ](/options-income/selling-covered-calls-tqqq/)
-- [Covered Calls vs Cash-Secured Puts Compared](/options-income/covered-calls-vs-cash-secured-puts-compared/)
+- Covered Calls vs Cash-Secured Puts Compared
