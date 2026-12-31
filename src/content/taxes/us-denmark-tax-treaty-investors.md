@@ -63,6 +63,8 @@ The aktiesparekonto (ASK) is a Danish investment account introduced in 2019 that
 - Gains inside the ASK do not count toward the regular aktieindkomst threshold - the account is fully ring-fenced from other share income.
 - The broker calculates and deducts the 17% automatically each spring; no separate reporting to SKAT is required.
 
+*Source: [SKAT - Aktiesparekonto](https://skat.dk/borger/aktier-og-andre-vaerdipapirer/aktiesparekonto).*
+
 For a Danish tax resident with no US filing obligations, the ASK beats a standard account almost every time the alternative would otherwise land in the 27% or 42% bracket - a flat 17% against a marginal rate that is typically higher.
 
 **Where it becomes a liability:** the same fund structures that make the ASK attractive - Positivliste-approved ETFs and pooled funds - are, for US tax purposes, very likely to be classified as Passive Foreign Investment Companies (PFICs). Most ETFs on the Positivliste are foreign-domiciled funds from the IRS's perspective, and [PFIC](/taxes/pfic-rules-international-investors/) taxation is punitive: gains taxed at the highest ordinary income rate, an interest charge calculated back to the year of investment, and Form 8621 required annually per fund. Denmark's 17% mark-to-market taxation inside the ASK runs on a completely separate track from the US PFIC computation - the two systems do not offset each other, and the ASK provides no shelter from PFIC treatment.
@@ -94,7 +96,7 @@ The Convention between the United States of America and the Kingdom of Denmark f
 | Royalties (either direction) | 30% | **0%** | **0%** | **0%** |
 | Capital gains - securities | Varies | **Residence country only** | **Residence country only** | **Residence country only** |
 
-*Source: US-Denmark Income Tax Convention (August 19, 1999); Protocol (May 2, 2006, in force December 28, 2007); IRS Technical Explanation; PwC Denmark Tax Summaries.*
+*Source: US-Denmark Income Tax Convention (August 19, 1999); [Protocol Amending the U.S.-Danish Income Tax Treaty (IRS)](https://www.eitc.irs.gov/pub/irs-trty/denmarkprot06.pdf) (May 2, 2006, in force December 28, 2007); IRS Technical Explanation; PwC Denmark Tax Summaries.*
 
 **A common misreading of the 2006 Protocol:** it is sometimes described as having eliminated dividend withholding between the US and Denmark entirely. That is not correct for an individual portfolio investor. The 0% rate the Protocol introduced is specific to dividends paid by an 80%+ owned subsidiary to its parent, and to dividends paid to a qualifying pension fund. For an individual holding a portfolio of US stocks - which is every retail investor reading this - the Protocol left the 15% portfolio rate and 5% direct-investment rate (10%+ ownership) unchanged. A personal brokerage account gets 15%, not 0%.
 
@@ -113,7 +115,7 @@ Denmark taxes capital income on listed shares - dividends and capital gains comb
 | Up to DKK 79,400 (single) / DKK 158,800 (married, combined) | **27%** |
 | Above DKK 79,400 (single) / DKK 158,800 (married, combined) | **42%** |
 
-*Source: Skattestyrelsen (SKAT); PwC Tax Summaries Denmark, Individual - Significant Developments (2026).*
+*Source: [Skattestyrelsen (SKAT) - tax on share investments](https://skat.dk/skole/investering/aktiehandel); PwC Tax Summaries Denmark, Individual - Significant Developments (2026).*
 
 Dividends and capital gains share this single threshold. An investor who has already used up the 27% bracket on dividend income for the year pushes any further capital gain straight into 42%, regardless of the gain's size on its own - this is the detail that most trips up investors who track only their dividend income against the threshold and are then surprised by a capital gain later in the year.
 
@@ -162,7 +164,7 @@ Article 13 of the treaty gives the investor's country of residence exclusive tax
 
 ## The 0% Pension Fund Rate: Real, but Not Something You Claim Personally
 
-Under Article 10(3)(c), dividends are exempt from source-country withholding entirely when the beneficial owner is a "pension fund" as defined in Article 22(2)(e) - a legal person organized to provide pension or similar benefits where more than half the fund's beneficiaries are US or Danish residents.
+Under Article 10(3)(c) of the [treaty Protocol (IRS)](https://www.eitc.irs.gov/pub/irs-trty/denmarkprot06.pdf), dividends are exempt from source-country withholding entirely when the beneficial owner is a "pension fund" as defined in Article 22(2)(e) - a legal person organized to provide pension or similar benefits where more than half the fund's beneficiaries are US or Danish residents.
 
 **This provision was reinforced recently, not just written into the 1999/2006 text.** On March 25, 2025, the US and Danish competent authorities signed a Competent Authority Arrangement (CAA) that resolved a long-running dispute over so-called "81-100 group trusts" - pooled US pension investment vehicles that the Danish Tax Agency had previously capped at the 15% reduced rate rather than the full 0% exemption. On the Danish side, the CAA confirms eligibility for entities governed by Denmark's Pension Investment Return Tax Act and similar account-based investment associations investing predominantly for qualifying pension entities. On the US side, it covers 401(a), 401(k), 403(a), 403(b), IRAs (including Roth and SIMPLE), 457(b) plans, Thrift Savings Funds, and certain qualified group trusts. The arrangement applies retroactively to February 1, 2008, meaning previously denied claims may still be reclaimable within the applicable statute of limitations.
 
@@ -178,7 +180,7 @@ Danish tax residents report worldwide income, including US-source dividends and 
 
 **Foreign broker** (a non-Danish branch of an international platform): SKAT receives no automatic reporting. The investor is responsible for calculating and declaring all dividends, gains, and losses, converting USD to DKK at the correct exchange rate for each transaction date. The [multi-currency accounts guide](/us-investing/multi-currency-investment-accounts/) covers how brokers typically handle that conversion and where the cost sits.
 
-**Documentation to keep:** the US broker's Form 1042-S, issued by March 15 each year, documents gross US dividends and US withholding - the primary record for claiming the foreign tax credit. Trade confirmations matter most for capital gains calculations on foreign-broker accounts, where SKAT has no independent record to cross-check against.
+**Documentation to keep:** the US broker's Form 1042-S, issued by March 15 each year, documents gross US dividends and US withholding - the primary record for claiming the foreign tax credit. Trade confirmations matter most for capital gains calculations on foreign-broker accounts, where SKAT has no independent record to cross-check against. Foreign income is declared on SKAT's [Form 04.012, tax return for non-Danish income](https://skat.dk/media/4tfa3v1m/04012_en_marts2026-t.pdf).
 
 ---
 
