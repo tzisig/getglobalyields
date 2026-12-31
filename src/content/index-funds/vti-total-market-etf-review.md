@@ -13,7 +13,7 @@ tags:
 heroImage: "/images/blog/index-funds/vti-total-market-etf-review.webp"
 heroImageWidth: 840
 heroImageHeight: 560
-draft: true
+draft: false
 readingTime: "10 min read"
 featured: false
 ---
@@ -26,7 +26,7 @@ VTI (Vanguard Total Stock Market ETF) tracks the CRSP US Total Market Index - a 
 
 The S&P 500, tracked by VOO, SPY, and IVV, represents roughly 80% of total US market capitalization by design - the 500 largest companies, selected and weighted to represent the large-cap segment specifically. **VTI adds the remaining mid-cap, small-cap, and micro-cap companies the S&P 500 excludes entirely**, giving genuinely broader exposure across the full size spectrum of US public companies, including thousands of smaller names an S&P 500 fund never touches.
 
-**In practice, this means:** VTI's performance closely tracks the S&P 500's over most periods, given how much of total market value the large-cap S&P 500 constituents represent - by some measures, the S&P 500 alone captures the large majority of VTI's total weighted exposure. But VTI includes meaningful additional exposure to smaller companies that can behave differently during specific market conditions, since small-cap stocks have historically shown different volatility and cyclicality patterns than large-caps at various points in market cycles - the mechanics covered in more depth in our [small-cap ETF guide](/index-funds/small-cap-etfs-diversification/).
+**In practice, this means:** VTI's performance closely tracks the S&P 500's over most periods, given how much of total market value the large-cap S&P 500 constituents represent - by some measures, the S&P 500 alone captures the large majority of VTI's total weighted exposure. But VTI includes meaningful additional exposure to smaller companies that can behave differently during specific market conditions, since small-cap stocks have historically shown different volatility and cyclicality patterns than large-caps at various points in market cycles - the mechanics covered in more depth in our small-cap ETF guide.
 
 **A useful way to think about the relationship:** VTI isn't really "VOO plus something different" so much as "VOO's holdings, plus a long tail of thousands of additional smaller companies layered on top, at market-cap-appropriate (i.e., small) weights." The overlap in top holdings between the two funds is extensive - the largest companies in VTI are the same largest companies in VOO, at similar relative weights, because market-cap weighting concentrates both funds' exposure in the same mega-cap names.
 
@@ -58,23 +58,23 @@ VTI's expense ratio is very close to VOO's - both are among the lowest-cost broa
 
 ## For International Investors Specifically
 
-VTI is a US-domiciled ETF, meaning the same PRIIPs restriction covered throughout this site's European [us-investing guides](/us-investing/) applies - EU/UK investors generally cannot buy VTI directly and would look to a UCITS equivalent instead. Several providers offer total-market or all-world UCITS funds tracking similar broad indices, covered in more detail in our [UCITS vs US-domiciled comparison](/index-funds/ucits-vs-us-domiciled-etfs-tax-comparison/). Investors in countries without this restriction, covered throughout our [us-investing category](/us-investing/), can access VTI directly like any other US-listed ETF, subject to the standard NRA dividend withholding framework covered in our [dividend withholding guide](/taxes/taxes-us-dividends-foreign-investors/).
+VTI is a US-domiciled ETF, meaning the same PRIIPs restriction covered throughout this site's European [us-investing guides](/us-investing/) applies - EU/UK investors generally cannot buy VTI directly and would look to a UCITS equivalent instead. Several providers offer total-market or all-world UCITS funds tracking similar broad indices, covered in more detail in our UCITS vs US-domiciled comparison. Investors in countries without this restriction, covered throughout our [us-investing category](/us-investing/), can access VTI directly like any other US-listed ETF, subject to the standard NRA dividend withholding framework covered in our [dividend withholding guide](/taxes/taxes-us-dividends-foreign-investors/).
 
 ---
 
 ## Frequently Asked Questions
 
 **If I already hold VTI, does adding VOO on top make sense?**
-Generally no - since VOO's holdings are effectively a subset of VTI's largest positions, adding VOO to an existing VTI position simply overweights the large-cap segment relative to VTI's natural total-market proportions, rather than adding genuinely new diversification. This can be a deliberate tilt if intentional (similar to the value/growth tilt logic covered in our [value vs growth ETF guide](/index-funds/value-vs-growth-etfs-compared/)), but isn't a diversification improvement on its own.
+Generally no - since VOO's holdings are effectively a subset of VTI's largest positions, adding VOO to an existing VTI position simply overweights the large-cap segment relative to VTI's natural total-market proportions, rather than adding genuinely new diversification. This can be a deliberate tilt if intentional (similar to the value/growth tilt logic covered in our value vs growth ETF guide), but isn't a diversification improvement on its own.
 
 **Does VTI include any non-US companies?**
-No - VTI tracks a US-only index. International diversification requires a separate fund, covered in our [VXUS guide](/index-funds/vxus-international-diversification/), which is commonly paired with VTI in a simple two- or three-fund portfolio structure.
+No - VTI tracks a US-only index. International diversification requires a separate fund, covered in our VXUS guide, which is commonly paired with VTI in a simple two- or three-fund portfolio structure.
 
 **Is VTI's dividend yield meaningfully different from VOO's?**
 The two tend to be fairly close, since both are dominated by the same large-cap holdings that drive most of the aggregate dividend income in either fund - the inclusion of additional smaller companies in VTI has a modest effect on the blended yield, generally not large enough to be a primary decision factor between the two funds.
 
 **Which fund is more commonly recommended as a single core holding in simple portfolio structures?**
-Both appear frequently in simple index-portfolio recommendations, including in the classic [3-fund portfolio structure](/index-funds/building-3-fund-portfolio-international-investor/) - VTI is sometimes preferred specifically for its more complete single-fund market coverage, while VOO is sometimes preferred for its slightly more established track record and, in some fund families, marginally lower cost. Neither choice is a clear mistake.
+Both appear frequently in simple index-portfolio recommendations, including in the classic 3-fund portfolio structure - VTI is sometimes preferred specifically for its more complete single-fund market coverage, while VOO is sometimes preferred for its slightly more established track record and, in some fund families, marginally lower cost. Neither choice is a clear mistake.
 
 ---
 
@@ -100,5 +100,5 @@ VTI offers genuinely broader US market exposure than VOO by including small, mid
 ## Related Guides
 
 - [VOO vs SPY vs IVV: Which S&P 500 ETF](/index-funds/voo-vs-spy-vs-ivv-sp500-etf-comparison/)
-- [VXUS and International Diversification](/index-funds/vxus-international-diversification/)
-- [Building a 3-Fund Portfolio as an International Investor](/index-funds/building-3-fund-portfolio-international-investor/)
+- VXUS and International Diversification
+- Building a 3-Fund Portfolio as an International Investor
